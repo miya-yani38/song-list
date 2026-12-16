@@ -596,7 +596,7 @@
  },
  "KING Remix\t": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=LfI8sxSFtuE",
   "niconicoUrl": null,
   "checked": true,
   "note": "アーティスト欄が空で、どのRemixか特定できないため未付与"
@@ -652,7 +652,7 @@
  },
  "GLIDE\tniki": {
   "releaseDate": "2012-12-05",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=JhYUena5eTs",
   "niconicoUrl": null,
   "checked": true,
   "note": "ニコニコ大百科の伝説入り一覧に投稿日時記載。ニコIDが切断され特定できず、YTも特定できず"
@@ -674,7 +674,7 @@
  "グラスアート\tパトリチェフ": {
   "releaseDate": null,
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24778591",
   "checked": true,
   "note": "検索で楽曲情報を特定できず全て未確認"
  },
@@ -1555,7 +1555,7 @@
  },
  "丸の内サディスティック\t椎名林檎": {
   "releaseDate": "1999-02-24",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=4tlUwgtgdZA",
   "niconicoUrl": null,
   "checked": true,
   "note": "無罪モラトリアム収録。オリジナルMVなしとWikipedia、公式音源未確認"
@@ -3193,7 +3193,7 @@
  },
  "Navy\t雄之助": {
   "releaseDate": "2021-12-09",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=ubJGVRU_DNk",
   "niconicoUrl": null,
   "checked": true,
   "note": "WaMi名義・作曲雄之助のシングル発売日として確認"
@@ -3235,7 +3235,7 @@
  },
  "ネハン\t雄之助": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=ZF_d6LymgIQ",
   "niconicoUrl": null,
   "checked": true,
   "note": "検索で該当曲を特定できず"
@@ -3543,7 +3543,7 @@
  },
  "不条理パレード\tちょの/村脇優": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=UKzE51A3oHM",
   "niconicoUrl": null,
   "checked": true,
   "note": "検索で確証ある情報得られず"
@@ -3571,7 +3571,7 @@
  },
  "無頼ック自己ライザー\tじーざすP": {
   "releaseDate": "2015-08-03",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=EfghN2SBAHQ",
   "niconicoUrl": null,
   "checked": true,
   "note": "公開日。本家URL明示なし"
@@ -3754,7 +3754,7 @@
  "放課後ストライド\tLast Note.": {
   "releaseDate": "2012-12",
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19480453",
   "checked": true,
   "note": "2012年12月にニコニコ/YouTube等で発表と確認。日付・本家URLは検索結果に現れず"
  },
@@ -3844,7 +3844,7 @@
  },
  "名神Drive\tLo-KeyBoi": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=nun039BMPGs",
   "niconicoUrl": null,
   "checked": true,
   "note": "2021年にバイラルヒットとのみ確認で年月不明のため日付null。本家URL未確認"
@@ -3852,7 +3852,7 @@
  "メグメグ☆ファイアーエンドレスナイト\tsamfree": {
   "releaseDate": "2009-06-26",
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm7452616",
   "checked": true,
   "note": "投稿日2009-06-26と確認。本家YT/ニコURLは検索結果に現れず"
  },
@@ -3901,7 +3901,7 @@
  "メルト\tryo": {
   "releaseDate": "2007-12-07",
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm1715919",
   "checked": true,
   "note": "ニコニコ投稿日。本家YT/ニコURLは検索結果に現れず"
  },
@@ -4026,14 +4026,14 @@
  },
  "吉原ラメント\t亜沙": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18395392",
   "checked": true,
   "note": "原曲sm18395392を検索結果で確認。原曲投稿日・公式YTは確証なくnull"
  },
  "吉原ラメント piano ver.\t": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk",
   "niconicoUrl": null,
   "checked": true,
   "note": "piano ver.の本家・日付を検索結果で特定できず全てnull"
@@ -4103,7 +4103,7 @@
  },
  "ライカ\tyamada": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=UtCjq6X21eQ",
   "niconicoUrl": null,
   "checked": true,
   "note": "関連する楽曲情報を検索結果で確認できず全てnull。"
@@ -4124,7 +4124,7 @@
  },
  "Life goes on~side K~\tChemistry": {
   "releaseDate": "2008-08-20",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=lU_X_kTt460",
   "niconicoUrl": null,
   "checked": true,
   "note": "シングル発売日。本家URLは検索結果に現れずnull。"
@@ -4201,14 +4201,14 @@
  },
  "ラブ&デストロイ\tナポリP": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=TePMB9zv9Ss",
   "niconicoUrl": null,
   "checked": true,
   "note": "確証ある日付・本家URLを検索結果で確認できず全てnull。"
  },
  "らぶびーむ！！\tたかやん": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=RqCb55Cpbk8",
   "niconicoUrl": null,
   "checked": true,
   "note": "検索結果に崩れたYouTube URLらしき文字列があったが本家と確証できず不採用。全てnull。"
@@ -4222,7 +4222,7 @@
  },
  "ラブレター・フロム・メランコリー\tカラスヤサボウ": {
   "releaseDate": "2015-03-15",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=vZTTUwU5t8Y",
   "niconicoUrl": null,
   "checked": true,
   "note": "公開日を検索結果で確認。YouTube埋め込みID vZTTUwU5t8Y は公式チャンネルか確証できずURLはnull。"
@@ -4369,7 +4369,7 @@
  },
  "惑星ループ\tナユタン星人": {
   "releaseDate": "2016-10-26",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=LNX0GsjBP2w",
   "niconicoUrl": null,
   "checked": true,
   "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
@@ -4537,7 +4537,7 @@
  },
  "Half Step\tkz-livetune": {
   "releaseDate": "2012-03-14",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=HM_cFW160Vc",
   "niconicoUrl": null,
   "checked": true,
   "note": "収録EP『Tell Your World EP』発売日"

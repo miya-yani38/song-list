@@ -1533,7 +1533,8 @@
   "jasrac": "ok",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LfI8sxSFtuE"
  },
  {
   "title": "キングスレイヤー",
@@ -1610,7 +1611,8 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "く",
-  "releaseDate": "2012-12-05"
+  "releaseDate": "2012-12-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=JhYUena5eTs"
  },
  {
   "title": "グッバイ宣言",
@@ -1628,7 +1630,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24778591"
  },
  {
   "title": "クリスマス？なにそれ？美味しいの？",
@@ -3525,7 +3528,8 @@
   "nextone": "unknown",
   "group": "な行",
   "initial": "ぬ",
-  "releaseDate": "2021-12-09"
+  "releaseDate": "2021-12-09",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ubJGVRU_DNk"
  },
  {
   "title": "ネイティブダンサー",
@@ -3584,7 +3588,8 @@
   "nextone": "ok",
   "group": "な行",
   "initial": "ね",
-  "isNew": true
+  "isNew": true,
+  "youtubeUrl": "https://www.youtube.com/watch?v=ZF_d6LymgIQ"
  },
  {
   "title": "ねむるまち",
@@ -3661,7 +3666,8 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "は",
-  "releaseDate": "2012-03-14"
+  "releaseDate": "2012-03-14",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HM_cFW160Vc"
  },
  {
   "title": "Packaged",
@@ -4307,7 +4313,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "は行",
-  "initial": "ふ"
+  "initial": "ふ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=UKzE51A3oHM"
  },
  {
   "title": "不自然なガール",
@@ -4344,7 +4351,8 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
-  "releaseDate": "2015-08-03"
+  "releaseDate": "2015-08-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EfghN2SBAHQ"
  },
  {
   "title": "フラジール",
@@ -4611,7 +4619,8 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ほ",
-  "releaseDate": "2012-12"
+  "releaseDate": "2012-12",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19480453"
  },
  {
   "title": "僕と花",
@@ -4802,7 +4811,8 @@
   "nextone": "ok",
   "group": "ま行",
   "initial": "ま",
-  "releaseDate": "1999-02-24"
+  "releaseDate": "1999-02-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4tlUwgtgdZA"
  },
  {
   "title": "回る空うさぎ",
@@ -4902,7 +4912,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "ま行",
-  "initial": "め"
+  "initial": "め",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nun039BMPGs"
  },
  {
   "title": "メグメグ☆ファイアーエンドレスナイト",
@@ -4911,7 +4922,8 @@
   "nextone": "unknown",
   "group": "ま行",
   "initial": "め",
-  "releaseDate": "2009-06-26"
+  "releaseDate": "2009-06-26",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm7452616"
  },
  {
   "title": "メーベル",
@@ -4979,7 +4991,8 @@
   "nextone": "unknown",
   "group": "ま行",
   "initial": "め",
-  "releaseDate": "2007-12-07"
+  "releaseDate": "2007-12-07",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm1715919"
  },
  {
   "title": "メルト CPK! Remix",
@@ -5242,6 +5255,7 @@
   "nextone": "unknown",
   "group": "や行",
   "initial": "よ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18395392"
  },
  {
@@ -5250,7 +5264,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "や行",
-  "initial": "よ"
+  "initial": "よ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk"
  },
  {
   "title": "YONA YONA DANCE",
@@ -5345,7 +5360,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "ら"
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=UtCjq6X21eQ"
  },
  {
   "title": "ライトダンス",
@@ -5371,7 +5387,8 @@
   "nextone": "unknown",
   "group": "ら行",
   "initial": "ら",
-  "releaseDate": "2008-08-20"
+  "releaseDate": "2008-08-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=lU_X_kTt460"
  },
  {
   "title": "ラヴィ",
@@ -5467,7 +5484,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "ら"
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TePMB9zv9Ss"
  },
  {
   "title": "らぶびーむ！！",
@@ -5475,7 +5493,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "ら"
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=RqCb55Cpbk8"
  },
  {
   "title": "ラプラスショコラ",
@@ -5493,7 +5512,8 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
-  "releaseDate": "2015-03-15"
+  "releaseDate": "2015-03-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vZTTUwU5t8Y"
  },
  {
   "title": "LUVORATORRRRRY!",
@@ -5891,7 +5911,8 @@
   "nextone": "ok",
   "group": "わ行",
   "initial": "わ",
-  "releaseDate": "2016-10-26"
+  "releaseDate": "2016-10-26",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LNX0GsjBP2w"
  },
  {
   "title": "ワーストリグレット",
