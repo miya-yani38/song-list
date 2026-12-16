@@ -114,9 +114,9 @@ function highlight(text, query) {
 
 /* ---------- 曲カード ---------- */
 
-function badge(label, status) {
-  const mark = status === "ok" ? "○" : status === "ng" ? "✕" : "−";
-  return `<span class="badge ${status}">${label} ${mark}</span>`;
+function rightsMark(label, status) {
+  // ○（ok）の場合だけ小さく表記する。✕や−は表示しない
+  return status === "ok" ? `<span class="rights-mark">${label} ○</span>` : "";
 }
 
 function songCard(song, query = "", { showArtist = true } = {}) {
@@ -130,9 +130,8 @@ function songCard(song, query = "", { showArtist = true } = {}) {
       ${showArtist ? `<div class="song-artist">${highlight(song.artist || "—", query)}</div>` : ""}
     </div>
     <div class="song-meta">
-      ${badge("JASRAC", song.jasrac)}
-      ${badge("NexTone", song.nextone)}
       ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}">🎵 リクエスト</button>` : ""}
+      <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
     </div>
   </article>`;
 }
@@ -192,7 +191,7 @@ function renderArtistView(list, query) {
     html += `<section class="artist-card">
       <h2 class="artist-heading">${heart}${highlight(artist, query)}
         <span class="artist-count">${artistSongs.length}曲</span></h2>
-      ${artistSongs.map((s) => songCard(s, query, { showArtist: false })).join("")}
+      ${artistSongs.map((s) => songCard(s, query)).join("")}
     </section>`;
   }
   return html;

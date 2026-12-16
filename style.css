@@ -250,9 +250,22 @@ html, body {
   flex: 0 1 auto;
   max-width: 100%;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-end;
   gap: 6px;
+  align-self: flex-end;
+}
+.song-rights {
+  display: flex;
+  gap: 8px;
   justify-content: flex-end;
+  min-height: 1em;
+}
+.rights-mark {
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 .badge {
   font-size: 0.74rem;
@@ -302,7 +315,6 @@ html, body {
   .song-card { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; }
   .song-main { flex: 1 1 calc(100% - 40px); }
   .song-meta { flex-basis: 100%; padding-left: 36px; box-sizing: border-box; }
-  .song-meta { justify-content: flex-start; }
   .random-btn { padding: 12px 12px; }
 }
 
