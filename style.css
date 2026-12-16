@@ -69,6 +69,8 @@ body.has-selection { padding-bottom: 84px; }
 .splash-inner { text-align: center; padding: 24px; }
 .splash-icon {
   width: 96px; height: 96px;
+  object-fit: cover;
+  object-position: center 15%;
   border-radius: 22px;
   border: 1px solid var(--green-dim);
   box-shadow: 0 0 32px rgba(43, 255, 136, 0.35);
@@ -133,6 +135,8 @@ body.has-selection { padding-bottom: 84px; }
 }
 .site-icon {
   width: 64px; height: 64px;
+  object-fit: cover;
+  object-position: center 15%;
   border-radius: 16px;
   border: 1px solid var(--green-dim);
   box-shadow: 0 0 24px rgba(43, 255, 136, 0.3);

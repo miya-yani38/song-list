@@ -451,29 +451,46 @@ async function copySelection() {
 /* ---------- Spoon リクエスト送信 ---------- */
 
 async function sendRequest(song, button) {
-  if (!requestApiBase || !song) return;
+  return sendRequests(song ? [song] : [], button);
+}
+
+async function sendRequests(list, button) {
+  if (!requestApiBase || !list.length) return;
   if (config.requestNotice) {
     showToast(config.requestNotice);
     return;
   }
+  if (list.length > 10) {
+    showToast("まとめてリクエストは10曲までです。");
+    return;
+  }
   const savedName = localStorage.getItem("spoonRequestName") || "";
-  const input = window.prompt(
-    `「${song.title}」をリクエストします。\nお名前（任意・空欄でもOK）`,
-    savedName
-  );
+  const label =
+    list.length === 1
+      ? `「${list[0].title}」をリクエストします。`
+      : `${list.length}曲をまとめてリクエストします。`;
+  const input = window.prompt(`${label}\nお名前（任意・空欄でもOK）`, savedName);
   if (input === null) return; // キャンセル
   const name = input.trim().slice(0, 30);
   localStorage.setItem("spoonRequestName", name);
 
+  const originalText = button ? button.textContent : "";
   if (button) {
     button.disabled = true;
     button.textContent = "送信中…";
   }
   try {
+    const body =
+      list.length === 1
+        ? { title: list[0].title, artist: list[0].artist || "", name }
+        : {
+            songs: list.map((s) => ({ title: s.title, artist: s.artist || "" })),
+            name,
+          };
     const res = await fetch(`${requestApiBase}/request`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ title: song.title, artist: song.artist || "", name }),
+      body: JSON.stringify(body),
     });
     const data = await res.json().catch(() => ({}));
     showToast(
@@ -485,7 +502,7 @@ async function sendRequest(song, button) {
   } finally {
     if (button) {
       button.disabled = false;
-      button.textContent = "🎵 リクエスト";
+      button.textContent = originalText;
     }
   }
 }
@@ -563,6 +580,10 @@ function setupControls() {
     render();
   });
   $("selection-copy").addEventListener("click", copySelection);
+  $("selection-request").addEventListener("click", (e) => {
+    const list = [...selected].map((id) => songs[id]).filter(Boolean);
+    sendRequests(list, e.currentTarget);
+  });
 
   const toTop = $("to-top");
   window.addEventListener(
