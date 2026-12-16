@@ -4,7 +4,7 @@ const config = window.SITE_CONFIG || {};
 let songs = [];
 let activeGroup = "";    // 例: "あ行"。空文字は全て
 let activeInitial = "";  // 例: "あ"。空文字は全て
-let sortMode = "artist"; // "artist" | "title"
+let sortMode = "title"; // "artist" | "title"
 const selected = new Set(); // songs 配列のインデックス。検索・絞り込み変更後も保持
 let toastTimer = null;
 // Spoon リクエスト BOT の API（config.js で設定。空ならリクエストボタン非表示）
