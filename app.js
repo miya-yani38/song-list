@@ -17,10 +17,18 @@ const $ = (id) => document.getElementById(id);
 function applyConfig() {
   if (config.title) {
     document.title = config.title;
-    $("site-title").textContent = config.title;
+    $("site-title").textContent = config.name || config.title;
     $("splash-title").textContent = config.title;
   }
   $("site-intro").textContent = config.intro || config.subtitle || "";
+  if (config.kicker) $("site-kicker").textContent = config.kicker;
+  if (config.catchphrase) $("site-catch").textContent = config.catchphrase;
+  if (Array.isArray(config.links)) {
+    $("site-links").innerHTML = config.links
+      .filter((l) => l && l.label && /^https:\/\//.test(l.url || ""))
+      .map((l) => `<a class="link-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)}</a>`)
+      .join("");
+  }
   $("site-footer").textContent = config.footer || "";
   if (config.icon) {
     $("site-icon").src = config.icon;

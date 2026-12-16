@@ -1,7 +1,19 @@
 // サイト設定 — ここを編集すると表示が変わります
 window.SITE_CONFIG = {
   // サイトタイトル（ブラウザのタブ、スプラッシュ、ヘッダーに表示）
-  title: "みやくんの歌える曲リスト",
+  title: "₃₈𝐌𝐈𝐘𝐀 歌える曲リスト",
+
+  // ヘッダーの小見出し・名前表記・キャッチコピー
+  kicker: "SONG LIST",
+  name: "₃₈𝐌𝐈𝐘𝐀",
+  catchphrase: "機材歌枠してるヤニカス緑ジャージ",
+
+  // 外部リンク（ヘッダーのリンクチップ）
+  links: [
+    { label: "X", url: "https://x.com/miya_yani38?s=11&t=SUbjpuaPUvj_v6GKLRrkPQ" },
+    { label: "spoon", url: "https://spoon.onelink.me/Uuzo/pulw0g9k" },
+    { label: "YouTube", url: "https://youtube.com/@mi38ya?si=HV2HHMXl8usjUFCs" },
+  ],
 
   // ヘッダーの短い紹介文
   intro: "歌える曲の一覧です。気になる曲をタップして選ぶと、まとめてコピーできます。リクエストの参考にどうぞ！",
