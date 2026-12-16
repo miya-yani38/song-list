@@ -2242,7 +2242,7 @@
  "エンヴィキャットウォーク\tトーマ": {
   "releaseDate": "2011-10-22",
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15956806",
   "checked": true,
   "note": "ニコ投稿日。本家sm番号が検索結果に現れずリンクはnull"
  },
@@ -3796,7 +3796,7 @@
  "ボッカデラべリタ Remix\t工事中 Remix": {
   "releaseDate": null,
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37381399",
   "checked": true,
   "note": "該当曲を検索結果で特定できず全てnull"
  },
@@ -4096,7 +4096,7 @@
  },
  "Lamb.\tGARNiDELiA": {
   "releaseDate": "2013-10",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=nZShgJ95xAE",
   "niconicoUrl": null,
   "checked": true,
   "note": "2013年10月にニコニコ動画へ投稿されたとの検索結果に基づく年月。本家URLは検索結果に完全な形で現れずnull。"
@@ -4117,7 +4117,7 @@
  },
  "LiFE\tOsanzi": {
   "releaseDate": "2020-09-04",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=wrx90FSlyoI",
   "niconicoUrl": null,
   "checked": true,
   "note": "OsanziのYouTube人気動画一覧に同日付で掲載されていた。本家URLは完全な形で現れずnull。"
@@ -4152,7 +4152,7 @@
  },
  "ラストファンタジー\tツカダタカシゲ": {
   "releaseDate": null,
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=5D5xakIluIo",
   "niconicoUrl": null,
   "checked": true,
   "note": "関連情報を検索結果で確認できず全てnull。"
@@ -4236,7 +4236,7 @@
  },
  "リア\tEve×りぶ": {
   "releaseDate": "2019-09",
-  "youtubeUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=jmc3g8bOo2M",
   "niconicoUrl": null,
   "checked": true,
   "note": "りぶのアルバム『Ribing fossil』収録曲。2019年9月頃のMV公開/チャート情報から年月まで採用、正確な日は未確認。本家URL未確認。"
@@ -4251,7 +4251,7 @@
  "リメンシア\tせきこみごはん": {
   "releaseDate": null,
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41087797",
   "checked": true,
   "note": "関連情報を検索結果で確認できず全てnull。"
  },
@@ -4265,14 +4265,14 @@
  "リモコン Remix\tsat1080 Mix": {
   "releaseDate": null,
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm29622222",
   "checked": true,
   "note": "対象曲を特定できる情報を検索結果で確認できず全てnull。"
  },
  "リリリリ★バーニングナイト\tsamfree": {
   "releaseDate": "2010-08-26",
   "youtubeUrl": null,
-  "niconicoUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm11884641",
   "checked": true,
   "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
  },
