@@ -1,0 +1,602 @@
+[
+ {
+  "index": 110,
+  "title": "オワラセナイト",
+  "artist": "フレデリック",
+  "releaseDate": "2015-05-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Q3sigAJXG1E",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ミニアルバムOWARASE NIGHT発売日、MVは2015-03-31公開。検索結果で確認"
+ },
+ {
+  "index": 111,
+  "title": "女の子になりたい",
+  "artist": "まふまふ",
+  "releaseDate": "2019-10-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ucbx9we6EHk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35829317",
+  "checked": true,
+  "note": "アルバム神楽色アーティファクト収録、MVは2019-10-18公開。検索結果で確認"
+ },
+ {
+  "index": 112,
+  "title": "Only　one",
+  "artist": "iri",
+  "releaseDate": "2018-08-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=B_FLR-b9n1E",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日（先行配信8/1）。公式MV、検索結果で確認"
+ },
+ {
+  "index": 113,
+  "title": "オンリーワンダー",
+  "artist": "フレデリック",
+  "releaseDate": "2016-06-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=oCrwzN6eb4Q",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "1stシングル発売日、MV先行公開。検索結果で確認"
+ },
+ {
+  "index": 114,
+  "title": "Girls",
+  "artist": "EasyPop",
+  "releaseDate": "2012-07-06",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "MARiA×Easy Popとしてニコニコ投稿日確認。動画ID未確認のためURLはnull"
+ },
+ {
+  "index": 115,
+  "title": "怪獣",
+  "artist": "サカナクション",
+  "releaseDate": "2025-02-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=a8dgNdJVluc",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信リリース日、公式MVは2025-03-16公開。検索結果で確認"
+ },
+ {
+  "index": 116,
+  "title": "怪獣の花唄",
+  "artist": "Vaundy",
+  "releaseDate": "2020-05-11",
+  "youtubeUrl": "https://www.youtube.com/watch?v=UM9XNpgrqVk",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "先行配信日、公式MV。検索結果で確認"
+ },
+ {
+  "index": 117,
+  "title": "海底電光",
+  "artist": "Kai",
+  "releaseDate": "2021-12-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=peNwC7a0YgU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39705338",
+  "checked": true,
+  "note": "本家投稿日・sm番号をカバー概要欄等で確認。検索結果で確認"
+ },
+ {
+  "index": 118,
+  "title": "Casino",
+  "artist": "Azari",
+  "releaseDate": "2021-06-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=96lIO4tnpNo",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "デビュー曲公開日、公式YouTube（タイトル空白）。ニコニコID未確認。検索結果で確認"
+ },
+ {
+  "index": 119,
+  "title": "火炎",
+  "artist": "女王蜂",
+  "releaseDate": "2019-01-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nS32IXrNgfw",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日、公式MV(FIRE)。検索結果で確認"
+ },
+ {
+  "artist": "ピコン",
+  "checked": true,
+  "index": 150,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32647403",
+  "note": "検索結果で確認。ニコニコ本家投稿日2018/1/27、YouTubeはカバー概要欄の本家リンク",
+  "releaseDate": "2018-01-27",
+  "title": "君の脈で踊りたかった",
+  "youtubeUrl": "https://www.youtube.com/watch?v=O0IKk2C4kzg"
+ },
+ {
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "checked": true,
+  "index": 151,
+  "niconicoUrl": null,
+  "note": "Wikipediaでリリース日、公式YouTube埋め込みIDを検索結果で確認",
+  "releaseDate": "2003-10-16",
+  "title": "君という花",
+  "youtubeUrl": "https://www.youtube.com/watch?v=MIY3lM-jGkI"
+ },
+ {
+  "artist": "flumpool",
+  "checked": true,
+  "index": 152,
+  "niconicoUrl": null,
+  "note": "Wikipedia/オリコンでリリース日、A-Sketch公式動画IDを検索結果で確認",
+  "releaseDate": "2010-09-29",
+  "title": "君に届け",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ZNu10SawQgc"
+ },
+ {
+  "artist": "Heavenz",
+  "checked": true,
+  "index": 153,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19545958",
+  "note": "検索結果で確認。ニコニコ関連一覧で2012/12/10投稿、ChordWikiに本家ID記載",
+  "releaseDate": "2012-12-10",
+  "title": "キミノオト",
+  "youtubeUrl": "https://www.youtube.com/watch?v=t2IybneACKA"
+ },
+ {
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "checked": true,
+  "index": 154,
+  "niconicoUrl": null,
+  "note": "Wikipediaでリリース日、公式YouTube埋め込みIDを検索結果で確認",
+  "releaseDate": "2004-09-23",
+  "title": "君の街まで",
+  "youtubeUrl": "https://www.youtube.com/watch?v=-kFo84rwS1o"
+ },
+ {
+  "artist": "八王子P×Giga",
+  "checked": true,
+  "index": 155,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35866152",
+  "note": "アルバムGRAPHIX収録で2019/8/28発売、動画投稿は2019/10/26。検索結果で確認",
+  "releaseDate": "2019-08-28",
+  "title": "Gimme×Gimme",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ERo-sPa1a5g"
+ },
+ {
+  "artist": "Giga",
+  "checked": true,
+  "index": 156,
+  "niconicoUrl": null,
+  "note": "Wikipediaで日付、カバー概要欄の本家YouTubeリンクで確認。ニコニコ本家は確認できず",
+  "releaseDate": "2021-05-28",
+  "title": "G4L",
+  "youtubeUrl": "https://www.youtube.com/watch?v=huO5w9GfSio"
+ },
+ {
+  "artist": "Ado",
+  "checked": true,
+  "index": 157,
+  "niconicoUrl": null,
+  "note": "Wikipediaでリリース日、公式MV埋め込みIDを検索結果で確認",
+  "releaseDate": "2022-07-06",
+  "title": "逆光",
+  "youtubeUrl": "https://www.youtube.com/watch?v=gt-v_YCkaMY"
+ },
+ {
+  "artist": "いよわ",
+  "checked": true,
+  "index": 158,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39257413",
+  "note": "Wikipedia/ニコニコ大百科で投稿日とIDを確認",
+  "releaseDate": "2021-08-29",
+  "title": "きゅうくらりん",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2b1IexhKPz4"
+ },
+ {
+  "artist": "カラスヤサボウ",
+  "checked": true,
+  "index": 159,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23675411",
+  "note": "Vocaloid Wiki/ニコカラ概要欄の本家IDで確認。公式YouTubeは特定できず",
+  "releaseDate": "2014-05-31",
+  "title": "共犯者",
+  "youtubeUrl": null
+ },
+ {
+  "artist": "ゆこぴ",
+  "checked": true,
+  "index": 160,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41926207",
+  "note": "Wikipedia/Billboardで投稿日、埋め込みIDとニコニコ大百科IDを検索結果で確認",
+  "releaseDate": "2023-03-15",
+  "title": "強風オールバック",
+  "youtubeUrl": "https://www.youtube.com/watch?v=66-FBe5UmSI"
+ },
+ {
+  "artist": "THE ORAL CIGARETTES",
+  "checked": true,
+  "index": 161,
+  "niconicoUrl": null,
+  "note": "Wikipediaでリリース日、公式MV埋め込みIDを検索結果で確認",
+  "releaseDate": "2015-11-11",
+  "title": "狂乱 Hey Kids !!",
+  "youtubeUrl": "https://www.youtube.com/watch?v=C-o8pTi6vd8"
+ },
+ {
+  "artist": "40mP",
+  "checked": true,
+  "index": 162,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm13715524",
+  "note": "ニコニコニュースで投稿日、原曲リンクでYouTube IDを確認",
+  "releaseDate": "2011-02-26",
+  "title": "キリトリセン",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EjYwEoZHKvQ"
+ },
+ {
+  "artist": "ポリスピカデリー",
+  "checked": true,
+  "index": 163,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm30228596",
+  "note": "検索結果で確認。本人チャンネル動画とニコニコ投稿日",
+  "releaseDate": "2016-12-15",
+  "title": "キレキャリオン",
+  "youtubeUrl": "https://www.youtube.com/watch?v=AWVvuh9L2cc"
+ },
+ {
+  "artist": "Kanaria",
+  "checked": true,
+  "index": 164,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37287661",
+  "note": "Wikipediaで投稿日、原曲リンクで両IDを確認",
+  "releaseDate": "2020-08-02",
+  "title": "KING",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cm-l2h6GB8Q"
+ },
+ {
+  "artist": "",
+  "checked": true,
+  "index": 165,
+  "niconicoUrl": null,
+  "note": "アーティスト欄が空で、どのRemixか特定できないため未付与",
+  "releaseDate": null,
+  "title": "KING Remix",
+  "youtubeUrl": null
+ },
+ {
+  "index": 166,
+  "title": "キングスレイヤー",
+  "artist": "マイキP",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 167,
+  "title": "金星のダンス",
+  "artist": "ナユタン星人",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 168,
+  "title": "金木犀",
+  "artist": "くじら",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 169,
+  "title": "金曜日のおはよう",
+  "artist": "HoneyWorks",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 170,
+  "title": "クイーンオブハート",
+  "artist": "奏音69",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 171,
+  "title": "GURU",
+  "artist": "じん",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 172,
+  "title": "傀儡阿修羅",
+  "artist": "柊マグネタイト",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 173,
+  "title": "GLIDE",
+  "artist": "niki",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 174,
+  "title": "グッバイ宣言",
+  "artist": "Chinozo",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 175,
+  "title": "クネクネ",
+  "artist": "Raon",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 176,
+  "title": "グラスアート",
+  "artist": "パトリチェフ",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 177,
+  "title": "クリスマス？なにそれ？美味しいの？",
+  "artist": "ヒャダイン",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 178,
+  "title": "くるみ☆ぽんちお",
+  "artist": "まだ仔",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 179,
+  "title": "クレイジー・ビート",
+  "artist": "さつき が てんこもり",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 180,
+  "title": "quiet room",
+  "artist": "有機酸",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 181,
+  "title": "群青",
+  "artist": "YOASOBI",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 182,
+  "title": "月光潤色ガール",
+  "artist": "れるりり",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 183,
+  "title": "GETCHA!",
+  "artist": "Giga & KIRA",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 184,
+  "title": "げのげ",
+  "artist": "なきそ",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 185,
+  "title": "ケロケ論リー。",
+  "artist": "泣き虫☔︎",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 186,
+  "title": "限界曼荼羅",
+  "artist": "烏屋茶房",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 187,
+  "title": "小悪魔だってかまわない！",
+  "artist": "めいちゃん",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 188,
+  "title": "高音厨音域テスト",
+  "artist": "木村わいP",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 189,
+  "title": "極楽浄土",
+  "artist": "GARNiDELiA",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 190,
+  "title": "ゴーゴー幽霊船",
+  "artist": "米津玄師",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 191,
+  "title": "ゴーストルール",
+  "artist": "DECO*27",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 192,
+  "title": "心予報",
+  "artist": "Eve",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 193,
+  "title": "心做し",
+  "artist": "蝶々P",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 194,
+  "title": "ココロ＊パレット",
+  "artist": "40mP",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 195,
+  "title": "虎視眈々",
+  "artist": "梅とら",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 196,
+  "title": "GOATLIKE",
+  "artist": "Somari",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 197,
+  "title": "ゴー・トゥー・大都会",
+  "artist": "ニャン･トンロン,月裏",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 198,
+  "title": "孤独毒毒",
+  "artist": "syudou",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ },
+ {
+  "index": 199,
+  "title": "ゴールデンタイムラバー",
+  "artist": "スキマスイッチ",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索レート制限(429)のため未確認"
+ }
+]

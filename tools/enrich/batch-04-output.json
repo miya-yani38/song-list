@@ -1,0 +1,102 @@
+[
+ {
+  "index": 200,
+  "title": "コールボーイ",
+  "artist": "syudou",
+  "releaseDate": "2019-04-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FXnzOGTEcuc",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34963017",
+  "checked": true,
+  "note": "検索結果で確認。2019/4/13投稿、ニコニコsm34963017"
+ },
+ {
+  "index": 201,
+  "title": "混沌ブギ",
+  "artist": "jon-YAKITORY",
+  "releaseDate": "2023-08-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=1Swg-aBO9eY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm42682989",
+  "checked": true,
+  "note": "検索結果で確認。Wikipedia/Billboardで2023/8/30投稿"
+ },
+ {
+  "index": 202,
+  "title": "サイコ",
+  "artist": "超学生",
+  "releaseDate": "2022-10-12",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9m8oYzrAHeE",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果で確認。2022/10/12配信・MV公開。ニコニコ本家未確認"
+ },
+ {
+  "index": 203,
+  "title": "Satisfaction",
+  "artist": "kz",
+  "releaseDate": "2016-03-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4h6n6Q4BLVs",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果で確認。Project DIVA X書き下ろし、ゲーム発売日を初出とした。YouTubeはlivetune公式音源(℗livetune)。ニコニコ本家単独投稿未確認"
+ },
+ {
+  "index": 204,
+  "title": "サイバーパンクデッドボーイ",
+  "artist": "マイキP",
+  "releaseDate": "2024-02-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vk9vWRG3snk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43355353",
+  "checked": true,
+  "note": "検索結果で確認"
+ },
+ {
+  "index": 205,
+  "title": "雑魚",
+  "artist": "柊マグネタイト",
+  "releaseDate": "2025-03-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kqj7b59D85Y",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm44747244",
+  "checked": true,
+  "note": "検索結果で確認。2025/3/10公開（音源配信3/26）"
+ },
+ {
+  "index": 206,
+  "title": "サターン",
+  "artist": "ずっと真夜中でいいのに。",
+  "releaseDate": "2018-11-14",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Ni5jPjvGxtw",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果で確認。公式Audio Track。ニコニコ本家なし/未確認"
+ },
+ {
+  "index": 207,
+  "title": "Summer Rain",
+  "artist": "oga",
+  "releaseDate": "2010-07-23",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm11491467",
+  "checked": true,
+  "note": "検索結果で確認。YouTube本家未確認"
+ },
+ {
+  "index": 208,
+  "title": "サマータイムレコード",
+  "artist": "じん",
+  "releaseDate": "2013-05-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=qB4xRKllyeI",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21737751",
+  "checked": true,
+  "note": "検索結果で確認。アルバム『メカクシティレコーズ』2013/5/29収録が初出、MV投稿は2013/9/2"
+ },
+ {
+  "index": 209,
+  "title": "さよなら、花泥棒さん",
+  "artist": "メル",
+  "releaseDate": "2015-04-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zXbLCbCN8kc",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25943367",
+  "checked": true,
+  "note": "検索結果で確認。正式表記は「さようなら、花泥棒さん」"
+ }
+]

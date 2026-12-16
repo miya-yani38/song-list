@@ -1,0 +1,192 @@
+[
+ {
+  "artist": "きゃりーぱみゅぱみゅ",
+  "checked": true,
+  "index": 500,
+  "niconicoUrl": null,
+  "note": "Wikipediaで配信日確認。YouTubeは検索結果で公式MV確認",
+  "releaseDate": "2011-07-20",
+  "title": "PONPONPON",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yzC4hFK5P3g"
+ },
+ {
+  "artist": "My Hair is Bad",
+  "checked": true,
+  "index": 501,
+  "niconicoUrl": null,
+  "note": "一目惚れep.発売日。公式MVの埋め込みIDを検索結果で確認",
+  "releaseDate": "2015-07-08",
+  "title": "真赤",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0M3HoC2uGhM"
+ },
+ {
+  "artist": "minato(流星P)",
+  "checked": true,
+  "index": 502,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm6909505",
+  "note": "ニコニコ大百科等で投稿日・本家sm確認。公式YouTube原曲は未確認",
+  "releaseDate": "2009-05-01",
+  "title": "magnet",
+  "youtubeUrl": null
+ },
+ {
+  "artist": "柊マグネタイト",
+  "checked": true,
+  "index": 503,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39217773",
+  "note": "Wikipedia・検索結果で確認",
+  "releaseDate": "2021-08-21",
+  "title": "マーシャル・マキシマイザー",
+  "youtubeUrl": "https://www.youtube.com/watch?v=jMKPYg0uhCI"
+ },
+ {
+  "artist": "ギガP",
+  "checked": true,
+  "index": 504,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18684672",
+  "note": "ニコニコ本家ページ検索結果で確認。公式YouTube未確認",
+  "releaseDate": "2012-08-22",
+  "title": "Masked bitcH",
+  "youtubeUrl": null
+ },
+ {
+  "artist": "ATOLS",
+  "checked": true,
+  "index": 505,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18579564",
+  "note": "検索結果で本家両方確認",
+  "releaseDate": "2012-08-10",
+  "title": "マカロン",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nXqN519Z4Io"
+ },
+ {
+  "artist": "梓川",
+  "checked": true,
+  "index": 506,
+  "niconicoUrl": null,
+  "note": "Official MV公開日を検索結果で確認。本家ニコニコ未確認",
+  "releaseDate": "2025-08-16",
+  "title": "マジか！",
+  "youtubeUrl": "https://www.youtube.com/watch?v=YEwzRue45cg"
+ },
+ {
+  "artist": "しいか",
+  "checked": true,
+  "index": 507,
+  "niconicoUrl": null,
+  "note": "マイリスト保管庫の公開日一覧で確認。配信開始は2023-06-12。本家動画URL未確認",
+  "releaseDate": "2023-06-05",
+  "title": "またねクレセント",
+  "youtubeUrl": null
+ },
+ {
+  "artist": "ハチ",
+  "checked": true,
+  "index": 508,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm11809611",
+  "note": "ニコニコニュース等で確認",
+  "releaseDate": "2010-08-19",
+  "title": "マトリョシカ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HOz-9FzIDf0"
+ },
+ {
+  "artist": "キタニタツヤ",
+  "checked": true,
+  "index": 509,
+  "niconicoUrl": null,
+  "note": "配信限定シングル日。公式MV検索結果で確認",
+  "releaseDate": "2025-07-06",
+  "title": "まなざしは光",
+  "youtubeUrl": "https://www.youtube.com/watch?v=fvrS1KjmG-g"
+ },
+ {
+  "index": 510,
+  "title": "マフィア",
+  "artist": "wotaku",
+  "releaseDate": "2020-08-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=43gCuHxQDy0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37292594",
+  "checked": true,
+  "note": "検索結果で本家両方・投稿日確認"
+ },
+ {
+  "index": 511,
+  "title": "魔法少女とチョコレゐト",
+  "artist": "ピノキオピー",
+  "releaseDate": "2022-02-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=T2kS1gAbxhc",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40089113",
+  "checked": true,
+  "note": "検索結果で確認"
+ },
+ {
+  "index": 512,
+  "title": "まにまに",
+  "artist": "r-906",
+  "releaseDate": "2022-04-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9O2VyUM5MlQ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40349788",
+  "checked": true,
+  "note": "ニコニコ先行公開日。検索結果で確認"
+ },
+ {
+  "index": 513,
+  "title": "丸の内サディスティック",
+  "artist": "椎名林檎",
+  "releaseDate": "1999-02-24",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "無罪モラトリアム収録。オリジナルMVなしとWikipedia、公式音源未確認"
+ },
+ {
+  "index": 514,
+  "title": "回る空うさぎ",
+  "artist": "Orangestar",
+  "releaseDate": "2016-11-14",
+  "youtubeUrl": "https://www.youtube.com/watch?v=CLywtSOj4NA",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm30038738",
+  "checked": true,
+  "note": "ニコニコ投稿日。検索結果で本家確認"
+ },
+ {
+  "index": 515,
+  "title": "回レ！雪月花",
+  "artist": "歌組雪月花",
+  "releaseDate": "2013-11-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=gd8D552XOVc",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。YouTubeはKADOKAWA提供公式音源を検索結果で確認"
+ },
+ {
+  "index": 516,
+  "title": "MINT",
+  "artist": "Suchmos",
+  "releaseDate": "2016-06-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WXk69QJ-Wr4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "先行配信日。公式MV検索結果で確認"
+ },
+ {
+  "index": 517,
+  "title": "三日月ステップ",
+  "artist": "r-906",
+  "releaseDate": "2020-03-26",
+  "youtubeUrl": "https://www.youtube.com/watch?v=YCoauaN_CMI",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36572789",
+  "checked": true,
+  "note": "検索結果で投稿日・本家確認"
+ },
+ {
+  "index": 518,
+  "title": "右肩の蝶",
+  "artist": "のりぴー",
+  "releaseDate": "2009-04-01",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm6609407",
+  "checked": true,
+  "note": "鏡音リン版初投稿。公式YouTube未確認"
+ }
+]

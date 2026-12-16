@@ -1,0 +1,212 @@
+[
+ {
+  "index": 600,
+  "title": "Limbo",
+  "artist": "春野",
+  "releaseDate": "2022-08-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=-P-SgEFh-SY",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipedia/moraで配信日、ナタリー埋め込みで公式MV確認"
+ },
+ {
+  "index": 601,
+  "title": "ルカルカ★ナイトフィーバー",
+  "artist": "samfree",
+  "releaseDate": "2009-02-12",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm6119955",
+  "checked": true,
+  "note": "Wikipedia/ニコニコ大百科。公式YouTube原曲版確認できず"
+ },
+ {
+  "index": 602,
+  "title": "ルシファー",
+  "artist": "¿?shimon",
+  "releaseDate": "2022-07-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=tlHx03SVMK8",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40840616",
+  "checked": true,
+  "note": "ニコニコチャート投稿日、公式動画埋め込みでYouTube確認"
+ },
+ {
+  "index": 603,
+  "title": "ルシファー self cover",
+  "artist": "¿?shimon",
+  "releaseDate": "2022-09-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=aXeCVVKDiYA",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果で公式self coverと公開日確認"
+ },
+ {
+  "index": 604,
+  "title": "ループ＆ループ",
+  "artist": "ASIAN KANG-FU GENERATION",
+  "releaseDate": "2004-05-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Aq6gMHBobcA",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipedia発売日、公式MV埋め込み確認。入力artist表記はKANG"
+ },
+ {
+  "index": 605,
+  "title": "ルーマー",
+  "artist": "ポリスピカデリー",
+  "releaseDate": "2019-09-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=DWwFK2gjwa8",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35669777",
+  "checked": true,
+  "note": "Wikipedia/ニコニコ検索結果、YouTube埋め込み確認"
+ },
+ {
+  "index": 606,
+  "title": "ルームNo.4",
+  "artist": "超学生",
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": false,
+  "note": "検索エラーで未確認（再試行不可指示のため保留）"
+ },
+ {
+  "index": 607,
+  "title": "LOOP",
+  "artist": "SIRUP",
+  "releaseDate": "2018-05-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=mHrjM6oVez0",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "BARKS/Wikipedia、公式MV埋め込み確認"
+ },
+ {
+  "index": 608,
+  "title": "ray",
+  "artist": "BUMP OF CHICKEN",
+  "releaseDate": "2014-03-12",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_4BLiOP1aaY",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『RAY』収録版公式MV。発売日Wikipedia"
+ },
+ {
+  "index": 609,
+  "title": "レーザービーム",
+  "artist": "Perfume",
+  "releaseDate": "2011-05-18",
+  "youtubeUrl": "https://www.youtube.com/watch?v=K54CYowOqxM",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipedia発売日、公式MV埋め込み確認"
+ },
+ {
+  "index": 610,
+  "title": "レッド・パージ！！！",
+  "artist": "P.I.N.A",
+  "releaseDate": "2014-02-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7TtvPQmtyBU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22835696",
+  "checked": true,
+  "note": "ニコニコ大百科投稿日、YouTube概要欄にニコニコ本家リンク"
+ },
+ {
+  "index": 611,
+  "title": "Ready Steady",
+  "artist": "Giga",
+  "releaseDate": "2020-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=XAg1jDDG49Y",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37601066",
+  "checked": true,
+  "note": "ニコニコ本家ページ、YouTubeはカバー概要欄の本家リンクで確認"
+ },
+ {
+  "index": 612,
+  "title": "レディーレ",
+  "artist": "バルーン",
+  "releaseDate": "2017-06-17",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31411738",
+  "checked": true,
+  "note": "ニコニコ本家ページ。公式YouTube原曲版確認できず"
+ },
+ {
+  "index": 613,
+  "title": "レプリカント",
+  "artist": "buzzG",
+  "releaseDate": "2013-12-04",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22388630",
+  "checked": true,
+  "note": "ニコニコチャート。YouTube公式確認できず"
+ },
+ {
+  "index": 614,
+  "title": "劣等上等",
+  "artist": "Giga",
+  "releaseDate": "2018-07-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=oEkGC2HV7rc",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33510542",
+  "checked": true,
+  "note": "ニコニコ大百科/ナタリー、YouTube公式動画ページ確認（検索結果）"
+ },
+ {
+  "index": 615,
+  "title": "レモネード",
+  "artist": "nqrse",
+  "releaseDate": "2023-01-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=B5ZOFzCOm3A",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipedia配信日、公式YouTube埋め込み確認"
+ },
+ {
+  "index": 616,
+  "title": "恋愛裁判",
+  "artist": "40mP",
+  "releaseDate": "2014-06-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TXzfQ0cP1P0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23750267",
+  "checked": true,
+  "note": "pixiv百科事典/Wikipedia、ニコニコは歌ってみた概要欄の本家ID"
+ },
+ {
+  "index": 617,
+  "title": "恋愛勇者",
+  "artist": "Last Note.",
+  "releaseDate": "2012-01-20",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16742993",
+  "checked": true,
+  "note": "ニコニコ本家ページ。公式YouTube確認できず"
+ },
+ {
+  "index": 618,
+  "title": "ロウワー",
+  "artist": "ぬゆり",
+  "releaseDate": "2021-11-11",
+  "youtubeUrl": "https://www.youtube.com/watch?v=3sEptl-psU0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39608927",
+  "checked": true,
+  "note": "ボカロver投稿日。YouTube公式MV埋め込み確認"
+ },
+ {
+  "index": 619,
+  "title": "ロウワー セカイver.",
+  "artist": "",
+  "releaseDate": "2021-10-31",
+  "youtubeUrl": "https://www.youtube.com/watch?v=16M9oC-a5bY",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ゲーム内初公開2021-10-31、公式2DMVは2021-11-09公開（4Gamer）"
+ },
+ {
+  "index": 620,
+  "title": "ロキ",
+  "artist": "みきとP",
+  "releaseDate": "2018-02-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Xg-qfsKN2_E",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32798041",
+  "checked": true,
+  "note": "Wikipedia/ニコニコ大百科"
+ }
+]

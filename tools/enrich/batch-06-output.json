@@ -1,0 +1,162 @@
+[
+ {
+  "artist": "五條真由美",
+  "checked": true,
+  "index": 300,
+  "niconicoUrl": null,
+  "note": "Wikipedia/Oriconでシングル発売日確認。YouTubeはMarvelous自動生成公式音源、検索結果で確認。ニコニコ本家未確認",
+  "releaseDate": "2004-03-24",
+  "title": "DANZEN!ふたりはプリキュア",
+  "youtubeUrl": "https://www.youtube.com/watch?v=DN7BvSVupAw"
+ },
+ {
+  "artist": "Chevon",
+  "checked": true,
+  "index": 301,
+  "niconicoUrl": null,
+  "note": "公式Lyric Video公開日（検索結果で確認）。ニコニコ本家未確認",
+  "releaseDate": "2024-01-24",
+  "title": "ダンス・デカダンス",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nJ_jkiYmDR0"
+ },
+ {
+  "artist": "ナユタン星人",
+  "checked": true,
+  "index": 302,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm30177801",
+  "note": "ニコニコ大百科で投稿日・sm確認。YouTubeはUtaTen掲載の公式MV埋め込み、検索結果で確認",
+  "releaseDate": "2016-12-06",
+  "title": "ダンスロボットダンス",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ZFo3hSKoHsA"
+ },
+ {
+  "artist": "Giga",
+  "checked": true,
+  "index": 303,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39804594",
+  "note": "ニコニコ本家投稿日確認。YouTube本家URLは本家引用の検索結果で確認",
+  "releaseDate": "2021-12-25",
+  "title": "CH4NGE",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LbO4pg_LHUI"
+ },
+ {
+  "artist": "kemu",
+  "checked": true,
+  "index": 304,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18198019",
+  "note": "ニコニコ大百科で投稿日・sm確認。YouTubeはKEMU VOXX公式、検索結果で確認",
+  "releaseDate": "2012-06-26",
+  "title": "地球最後の告白を",
+  "youtubeUrl": "https://www.youtube.com/watch?v=s8KBk8ZRH54"
+ },
+ {
+  "artist": "じん",
+  "checked": true,
+  "index": 305,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18406343",
+  "note": "ニコニコ大百科で投稿日・sm確認。YouTube本家未確認",
+  "releaseDate": "2012-07-21",
+  "title": "チルドレンレコード",
+  "youtubeUrl": null
+ },
+ {
+  "artist": "",
+  "checked": true,
+  "index": 306,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm38519067",
+  "note": "じん公式MV公開日。検索結果で本家sm/YouTube確認",
+  "releaseDate": "2021-04-01",
+  "title": "チルドレンレコード",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WEVgkh_7_0k"
+ },
+ {
+  "artist": "ナナヲアカリ",
+  "checked": true,
+  "index": 307,
+  "niconicoUrl": null,
+  "note": "シングル発売日。公式MVはSony Music/Natalie掲載埋め込みで確認。ニコニコ本家未確認",
+  "releaseDate": "2020-02-05",
+  "title": "チューリングラブ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=L-MVk5I6wjo"
+ },
+ {
+  "artist": "すりぃ",
+  "checked": true,
+  "index": 308,
+  "niconicoUrl": null,
+  "note": "配信シングル/公式YouTube公開日。YouTube本家URLはカバー引用の検索結果で確認。ニコニコ本家未確認",
+  "releaseDate": "2023-07-14",
+  "title": "中毒性のチュウ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=sRQ_wa9_MZE"
+ },
+ {
+  "artist": "U-ji aka RaychoruiP",
+  "checked": true,
+  "index": 309,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/nm4940942",
+  "note": "ピクシブ百科でニコニコ投稿日、本家nmは検索結果で確認。YouTube本家未確認",
+  "releaseDate": "2008-10-15",
+  "title": "Chip Tears",
+  "youtubeUrl": null
+ },
+ {
+  "index": 310,
+  "title": "チョコレートミルク",
+  "artist": "あぷえら",
+  "releaseDate": "2019-09-21",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LYSSZ8PctpA",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35713086",
+  "checked": true,
+  "note": "投稿日はAqu3raソングリスト、本家YouTube/smは検索結果で確認"
+ },
+ {
+  "index": 311,
+  "title": "チョコレーション",
+  "artist": "Tensions",
+  "releaseDate": "2021-05-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Frlifb_i2wQ",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "公式Lyric Video公開日、検索結果で確認。ニコニコ本家未確認"
+ },
+ {
+  "index": 312,
+  "title": "ツギハギスタッカート",
+  "artist": "とあ",
+  "releaseDate": "2014-06-12",
+  "youtubeUrl": "https://www.youtube.com/watch?v=p2Irc9NPCtk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23762151",
+  "checked": true,
+  "note": "ニコニコ投稿日・本家リンクを検索結果で確認"
+ },
+ {
+  "index": 313,
+  "title": "daze",
+  "artist": "じん",
+  "releaseDate": "2014-05-29",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23662565",
+  "checked": true,
+  "note": "MV公開日・ニコニコ本家sm確認。YouTube本家ID未確定のためnull"
+ },
+ {
+  "index": 314,
+  "title": "帝国少女",
+  "artist": "R Sound Design",
+  "releaseDate": "2017-03-09",
+  "youtubeUrl": "https://www.youtube.com/watch?v=hUaVxNUCbc4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipediaでリリース日、公式YouTubeは検索結果で確認。ニコニコsm未確認"
+ },
+ {
+  "index": 315,
+  "title": "帝国少女 JAZZ Remix",
+  "artist": "",
+  "releaseDate": "2022-04-22",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40354515",
+  "checked": true,
+  "note": "雨夜シズによるリミックス。ボカコレ2022春投稿、smを検索結果で確認。YouTube本家未確認"
+ }
+]

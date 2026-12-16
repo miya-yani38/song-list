@@ -22,7 +22,9 @@ function applyConfig() {
     $("splash-title").textContent = config.title;
   }
   $("site-title").textContent = config.name || config.title || "";
-  $("site-intro").textContent = config.intro || config.subtitle || "";
+  const introText = config.intro || config.subtitle || "";
+  $("site-intro").textContent = introText;
+  $("site-intro").hidden = !introText;
   if (config.kicker) $("site-kicker").textContent = config.kicker;
   if (config.catchphrase) $("site-catch").textContent = config.catchphrase;
   if (Array.isArray(config.links)) {
@@ -135,8 +137,8 @@ function releaseLabel(song) {
   const r = parseRelease(song);
   if (!r) return "";
   let label = `${r.year}`;
-  if (r.month) label += `.${String(r.month).padStart(2, "0")}`;
-  if (r.day) label += `.${String(r.day).padStart(2, "0")}`;
+  if (r.month) label += `/${String(r.month).padStart(2, "0")}`;
+  if (r.day) label += `/${String(r.day).padStart(2, "0")}`;
   return label;
 }
 
@@ -170,9 +172,10 @@ function songRow(song, query = "", { showArtist = true, showNewBadge = true } = 
     <div class="song-main">
       <div class="song-title">${showNewBadge && isNew(song) ? `<span class="new-badge" title="新台入替">🔥</span>` : ""}${highlight(song.title, query)}</div>
       ${showArtist ? `<div class="song-artist">${highlight(song.artist || "—", query)}</div>` : ""}
-      ${release ? `<div class="song-release">${release}</div>` : ""}
     </div>
     <div class="song-side">
+      ${release ? `<span class="song-release">${release}</span>` : ""}
+      ${song.youtubeUrl || song.niconicoUrl ? `<span class="song-links">${song.youtubeUrl ? `<a class="song-link youtube" href="${escapeHtml(song.youtubeUrl)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}${song.niconicoUrl ? `<a class="song-link niconico" href="${escapeHtml(song.niconicoUrl)}" target="_blank" rel="noopener">ニコニコ動画 ↗</a>` : ""}</span>` : ""}
       ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}">🎵 リクエスト</button>` : ""}
       <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
     </div>
@@ -533,6 +536,7 @@ function setupControls() {
 
   // 曲タップで選択トグル（リストとランダム結果の両方）
   const onCardActivate = (e) => {
+    if (e.target.closest("a.song-link")) return; // 外部リンクは選択トグルしない
     const requestBtn = e.target.closest("[data-request-id]");
     if (requestBtn) {
       e.stopPropagation();

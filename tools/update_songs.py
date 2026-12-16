@@ -9,11 +9,10 @@
         A=行（《あ行》） B=頭文字（［あ］） C=曲名 D=作者名 E=スケール
         F=JASRAC G=NEXTone H=新台入替（○の曲が新台入替）
         A/B が空欄の行は直前の行・頭文字を引き継ぐ。スケールは出力しない。
-    「リリース日」タブ … B=曲名 C=アーティスト名 D=リリース日（例 1998/11/21）。
-        年の見出し行や空行が混ざる。曲名＋アーティスト名で照合して
-        releaseDate をマージする（アーティスト表記ゆれ対策として、曲名が
-        両タブで一意な場合のみ曲名だけでも照合する）。
-        照合できない曲は releaseDate なし。
+    tools/enrich-progress.json … Web検索で確認して付与した
+        releaseDate / youtubeUrl / niconicoUrl（曲名＋アーティスト名キー）。
+        再生成しても付与済み情報が消えないようマージする。
+        ※スプレッドシートの「リリース日」タブは使わない（ユーザー指示）。
 
 前提: Muse環境で Google Sheets が接続済みであること
       (/opt/hatch/bin/hatch_gws_cli が使えること)。
@@ -28,7 +27,7 @@ from pathlib import Path
 
 SPREADSHEET_ID = "1-fA2h26rcjasmJvzbVnH8jWsEh0Rq3QW2rGUhqvq2cg"
 SONGS_RANGE = "Muse用!A1:H3000"
-RELEASE_RANGE = "リリース日!A1:F3000"
+ENRICH_PATH = Path(__file__).resolve().parent / "enrich-progress.json"
 CLI = "/opt/hatch/bin/hatch_gws_cli"
 OUT = Path(__file__).resolve().parent.parent / "songs.json"
 
@@ -103,49 +102,33 @@ def parse_songs(rows):
     return songs
 
 
-def parse_release_dates(rows):
-    """(曲名キー, アーティストキー) -> "YYYY-MM-DD" と 曲名キー -> 日付集合 を返す。"""
-    by_pair = {}
-    by_title = {}
-    for row in rows:
-        cells = [clean(c) for c in row] + [""] * 4
-        _a, title, artist, raw_date = cells[:4]
-        # 「1998/11/21」「1999/3/5」「2013/」（年のみ）などに対応
-        m = re.match(r"^(\d{4})(?:/+(\d{1,2}))?(?:/+(\d{1,2}))?/?$", raw_date)
-        if not title or not m:
-            continue  # 見出し行・空行・日付なし
-        year, month, day = m.groups()
-        release = year
-        if month:
-            release += f"-{int(month):02d}"
-        if day:
-            release += f"-{int(day):02d}"
-        by_pair[(match_key(title), match_key(artist))] = release
-        by_title.setdefault(match_key(title), set()).add(release)
-    return by_pair, by_title
+def load_enrich():
+    """enrich-progress.json（曲名+アーティスト名キー）を読み込む。無ければ空。"""
+    if not ENRICH_PATH.exists():
+        return {}
+    try:
+        return json.loads(ENRICH_PATH.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError) as e:
+        print(f"enrich-progress.json の読み込みに失敗しました: {e}", file=sys.stderr)
+        return {}
 
 
-def merge_release_dates(songs, by_pair, by_title):
-    title_counts = Counter(match_key(s["title"]) for s in songs)
-    matched = 0
+def merge_enrich(songs, enrich):
+    """検索で確認済みの releaseDate / youtubeUrl / niconicoUrl をマージする。"""
+    counts = {"releaseDate": 0, "youtubeUrl": 0, "niconicoUrl": 0}
     for song in songs:
-        key = (match_key(song["title"]), match_key(song["artist"]))
-        release = by_pair.get(key)
-        if release is None:
-            # アーティスト表記ゆれ対策: 曲名が両タブで一意な場合のみ曲名で照合
-            candidates = by_title.get(match_key(song["title"]), set())
-            if len(candidates) == 1 and title_counts[match_key(song["title"])] == 1:
-                release = next(iter(candidates))
-        if release:
-            song["releaseDate"] = release
-            matched += 1
-    return matched
+        entry = enrich.get(f"{song['title']}\t{song['artist']}") or {}
+        for field in counts:
+            value = entry.get(field)
+            if value:
+                song[field] = value
+                counts[field] += 1
+    return counts
 
 
 def main():
     songs = parse_songs(fetch_rows(SONGS_RANGE))
-    by_pair, by_title = parse_release_dates(fetch_rows(RELEASE_RANGE))
-    matched = merge_release_dates(songs, by_pair, by_title)
+    counts = merge_enrich(songs, load_enrich())
 
     OUT.write_text(
         json.dumps(songs, ensure_ascii=False, indent=1), encoding="utf-8"
@@ -165,7 +148,10 @@ def main():
     new_songs = [s for s in songs if s.get("isNew")]
     print(f"{len(songs)} 曲を {OUT} に書き出しました。")
     print(f"新台入替: {len(new_songs)} 曲", [s["title"] for s in new_songs])
-    print(f"リリース日が付いた曲: {matched} / {len(songs)} 曲")
+    print(
+        "付与済み: リリース日 {releaseDate} / YouTube {youtubeUrl} / "
+        "ニコニコ {niconicoUrl}（全 {total} 曲）".format(total=len(songs), **counts)
+    )
 
 
 if __name__ == "__main__":
