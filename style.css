@@ -606,3 +606,28 @@ body.has-selection .to-top { bottom: calc(96px + env(safe-area-inset-bottom)); }
   .selection-bar { gap: 8px; padding: 10px 12px; }
   .selection-btn { padding: 9px 12px; }
 }
+
+/* ---------- 検索まわり（すっきり版） ---------- */
+.search-wrap { position: relative; flex: 1; min-width: 0; display: flex; }
+.search-wrap #search { flex: 1; padding-right: 42px; }
+.search-clear {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  width: 30px; height: 30px; border-radius: 50%;
+  border: 1px solid var(--panel-border);
+  background: rgba(0,255,128,0.1); color: var(--neon);
+  font-size: 1rem; line-height: 1; cursor: pointer;
+}
+.search-hint { margin: 8px 2px 0; color: var(--muted); font-size: 0.8rem; }
+#group-filters { margin-top: 12px; }
+.filter-count {
+  margin-left: 6px; font-size: 0.75rem; opacity: 0.75; font-weight: normal;
+}
+.filter-btn.active .filter-count { opacity: 0.85; }
+.controls-sub {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px;
+  margin-top: 12px;
+}
+.controls-sub .sort-row { margin-top: 0; }
+.controls-sub .sort-btn { padding: 5px 12px; font-size: 0.82rem; }
+.random-btn.small { padding: 6px 14px; font-size: 0.85rem; }
+.controls-sub .count { margin: 0 0 0 auto; font-size: 0.88rem; }

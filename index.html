@@ -35,19 +35,19 @@
 <main class="container">
   <section class="controls" id="controls">
     <div class="search-row">
-      <input type="search" id="search" placeholder="曲名・アーティストで検索" autocomplete="off" aria-label="曲名・アーティストで検索">
-      <button type="button" id="random-btn" class="random-btn">🎲 ランダム</button>
-      <button type="button" id="collapse-btn" class="collapse-btn" aria-expanded="true" aria-controls="controls-body" title="検索パネルを折りたたむ">▲</button>
+      <div class="search-wrap">
+        <input type="search" id="search" placeholder="曲名・アーティストで検索" autocomplete="off" aria-label="曲名・アーティストで検索">
+        <button type="button" id="search-clear" class="search-clear" aria-label="検索をクリア" hidden>×</button>
+      </div>
     </div>
-    <div id="controls-body">
+    <p class="search-hint">曲名・アーティスト名・ひらがなでも探せます</p>
+    <div class="filter-row" id="group-filters" role="tablist" aria-label="行で絞り込み"></div>
+    <div class="controls-sub">
       <div class="sort-row" role="group" aria-label="並び順">
-        <span class="sort-label">並び順</span>
         <button type="button" class="sort-btn" data-sort="title">曲名順</button>
         <button type="button" class="sort-btn" data-sort="artist">アーティスト順</button>
       </div>
-      <div class="filter-row" id="group-filters" role="group" aria-label="行で絞り込み"></div>
-      <div class="filter-row initials" id="initial-filters" role="group" aria-label="頭文字で絞り込み"></div>
-      <div class="jump-row" id="jump-chips" role="group" aria-label="行へジャンプ"></div>
+      <button type="button" id="random-btn" class="random-btn small">🎲 ランダム</button>
       <p class="count" id="count"></p>
     </div>
   </section>

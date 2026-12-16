@@ -3,7 +3,6 @@
 const config = window.SITE_CONFIG || {};
 let songs = [];
 let activeGroup = "";    // 例: "あ行"。空文字は全て
-let activeInitial = "";  // 例: "あ"。空文字は全て
 let sortMode = "title"; // "artist" | "title"
 const selected = new Set(); // songs 配列のインデックス。検索・絞り込み変更後も保持
 let toastTimer = null;
@@ -142,7 +141,6 @@ function filteredSongs() {
   const query = normalize($("search").value.trim());
   return songs.filter((song) => {
     if (activeGroup && song.group !== activeGroup) return false;
-    if (activeInitial && song.initial !== activeInitial) return false;
     if (
       query &&
       !normalize(song.title).includes(query) &&
@@ -200,7 +198,8 @@ function renderArtistView(list, query) {
 function render() {
   const list = filteredSongs();
   const query = normalize($("search").value.trim());
-  $("count").innerHTML = `<strong>${list.length}</strong> / ${songs.length} 曲を表示中`;
+  $("count").innerHTML = `<strong>${list.length}</strong>曲ヒット`;
+  $("search-clear").hidden = !$("search").value;
   $("empty").hidden = list.length > 0;
   $("song-list").innerHTML =
     sortMode === "artist" ? renderArtistView(list, query) : renderTitleView(list, query);
@@ -223,81 +222,28 @@ function renderStats() {
 
 function buildFilters() {
   const groups = [...new Set(songs.map((s) => s.group).filter(Boolean))];
-  const initials = [...new Set(songs.map((s) => s.initial).filter(Boolean))];
-
+  const countOf = (g) => songs.filter((s) => s.group === g).length;
   const groupBox = $("group-filters");
   groupBox.innerHTML =
-    `<button type="button" class="filter-btn active" data-group="">すべて</button>` +
+    `<button type="button" class="filter-btn active" role="tab" data-group="">全て<span class="filter-count">${songs.length}</span></button>` +
     groups
       .map(
         (g) =>
-          `<button type="button" class="filter-btn" data-group="${escapeHtml(g)}">${escapeHtml(g)}</button>`
+          `<button type="button" class="filter-btn" role="tab" data-group="${escapeHtml(g)}">${escapeHtml(g)}<span class="filter-count">${countOf(g)}</span></button>`
       )
       .join("");
   groupBox.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-group]");
     if (!btn) return;
     activeGroup = btn.dataset.group;
-    activeInitial = "";
     syncFilterButtons();
     render();
   });
-
-  const initialBox = $("initial-filters");
-  initialBox.innerHTML = initials
-    .map(
-      (i) =>
-        `<button type="button" class="filter-btn" data-initial="${escapeHtml(i)}">${escapeHtml(i)}</button>`
-    )
-    .join("");
-  initialBox.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-initial]");
-    if (!btn) return;
-    activeInitial = activeInitial === btn.dataset.initial ? "" : btn.dataset.initial;
-    syncFilterButtons();
-    render();
-  });
-
-  // 頭文字（行）ジャンプチップ: 存在する行だけ
-  const jumpBox = $("jump-chips");
-  jumpBox.innerHTML =
-    `<span class="jump-label">ジャンプ</span>` +
-    groups
-      .map(
-        (g) =>
-          `<button type="button" class="jump-chip" data-jump="${escapeHtml(g)}">${escapeHtml(g.replace(/行$/, ""))}</button>`
-      )
-      .join("");
-  jumpBox.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-jump]");
-    if (!btn) return;
-    jumpToGroup(btn.dataset.jump);
-  });
-}
-
-function jumpToGroup(group) {
-  // 絞り込みで対象が消えている場合は絞り込みを解除してからジャンプ
-  let target = document.getElementById(`jump-${group}`);
-  if (!target) {
-    activeGroup = "";
-    activeInitial = "";
-    $("search").value = "";
-    syncFilterButtons();
-    render();
-    target = document.getElementById(`jump-${group}`);
-  }
-  if (!target) return;
-  const controlsHeight = $("controls").offsetHeight;
-  const y = target.getBoundingClientRect().top + window.scrollY - controlsHeight - 14;
-  window.scrollTo({ top: Math.max(y, 0), behavior: "smooth" });
 }
 
 function syncFilterButtons() {
   document.querySelectorAll("[data-group]").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.group === activeGroup);
-  });
-  document.querySelectorAll("[data-initial]").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.initial === activeInitial);
   });
 }
 
@@ -424,6 +370,11 @@ function pickRandom() {
 
 function setupControls() {
   $("search").addEventListener("input", render);
+  $("search-clear").addEventListener("click", () => {
+    $("search").value = "";
+    render();
+    $("search").focus();
+  });
   $("random-btn").addEventListener("click", pickRandom);
 
   document.querySelectorAll("[data-sort]").forEach((btn) => {
@@ -437,13 +388,6 @@ function setupControls() {
     });
   });
 
-  const collapseBtn = $("collapse-btn");
-  collapseBtn.addEventListener("click", () => {
-    const collapsed = $("controls").classList.toggle("collapsed");
-    collapseBtn.textContent = collapsed ? "▼" : "▲";
-    collapseBtn.setAttribute("aria-expanded", String(!collapsed));
-    collapseBtn.title = collapsed ? "検索パネルを開く" : "検索パネルを折りたたむ";
-  });
 
   // 曲タップで選択トグル（リストとランダム結果の両方）
   const onCardActivate = (e) => {
