@@ -1,0 +1,5852 @@
+[
+ {
+  "title": "EYE",
+  "artist": "Kanaria",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "愛くるしい",
+  "artist": "R+...",
+  "scale": "G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "あいつら全員同窓会",
+  "artist": "ずっと真夜中でいいのに。",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アイデンティティ",
+  "artist": "Kanaria",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "愛包ダンスホール",
+  "artist": "HIMEHINA",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アイボリー",
+  "artist": "Aqu3ra",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "曖昧劣情Lover",
+  "artist": "koyori(電ポルP)",
+  "scale": "＋4　Ｄ＃m サビ前Ｃm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "IRIS OUT",
+  "artist": "米津玄師",
+  "scale": "G#m サビAｍ",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "Awake Now",
+  "artist": "雄之助",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アウターサイエンス",
+  "artist": "じん",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アウトサイダー",
+  "artist": "Eve",
+  "scale": "F#m or A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "Aoi",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "青色絵具",
+  "artist": "くじら",
+  "scale": "E ラスF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "青と夏",
+  "artist": "Mrs GREEN APPLE",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アカイト",
+  "artist": "みきとP",
+  "scale": "-5 B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "ACUTE",
+  "artist": "黒うさP",
+  "scale": "A#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "悪魔の踊り方",
+  "artist": "キタニタツヤ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "阿修羅ちゃん",
+  "artist": "Ado",
+  "scale": "E",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "明日へ",
+  "artist": "Galileo Galilei",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アスノヨゾラ哨戒班",
+  "artist": "Orangestar",
+  "scale": "A上下",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "[A]ddiction",
+  "artist": "EVO+",
+  "scale": "Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "あなたしか見えないの",
+  "artist": "r-906",
+  "scale": "C♯ major",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "あなたのことをおしえて",
+  "artist": "キタニタツヤ",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アニマル",
+  "artist": "DECO*27",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "あの娘シークレット",
+  "artist": "Eve",
+  "scale": "F#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "あの日葬られた君と",
+  "artist": "雨沢レイ(Ray)",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アフターダーク",
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "雨とペトラ",
+  "artist": "バルーン",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "Alice in N.Y.",
+  "artist": "ひとしずく×やま△",
+  "scale": "A#m ラスBｍ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "Alice in 冷凍庫",
+  "artist": "Orangestar",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "ARROW",
+  "artist": "niki",
+  "scale": "G、Amir",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アンスロポフォビア",
+  "artist": "リスミー",
+  "scale": "G サビA#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "Untouchable",
+  "artist": "超学生",
+  "scale": "D",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アンダースタンド",
+  "artist": "ASIAN KANG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アンチグラビティーズ",
+  "artist": "sasakure.UK",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "UNDEAD",
+  "artist": "YOASOBI",
+  "scale": "D　みやこG＃",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "アンパンマンのマーチ",
+  "artist": "ドリーミング",
+  "scale": "G#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "絶望的状況で歌う 最期のアンパンマンマーチ",
+  "artist": "",
+  "scale": "E",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "unravel",
+  "artist": "TKfrom凛として時雨",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "あ"
+ },
+ {
+  "title": "いーあるふぁんくらぶ",
+  "artist": "みきとP",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "イカサマライフゲイム",
+  "artist": "KEMU",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "い〜や い〜や い〜や",
+  "artist": "Neru",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "Yes",
+  "artist": "FABLED NUMBER",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "Yellow",
+  "artist": "livetune",
+  "scale": "F？",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "いかないで",
+  "artist": "想太",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "イガク",
+  "artist": "原口沙輔",
+  "scale": "F#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "命ばっかり",
+  "artist": "ぬゆり",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "威風堂々",
+  "artist": "梅とら",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "一騎当千",
+  "artist": "梅とら",
+  "scale": "Gm、F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "一心不乱",
+  "artist": "梅とら",
+  "scale": "C＃m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "インドア系ならトラックメイカー",
+  "artist": "Yunomi&nicamoq",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "インビジブル",
+  "artist": "kemu",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "IN_MY_HEAD",
+  "artist": "なとり",
+  "scale": "Bm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "In Your Eyes",
+  "artist": "Osanzi",
+  "scale": "F#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "い"
+ },
+ {
+  "title": "ヴァンパイア",
+  "artist": "DECO*27",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "ヴァニタス",
+  "artist": "青栗鼠",
+  "scale": "G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "Weekender Girl",
+  "artist": "kz-livetune×八王子P",
+  "scale": "A ラスB",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "ヴィラン",
+  "artist": "てにをは",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "WAVE",
+  "artist": "niki",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "泡沫の夜",
+  "artist": "nqrse",
+  "scale": "G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "うつけ論争",
+  "artist": "獅子志司",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "虚ろを扇ぐ",
+  "artist": "獅子志司",
+  "scale": "F#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "うっせぇわ",
+  "artist": "Ado",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "uni",
+  "artist": "梓川",
+  "scale": "Bm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "UNO",
+  "artist": "阿萨Aza",
+  "scale": "G#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "ウミユリ海底譚",
+  "artist": "n-buna",
+  "scale": "A# ラスB",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "梅に鶯",
+  "artist": "r-906",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "裏表ラバーズ",
+  "artist": "wowaka",
+  "scale": "Em ラスサビFm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "ウルトラトレーラー",
+  "artist": "マサラダ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "う"
+ },
+ {
+  "title": "え？あぁ、そう。",
+  "artist": "蝶々P",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "hp",
+  "artist": "ナカノは4番",
+  "scale": "D",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エイリアンエイリアン",
+  "artist": "ナユタン星人",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "AAO",
+  "artist": "FABLED NUMBER",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "ECHO",
+  "artist": "Crusher-P",
+  "scale": "D#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エゴロック",
+  "artist": "すりぃ",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エゴロック long ver.",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "SOS",
+  "artist": "黛冬優子",
+  "scale": "E みやこA#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エバ",
+  "artist": "柊キライ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エビカニクス",
+  "artist": "ケロポンズ",
+  "scale": "C",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "ELECT",
+  "artist": "niki",
+  "scale": "-2 Fm　原キーGm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エレクトリック・ラブ",
+  "artist": "八王子P",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エメラルド",
+  "artist": "キタニタツヤ",
+  "scale": "D＃",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "えれくとりっく・えんじぇぅ",
+  "artist": "ヤスオP",
+  "scale": "C♯ minor",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エンヴィキャットウォーク",
+  "artist": "トーマ",
+  "scale": "G→A＃",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エンヴィーベイビー",
+  "artist": "Kanaria",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エンゼルフィッシュ",
+  "artist": "パトリチェフ",
+  "scale": "Bm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "遠心力",
+  "artist": "ナナホシ管弦楽団",
+  "scale": "Em→Fm ラスF#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "炎上アリス",
+  "artist": "マイキ",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "ENTERTAINER",
+  "artist": "I Don't Like Mondays.",
+  "scale": "Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "エンドレス",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "え"
+ },
+ {
+  "title": "オートファジー",
+  "artist": "柊キライ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "Overdose",
+  "artist": "なとり",
+  "scale": "Bm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "お気に召すまま",
+  "artist": "Eve",
+  "scale": "E",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おこちゃま戦争",
+  "artist": "ギガP",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おジャ魔女カーニバル!!",
+  "artist": "MAHO堂",
+  "scale": "Cm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おじゃま虫",
+  "artist": "DECO*27",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おちゃめ機能",
+  "artist": "ゴジマジP",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オツキミリサイタル",
+  "artist": "じん(自然の敵P)",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "乙女解剖",
+  "artist": "DECO*27",
+  "scale": "E、C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "乙女解剖 TeddyLoid Allies Remix",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "踊",
+  "artist": "Ado",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オドループ",
+  "artist": "フレデリック",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "踊れオーケストラ",
+  "artist": "YASUHIRO(康寛)",
+  "scale": "D ラスD#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "鬼ノ宴",
+  "artist": "友成空",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おねがいダーリン",
+  "artist": "ナナホシ管弦楽団",
+  "scale": "A",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オノマトペテン師",
+  "artist": "てにをは",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "表参道26時",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "おやすみ泣き声、さよなら歌姫",
+  "artist": "クリープハイプ",
+  "scale": "A#　ー３　G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オリオンをなぞる",
+  "artist": "UNISON SQUARE GARDEN",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オルターエゴ",
+  "artist": "Misumi",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オワラセナイト",
+  "artist": "フレデリック",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "女の子になりたい",
+  "artist": "まふまふ",
+  "scale": "F#　おねがいF「いい」ですか",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "Only　one",
+  "artist": "iri",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "オンリーワンダー",
+  "artist": "フレデリック",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "あ行",
+  "initial": "お"
+ },
+ {
+  "title": "Girls",
+  "artist": "EasyPop",
+  "scale": "C# ラスサビD",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "怪獣",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "怪獣の花唄",
+  "artist": "Vaundy",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "海底電光",
+  "artist": "Kai",
+  "scale": "A サビA# オチ①G# オチ②G ラスB",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "Casino",
+  "artist": "Azari",
+  "scale": "Em サビFm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "火炎",
+  "artist": "女王蜂",
+  "scale": "D",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "CocktaiL",
+  "artist": "XYZ",
+  "scale": "B ラスC",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カゲロウデイズ",
+  "artist": "じん",
+  "scale": "D E",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "微かなカオリ",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カタコト",
+  "artist": "sloppy dim",
+  "scale": "E",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "かっこよくなりたい",
+  "artist": "HoneyWorks",
+  "scale": "C ラスサビC#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カトラリー",
+  "artist": "有機酸",
+  "scale": "C# ラスD",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "かなしばりに遭ったら",
+  "artist": "あばらや",
+  "scale": "Bm",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "かなしみのなみにおぼれる",
+  "artist": "Neru",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カノン",
+  "artist": "柊マグネタイト",
+  "scale": "Bm C#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "花瓶に触れた",
+  "artist": "バルーン",
+  "scale": "Gm G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "花弁、それにまつわる音声",
+  "artist": "あばらや",
+  "scale": "F#m Em Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "奏",
+  "artist": "スキマスイッチ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "神っぽいな",
+  "artist": "ピノキオピー",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "神のまにまに",
+  "artist": "れるりり",
+  "scale": "G#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カメレオン",
+  "artist": "すりぃ",
+  "scale": "C# 落ちC",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "からくりピエロ",
+  "artist": "40mP",
+  "scale": "Cm サビDm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "Calc.",
+  "artist": "ジミーサムP",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "ガールフレンド・イン・ブルー",
+  "artist": "カラスヤサボウ",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カレシのジュード",
+  "artist": "syudou",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カロン",
+  "artist": "ねごと",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "可愛くてごめん",
+  "artist": "HoneyWorks",
+  "scale": "D みやこG#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "完全感覚Dreamer",
+  "artist": "ONE OK ROCK",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "勘冴えて悔しいわ",
+  "artist": "ずっと真夜中でいいのに。",
+  "scale": "F",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "カンタンナコト",
+  "artist": "THE ORAL CIGARETTES",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "か"
+ },
+ {
+  "title": "ギガンティックO.T.N",
+  "artist": "ギガP",
+  "scale": "C#m ラスDm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "「聴きたかったダンスミュージック、リキッドルームに」",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "如月アテンション",
+  "artist": "じん",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "GIFT",
+  "artist": "Mr.Children",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "気まぐれメルシィ",
+  "artist": "八王子P",
+  "scale": "A# ラスサビB",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "君色に染まる",
+  "artist": "TOKOTOKO(西沢さんP)",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "君の脈で踊りたかった",
+  "artist": "ピコン",
+  "scale": "Cm",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "君という花",
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "君に届け",
+  "artist": "flumpool",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "キミノオト",
+  "artist": "Heavenz",
+  "scale": "-3　F",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "君の街まで",
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "Gimme×Gimme",
+  "artist": "八王子P×Giga",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "G4L",
+  "artist": "Giga",
+  "scale": "E",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "逆光",
+  "artist": "Ado",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "きゅうくらりん",
+  "artist": "いよわ",
+  "scale": "E　ラスF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "共犯者",
+  "artist": "カラスヤサボウ",
+  "scale": "Ｇ＃m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "強風オールバック",
+  "artist": "ゆこぴ",
+  "scale": "Em 　みやこ A#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "狂乱 Hey Kids !!",
+  "artist": "THE ORAL CIGARETTES",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "キリトリセン",
+  "artist": "40mP",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "キレキャリオン",
+  "artist": "ポリスピカデリー",
+  "scale": "F#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "KING",
+  "artist": "Kanaria",
+  "scale": "A＃　ラスB",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "KING Remix",
+  "artist": "",
+  "scale": "A#",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "キングスレイヤー",
+  "artist": "マイキP",
+  "scale": "C#m サビDm ラスサビ前C#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "金星のダンス",
+  "artist": "ナユタン星人",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "金木犀",
+  "artist": "くじら",
+  "scale": "F→F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "金曜日のおはよう",
+  "artist": "HoneyWorks",
+  "scale": "G#上下",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "き"
+ },
+ {
+  "title": "クイーンオブハート",
+  "artist": "奏音69",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "GURU",
+  "artist": "じん",
+  "scale": "E ラスサビF#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "傀儡阿修羅",
+  "artist": "柊マグネタイト",
+  "scale": "Cm→Gm→F#m？ D#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "GLIDE",
+  "artist": "niki",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "グッバイ宣言",
+  "artist": "Chinozo",
+  "scale": "F サビF#、A#→B→C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "クネクネ",
+  "artist": "Raon",
+  "scale": "G#m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "グラスアート",
+  "artist": "パトリチェフ",
+  "scale": "Gm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "クリスマス？なにそれ？美味しいの？",
+  "artist": "ヒャダイン",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "くるみ☆ぽんちお",
+  "artist": "まだ仔",
+  "scale": "A#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "クレイジー・ビート",
+  "artist": "さつき が てんこもり",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "quiet room",
+  "artist": "有機酸",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "群青",
+  "artist": "YOASOBI",
+  "scale": "A＃　ラスB　オク上オク下",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "く"
+ },
+ {
+  "title": "月光潤色ガール",
+  "artist": "れるりり",
+  "scale": "D#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "け"
+ },
+ {
+  "title": "GETCHA!",
+  "artist": "Giga & KIRA",
+  "scale": "C→D#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "け"
+ },
+ {
+  "title": "げのげ",
+  "artist": "なきそ",
+  "scale": "B",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "け"
+ },
+ {
+  "title": "ケロケ論リー。",
+  "artist": "泣き虫☔︎",
+  "scale": "D D#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "け"
+ },
+ {
+  "title": "限界曼荼羅",
+  "artist": "烏屋茶房",
+  "scale": "F",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "か行",
+  "initial": "け"
+ },
+ {
+  "title": "小悪魔だってかまわない！",
+  "artist": "めいちゃん",
+  "scale": "D D#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "高音厨音域テスト",
+  "artist": "木村わいP",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "極楽浄土",
+  "artist": "GARNiDELiA",
+  "scale": "F#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "ゴーゴー幽霊船",
+  "artist": "米津玄師",
+  "scale": "Dm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "ゴーストルール",
+  "artist": "DECO*27",
+  "scale": "Em→F#m ラスサビGm→G#m　最後Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "心予報",
+  "artist": "Eve",
+  "scale": "A# B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "心做し",
+  "artist": "蝶々P",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "ココロ＊パレット",
+  "artist": "40mP",
+  "scale": "F# ラスサビG　+5 B ラスC",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "虎視眈々",
+  "artist": "梅とら",
+  "scale": "＋3 F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "GOATLIKE",
+  "artist": "Somari",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "ゴー・トゥー・大都会",
+  "artist": "ニャン･トンロン,月裏",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "孤独毒毒",
+  "artist": "syudou",
+  "scale": "Cm ラスC#m",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "ゴールデンタイムラバー",
+  "artist": "スキマスイッチ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "コールボーイ",
+  "artist": "syudou",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "混沌ブギ",
+  "artist": "jon-YAKITORY",
+  "scale": "C ラスC#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "か行",
+  "initial": "こ"
+ },
+ {
+  "title": "サイコ",
+  "artist": "超学生",
+  "scale": "D#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "Satisfaction",
+  "artist": "kz",
+  "scale": "G#",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サイバーパンクデッドボーイ",
+  "artist": "マイキP",
+  "scale": "G# ラストA",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "雑魚",
+  "artist": "柊マグネタイト",
+  "scale": "Gm　みやこ C#ｍ",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サターン",
+  "artist": "ずっと真夜中でいいのに。",
+  "scale": "Fm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "Summer Rain",
+  "artist": "oga",
+  "scale": "－4 Cm ラスC#m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サマータイムレコード",
+  "artist": "じん",
+  "scale": "D サビE",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "さよなら、花泥棒さん",
+  "artist": "メル",
+  "scale": "G# ラスA",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "さよならフロンティア",
+  "artist": "Galileo Galilei",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "さよならミッドナイト",
+  "artist": "大柴広己",
+  "scale": "G#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サラマンダー",
+  "artist": "DECO*27",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サラマンダー 3MinutesRemix",
+  "artist": "DECO*27 / TAKU INOUE",
+  "scale": "Bm→ラスサビCm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "サリシノハラ",
+  "artist": "みきとP",
+  "scale": "C# 、 -5 C#上下",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "39みゅーじっく！",
+  "artist": "みきとP",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "さ"
+ },
+ {
+  "title": "Secret Answer",
+  "artist": "XYZ",
+  "scale": "Am",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シークレットシークレット",
+  "artist": "Perfume",
+  "scale": "Ｆ＃ｍ",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "Secret Lie",
+  "artist": "Osanzi",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "shake it！",
+  "artist": "emon",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "システマティック・ラヴ",
+  "artist": "かめりあ",
+  "scale": "F#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シーソーゲーム",
+  "artist": "Mr.Children",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ジェニ",
+  "artist": "¿?shimon",
+  "scale": "Dm　G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シックス・フィート・アンダー",
+  "artist": "Aqu3ra",
+  "scale": "A＃ ラスB",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ジッタードール",
+  "artist": "niki",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シニカルナイトプラン",
+  "artist": "Ayase",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シネマ",
+  "artist": "Ayase",
+  "scale": "A# ラスD、ラスサビD#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ジブラ",
+  "artist": "すりぃ",
+  "scale": "Bmin2",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ジャガーノート",
+  "artist": "夏代孝明",
+  "scale": "＋3　D",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "Just Be Friends",
+  "artist": "Dixie Flatline",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "Shadow Shadow",
+  "artist": "Azari",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シャルル",
+  "artist": "バルーン",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ジャンキーナイトタウンオーケストラ",
+  "artist": "すりぃ",
+  "scale": "C# サビD#　オチD",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シャンティ",
+  "artist": "wotaku",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "十面相",
+  "artist": "YM",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シュガーバイン",
+  "artist": "Dixie Flatline",
+  "scale": "D＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シュガーソングとビターステップ",
+  "artist": "UNISON SQUARE GARDEN",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "春雷",
+  "artist": "米津玄師",
+  "scale": "Fm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "春嵐",
+  "artist": "john",
+  "scale": "Cm ラスサビDm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "純情スカート",
+  "artist": "40mP",
+  "scale": "G# サビA#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "唱",
+  "artist": "Ado",
+  "scale": "A#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "食虫植物",
+  "artist": "理芽",
+  "scale": "F#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "ショコラと隕石",
+  "artist": "monaca:factory",
+  "scale": "Ｂm りぶ＋５　Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "少女レイ",
+  "artist": "みきとP",
+  "scale": "E上F or A→A#、E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "Show Time",
+  "artist": "Osanzi",
+  "scale": "G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "しるし",
+  "artist": "Mr.Children",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シリョクケンサ",
+  "artist": "40mP",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シル・ヴ・プレジデント",
+  "artist": "P丸様",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "侵蝕",
+  "artist": "niki",
+  "scale": "Gm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "真生活",
+  "artist": "案山子",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "新時代",
+  "artist": "Ado",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "新宿シック",
+  "artist": "Task",
+  "scale": "A#m サビBm　ラスDm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シンデレラ",
+  "artist": "DECO*27",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "シンデレラ Giga",
+  "artist": "",
+  "scale": "F ラスサビ多分F#？",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "死んでしまったんだ",
+  "artist": "椎乃味醂",
+  "scale": "Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "人生リセットボタン",
+  "artist": "kemu",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "し"
+ },
+ {
+  "title": "水星",
+  "artist": "tofubeats",
+  "scale": "B",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "彗星ハネムーン",
+  "artist": "ナユタン星人",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "Sweet Devil",
+  "artist": "八王子P",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "スイートマジック",
+  "artist": "Junky",
+  "scale": "G サビG#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "ずうっといっしょ！",
+  "artist": "キタニタツヤ",
+  "scale": "Gm サビAm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "スカイライン",
+  "artist": "higuma",
+  "scale": "A#",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "スカイクロウラー",
+  "artist": "ぽてんしゃる0",
+  "scale": "G#m ラスサビAm　（-4)",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "スキスキ絶頂症",
+  "artist": "koyori(電ポルP)",
+  "scale": "F＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "好き！雪！本気マジック",
+  "artist": "Mitchie M",
+  "scale": "D　みやこG＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "STAY TUNE",
+  "artist": "Suchmos",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "ストリーミングハート",
+  "artist": "DECO*27",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "snooze",
+  "artist": "wotaku",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "スパイス",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "Spending_all_my_time",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "ズルい幻",
+  "artist": "めいちゃん",
+  "scale": "入りとサビE D# ラスサビF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "すろぉもぉしょん",
+  "artist": "ピノキオピー",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "SWAG",
+  "artist": "Dopam!ne",
+  "scale": "D#m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "す"
+ },
+ {
+  "title": "星間飛行",
+  "artist": "ランカ・リー",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "聖槍爆裂ボーイ",
+  "artist": "れるりり,もじゃ",
+  "scale": "G　男性キー　C＃",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "絶対敵対メチャキライヤー",
+  "artist": "メドミア",
+  "scale": "A#m　 +2キー Cm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "セツナトリップ",
+  "artist": "Last Note.",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "絶頂讃歌",
+  "artist": "和ぬか",
+  "scale": "G#　　　F　-3",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "セレナーデ",
+  "artist": "なとり",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "全力少年",
+  "artist": "スキマスイッチ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "センティメント",
+  "artist": "ポリスピカデリー",
+  "scale": "A#m 時間は僕「の」とwhoa oh「oh」1個上げ",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "せ"
+ },
+ {
+  "title": "想像フォレスト",
+  "artist": "じん",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "さ行",
+  "initial": "そ"
+ },
+ {
+  "title": "ソラニン",
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "さ行",
+  "initial": "そ"
+ },
+ {
+  "title": "ダイダイダイダイダイキライ",
+  "artist": "雨良",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "太陽系デスコ",
+  "artist": "ナユタン星人",
+  "scale": "BラスサビC",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "だいじょばない",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "TAXI",
+  "artist": "tofubeats",
+  "scale": "F#m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "だいしきゅーだいしゅき",
+  "artist": "femme fatale",
+  "scale": "C みやこF#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダウナーウィッチ",
+  "artist": "廉",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "Down",
+  "artist": "メガテラ・ゼロ",
+  "scale": "Em 転調F#m　Bm,途中C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダーリン",
+  "artist": "須田景凪",
+  "scale": "C# 転調D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダーリンゲームオーバーラブ",
+  "artist": "マイキ",
+  "scale": "Ｅ　サビＦ　ラスＦ＃",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダーリンダンス",
+  "artist": "かいりきベア",
+  "scale": "E上下 サビF# ラスG",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "第六感",
+  "artist": "Reol",
+  "scale": "G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "絶え間なく藍色",
+  "artist": "獅子志司",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "W/X/Y",
+  "artist": "Tani Yuuki",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "脱法ロック",
+  "artist": "Neru",
+  "scale": "D#m サビFm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "多分、風。",
+  "artist": "サカナクション",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "だんこ3兄弟",
+  "artist": "茂森あゆみ,速水けんたろう",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "Dance With Me",
+  "artist": "Osanzi",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "DANZEN!ふたりはプリキュア",
+  "artist": "五條真由美",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダンス・デカダンス",
+  "artist": "Chevon",
+  "scale": "F#ｍ",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "ダンスロボットダンス",
+  "artist": "ナユタン星人",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "た"
+ },
+ {
+  "title": "CH4NGE",
+  "artist": "Giga",
+  "scale": "F#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "地球最後の告白を",
+  "artist": "kemu",
+  "scale": "A#→B ラスC",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "チルドレンレコード",
+  "artist": "じん",
+  "scale": "B サビC＃　ラスサビD",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "チルドレンレコード【Re:boot】",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "チューリングラブ",
+  "artist": "ナナヲアカリ",
+  "scale": "Em　みやこA#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "中毒性のチュウ",
+  "artist": "すりぃ",
+  "scale": "Cm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "Chip Tears",
+  "artist": "U-ji aka RaychoruiP",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "チョコレートミルク",
+  "artist": "あぷえら",
+  "scale": "D#→E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "チョコレーション",
+  "artist": "Tensions",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "ち"
+ },
+ {
+  "title": "ツギハギスタッカート",
+  "artist": "とあ",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "つ"
+ },
+ {
+  "title": "daze",
+  "artist": "じん",
+  "scale": "C#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "帝国少女",
+  "artist": "R Sound Design",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "帝国少女 JAZZ Remix",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "DAYBREAK FRONTLINE",
+  "artist": "Orangestar",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "Disco FLO",
+  "artist": "梓川",
+  "scale": "Gm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "Dec.",
+  "artist": "Kanaria",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "テオ",
+  "artist": "Omoi",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "出来心",
+  "artist": "ポリスピカデリー",
+  "scale": "F",
+  "jasrac": "unknown",
+  "nextone": "ng",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "DECORATOR",
+  "artist": "livetune",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "Tell Your World",
+  "artist": "livetune",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "デジタルモグラ",
+  "artist": "ゲスの極み乙女",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "デスペレート",
+  "artist": "TeddyLoid,Giga",
+  "scale": "G＃　ラスA",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "テトリス",
+  "artist": "柊マグネタイト",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "デビットビット",
+  "artist": "アボガド6",
+  "scale": "G?",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "デリヘル呼んだら君が来た",
+  "artist": "ナナホシ管弦楽団",
+  "scale": "C D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "テレキャスタービーボーイ",
+  "artist": "すりぃ",
+  "scale": "C＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "手をたたけ",
+  "artist": "NICO Touches the Walls",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "天才ロック",
+  "artist": "烏屋茶房",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "天使の翼。",
+  "artist": "A4。",
+  "scale": "Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "転生林檎",
+  "artist": "ピノキオピー",
+  "scale": "Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "天体観測",
+  "artist": "BUMP OF CHICKEN",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "天天天国地獄国",
+  "artist": "ななひら&P丸様。",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "て"
+ },
+ {
+  "title": "トゥインクル",
+  "artist": "Junky",
+  "scale": "G ラスサビA",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "twinkle night",
+  "artist": "nyankobrq&yaca",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "TOKYO GIRL",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "トーキョーゲットー",
+  "artist": "Eve",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "トウキョウ・シャンディ・ランデヴ",
+  "artist": "MAISONdes",
+  "scale": "C#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "東京テディベア",
+  "artist": "Neru",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "刀ピークリスマスのテーマソング2022",
+  "artist": "ピーナッツくん",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "東京フラッシュ",
+  "artist": "Vaundy",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "どうにかなっちゃいそう！",
+  "artist": "NOMELON NOLEMON",
+  "scale": "C＃　みやこG　ラスA",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "透明中毒",
+  "artist": "ive",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ときめきブローカー",
+  "artist": "P丸様。",
+  "scale": "C# みやこＧ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "トキヲ・ファンカ",
+  "artist": "takamatt",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ド屑",
+  "artist": "なきそ",
+  "scale": "C#",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "DOGMA",
+  "artist": "wotaku",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "毒占欲",
+  "artist": "DECO*27",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "とても素敵な六月でした",
+  "artist": "Eight",
+  "scale": "D#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ドナーソング",
+  "artist": "れるりり,もじゃ",
+  "scale": "Fm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ドーナツホール",
+  "artist": "ハチ",
+  "scale": "Bm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ドーピングダンス",
+  "artist": "STEAKA",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ドラマツルギー",
+  "artist": "Eve",
+  "scale": "D#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "トリノコシティ",
+  "artist": "40mP",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ドレミファロンド",
+  "artist": "40mP",
+  "scale": "D# ラスサビF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "drop pop candy",
+  "artist": "Giga,Reol",
+  "scale": "F＃m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "頓珍漢の宴",
+  "artist": "ピノキオピー",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "トンデモワンダーズ",
+  "artist": "sasakure . UK",
+  "scale": "G ラスサビA#",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "た行",
+  "initial": "と"
+ },
+ {
+  "title": "ナーヴ・インパルス",
+  "artist": "ポリスピカデリー",
+  "scale": "D#　＋5 G# みやこA",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "Nightmare",
+  "artist": "Azari",
+  "scale": "G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "ナイトルール",
+  "artist": "煮ル果実",
+  "scale": "A",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "NIGHT DANCER",
+  "artist": "imase",
+  "scale": "Gm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "ナチュラルに恋して",
+  "artist": "Perfume",
+  "scale": "Aマイナー",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "夏空",
+  "artist": "Galileo Galilei",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "夏に去りし君を想フ",
+  "artist": "baker",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "夏は雨晒し",
+  "artist": "りぶ",
+  "scale": "G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "撫でんな",
+  "artist": "柊マグネタイト",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "ナンセンス文学",
+  "artist": "Eve",
+  "scale": "D上下",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "な行",
+  "initial": "な"
+ },
+ {
+  "title": "ニア",
+  "artist": "夏代孝明",
+  "scale": "F#→C# ラスサビD",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "二次元ドリームフィーバー",
+  "artist": "PolyphonicBranch",
+  "scale": "G サビA",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "偽物人間40号",
+  "artist": "¿?shimon",
+  "scale": "F ラスサビF#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "二息歩行",
+  "artist": "DECO*27",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "日本の夏",
+  "artist": "平田義久",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "猫猫的宇宙論",
+  "artist": "ナユタン星人",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "ニュートンダンス",
+  "artist": "ナユタン星人&Chinozo",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "人間みたいね",
+  "artist": "キタニタツヤ",
+  "scale": "G#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "に"
+ },
+ {
+  "title": "Navy",
+  "artist": "雄之助",
+  "scale": "A ラスA#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ネイティブダンサー",
+  "artist": "サカナクション",
+  "scale": "Ｄ",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ネトゲ廃人シュプレヒコール",
+  "artist": "さつき が てんこもり",
+  "scale": "Bm  MMPK Am ラスＣｍ",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ねぇ ねぇ ねぇ。",
+  "artist": "ピノキオピー",
+  "scale": "G　ラスG#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ネオネオン",
+  "artist": "DECO*27",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ネクストネスト",
+  "artist": "さつき が てんこもり",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ネハン",
+  "artist": "雄之助",
+  "scale": "A＃m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "ねむるまち feat.yama",
+  "artist": "くじら",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "眠れない夜に",
+  "artist": "40mP",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "ね"
+ },
+ {
+  "title": "脳漿炸裂ガール",
+  "artist": "れるりり",
+  "scale": "G＃ サビA# ラスサビB",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "な行",
+  "initial": "の"
+ },
+ {
+  "title": "No title",
+  "artist": "Reol",
+  "scale": "C♯ minor",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "の"
+ },
+ {
+  "title": "ノルカ／／ソルカ",
+  "artist": "梓川",
+  "scale": "G サビA",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "な行",
+  "initial": "の"
+ },
+ {
+  "title": "ノロ",
+  "artist": "¿?shimon",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "の"
+ },
+ {
+  "title": "ノンブレス・オブリージュ",
+  "artist": "ピノキオピー",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "な行",
+  "initial": "の"
+ },
+ {
+  "title": "Half Step",
+  "artist": "livetune",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Packaged",
+  "artist": "livetune",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハイファイレイヴァー",
+  "artist": "EasyPop",
+  "scale": "F# ラスサビG",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "敗北の少年",
+  "artist": "kemu",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "はいよろこんで",
+  "artist": "こっちのけんと",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハウトゥー世界征服",
+  "artist": "Neru",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "爆笑",
+  "artist": "syudou",
+  "scale": "F#、G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Butter-Fly",
+  "artist": "和田光司",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "PARTY ROCK ETERNITY",
+  "artist": "八王子P",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "808",
+  "artist": "Suchmos",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "バッドシャーク",
+  "artist": "niki",
+  "scale": "A#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "バッド・ダンス・ホール",
+  "artist": "カラスヤサボウ",
+  "scale": "C　C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハッピーシンセサイザ",
+  "artist": "EasyPop",
+  "scale": "F",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "花束",
+  "artist": "back number",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "花となれ",
+  "artist": "雄之助",
+  "scale": "G#m or D#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "花になれ",
+  "artist": "flumpool",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "HANABI",
+  "artist": "Mr.Children",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハマナスの花",
+  "artist": "Galileo Galilei",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "バニー",
+  "artist": "すりぃ",
+  "scale": "F 落ちE",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Bunny Girl",
+  "artist": "AKASAKI",
+  "scale": "Fm ラスF#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "パメラ",
+  "artist": "バルーン",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハム太郎とっとこうた",
+  "artist": "ハムちゃんず",
+  "scale": "A",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "パラサイト",
+  "artist": "DECO*27",
+  "scale": "D　D#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "パラストライア",
+  "artist": "ノイ",
+  "scale": "C ラスサビC#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "BALALAIKA",
+  "artist": "9Lana",
+  "scale": "Em",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "バレリーコ",
+  "artist": "みきとP",
+  "scale": "A#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "遥か彼方",
+  "artist": "ASIAN KUNG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "春を告げる",
+  "artist": "yama",
+  "scale": "C#、F# ラスサビD",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Pallet",
+  "artist": "みかん汁",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "＊ハロー、プラネット。",
+  "artist": "sasakure.UK",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Hello,Worker",
+  "artist": "KEI",
+  "scale": "＋５　D",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ハングリーニコル",
+  "artist": "煮ル果実",
+  "scale": "Bmin",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "晩餐歌",
+  "artist": "tuki.",
+  "scale": "G# ラスサビA",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "パンダヒーロー",
+  "artist": "ハチ",
+  "scale": "＋３　Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "Hand in Hand",
+  "artist": "livetune",
+  "scale": "D＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "は"
+ },
+ {
+  "title": "ビーバー",
+  "artist": "すりぃ",
+  "scale": "Gm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "Beat Eater",
+  "artist": "ポリスピカデリー",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ピースサイン",
+  "artist": "",
+  "scale": "Cm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "PIECES OF A DREAM",
+  "artist": "Chemistry",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "被害妄想携帯女子（笑）",
+  "artist": "ギガP",
+  "scale": "A＃ｍ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ピッカーン！",
+  "artist": "Giga,TeddyLoid&櫻坂46",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ビック・ラブ・ミュージック",
+  "artist": "猫舘 こたつ",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "人マニア",
+  "artist": "原口沙輔",
+  "scale": "F#m サビD#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "独りんぼエンヴィー",
+  "artist": "koyori(電ポルP)",
+  "scale": "E→G ラスサビG#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ヒステリックナイトガール",
+  "artist": "PSYQUI",
+  "scale": "G#m サビAm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ヒバナ",
+  "artist": "DECO*27",
+  "scale": "D#m サビF#m ラスサビGm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ヒビカセ",
+  "artist": "Giga,Reol",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ヒビカセ×ECHO",
+  "artist": "",
+  "scale": "D#m or F# (ヒビカセ) Dm(ECHO)",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ビビデバ",
+  "artist": "星街すいせい",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "秒針",
+  "artist": "nqrse",
+  "scale": "Em",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "秒針を噛む",
+  "artist": "ずっと真夜中でいいのに。",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "病名は愛だった",
+  "artist": "Neru",
+  "scale": "D　Bm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "Beyond the way",
+  "artist": "Giga",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ビリビリ",
+  "artist": "すりぃ",
+  "scale": "F#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ひ"
+ },
+ {
+  "title": "ファインダー",
+  "artist": "livetune",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "FUNNY GOLD",
+  "artist": "Suchmos",
+  "scale": "C＃",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Fantastic future",
+  "artist": "田村ゆかり",
+  "scale": "F#　みやこC",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "VVS",
+  "artist": "ChroNoiR",
+  "scale": "Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Fire◎Flower",
+  "artist": "halyosy",
+  "scale": "D＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Fireworks",
+  "artist": "EXILE",
+  "scale": "Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "フィクサー",
+  "artist": "ぬゆり",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "フィラデルフィア",
+  "artist": "wotaku",
+  "scale": "C",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "風",
+  "artist": "Guiano",
+  "scale": "C#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Booo!",
+  "artist": "TOKOTOKO(西沢さんP)",
+  "scale": "F　ラスサビ",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "fake face dance music",
+  "artist": "音田雅則",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Fairytale,",
+  "artist": "BuzzG",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "フォニイ",
+  "artist": "ツミキ",
+  "scale": "G→F#→G#\nC→D サビF 落ちサビE ラスサビF#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "不可幸力",
+  "artist": "Vaundy",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "福音",
+  "artist": "wotaku",
+  "scale": "Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プシ",
+  "artist": "r-906",
+  "scale": "C# サビC",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "不条理パレード",
+  "artist": "ちょの/村脇優",
+  "scale": "G&F#  最終サビG#&G",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "不自然なガール",
+  "artist": "Perfume",
+  "scale": "F#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "不毛！",
+  "artist": "ぽてんしゃる0",
+  "scale": "C♯ minor",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "無頼ック自己ライザー REMIX",
+  "artist": "じーざすP",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "無頼ック自己ライザー",
+  "artist": "じーざすP",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "フラジール",
+  "artist": "ぬゆり",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プラネテス",
+  "artist": "seiza",
+  "scale": "B",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "＋♂",
+  "artist": "ギガP",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "不埒な喝采",
+  "artist": "ポリスピカデリー",
+  "scale": "D#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Black Out",
+  "artist": "Azari",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "flos",
+  "artist": "R Sound Design",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "ブループラネット",
+  "artist": "DECO*27",
+  "scale": "C#m ラスDｍ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "BRAIN",
+  "artist": "Kanaria",
+  "scale": "F ラスF#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "Blessing",
+  "artist": "",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "ブレス・ユア・ブレス",
+  "artist": "和田たけあき",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プレイ",
+  "artist": "giga",
+  "scale": "りぶGメジャー　ハイLOW　ー７",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "ブレインロット",
+  "artist": "東京真中",
+  "scale": "Fm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プロトディスコ",
+  "artist": "ぬゆり",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プロポーズ",
+  "artist": "なとり",
+  "scale": "Dm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "プロポーズ",
+  "artist": "内緒のピアス",
+  "scale": "Fm→G#m→Am",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "ブリキノダンス",
+  "artist": "日向電工",
+  "scale": "D#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "ブリキノダンス Remix",
+  "artist": "ショウタロウ STRremix",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "FREELY TOMORROW",
+  "artist": "Mitchie M",
+  "scale": "F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ふ"
+ },
+ {
+  "title": "veil",
+  "artist": "須田景凪",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "ヘッドフォンアクター",
+  "artist": "じん",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "ヘテロスタシス",
+  "artist": "ChroNoiR",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "ベノム",
+  "artist": "かいりきベア",
+  "scale": "G# サビA#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "p.h.",
+  "artist": "SEVENTHLINKS",
+  "scale": "D ラスE",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "へべれけジャンキー",
+  "artist": "syudou",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "HELP!!",
+  "artist": "なとり",
+  "scale": "C#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "へ"
+ },
+ {
+  "title": "VOICE",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "放課後ストライド",
+  "artist": "Last Note.",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "僕と花",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "ボクノート",
+  "artist": "スキマスイッチ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "ホシアイ",
+  "artist": "レフティーモンスター",
+  "scale": "D",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "星に願いを",
+  "artist": "flumpool",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "ボッカデラベリタ",
+  "artist": "柊キライ",
+  "scale": "D#　ニコカラG#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "ボッカデラべリタ Remix",
+  "artist": "工事中 Remix",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "PONPONPON",
+  "artist": "きゃりーぱみゅぱみゅ",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "は行",
+  "initial": "ほ"
+ },
+ {
+  "title": "真赤",
+  "artist": "My Hair is Bad",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "magnet",
+  "artist": "minato(流星P)",
+  "scale": "Bm　みやこFm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "マーシャル・マキシマイザー",
+  "artist": "柊マグネタイト",
+  "scale": "F#→G#",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "Masked bitcH",
+  "artist": "ギガP",
+  "scale": "Gm",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "マカロン",
+  "artist": "ATOLS",
+  "scale": "C#　Remix B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "マジか！",
+  "artist": "梓川",
+  "scale": "F＃ｍ　G#m",
+  "jasrac": "ok",
+  "nextone": "ng",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "またねクレセント",
+  "artist": "しいか",
+  "scale": "E→G＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "マトリョシカ",
+  "artist": "ハチ",
+  "scale": "G#m サビBm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "まなざしは光",
+  "artist": "キタニタツヤ",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "マフィア",
+  "artist": "wotaku",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "魔法少女とチョコレゐト",
+  "artist": "ピノキオピー",
+  "scale": "F#m ラスサビGm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "まにまに",
+  "artist": "r-906",
+  "scale": "Fm→Gｍ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "丸の内サディスティック",
+  "artist": "椎名林檎",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "回る空うさぎ",
+  "artist": "Orangestar",
+  "scale": "C＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "回レ！雪月花",
+  "artist": "歌組雪月花",
+  "scale": "G#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "ま"
+ },
+ {
+  "title": "MINT",
+  "artist": "Suchmos",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "三日月ステップ",
+  "artist": "r-906",
+  "scale": "G#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "右肩の蝶",
+  "artist": "のりぴー",
+  "scale": "Em　ラスFｍ",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "右に曲ガール",
+  "artist": "はるふり",
+  "scale": "D サビF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "水色侵略",
+  "artist": "ナユタン星人",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "ミュージック",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "ミュージックミュージック",
+  "artist": "とあ",
+  "scale": "C# ラスD",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "み"
+ },
+ {
+  "title": "無限∞VISION",
+  "artist": "40mP",
+  "scale": "G# ラスサビA",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "む"
+ },
+ {
+  "title": "MOVE",
+  "artist": "FABLED NUMBER",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "む"
+ },
+ {
+  "title": "名神Drive",
+  "artist": "Lo-KeyBoi",
+  "scale": "G",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メグメグ☆ファイアーエンドレスナイト",
+  "artist": "samfree",
+  "scale": "A",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メーベル",
+  "artist": "バルーン",
+  "scale": "Cm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メビウス",
+  "artist": "柊キライ",
+  "scale": "F",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "Mela!",
+  "artist": "緑黄色社会",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メランコリック",
+  "artist": "Junky",
+  "scale": "F D#、F ラスサビG#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メルティランドナイトメア",
+  "artist": "はるまきごはん",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "Melty Magic",
+  "artist": "picco",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メルト",
+  "artist": "ryo",
+  "scale": "D",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メルト CPK! Remix",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メロウ",
+  "artist": "須田景凪",
+  "scale": "G＃　サビA＃",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "メンヘラじゃないもん！",
+  "artist": "勇魚",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "め"
+ },
+ {
+  "title": "妄想感傷代償連盟",
+  "artist": "DECO*27",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "妄想税",
+  "artist": "DECO*27",
+  "scale": "C# D D#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "妄想疾患■ガール",
+  "artist": "もじゃ",
+  "scale": "A#m ラスBm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "妄想スケッチ",
+  "artist": "40mP",
+  "scale": "D＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モエチャッカファイア",
+  "artist": "弌誠",
+  "scale": "D ラスD#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モザイクロール",
+  "artist": "DECO*27",
+  "scale": "G サビA# ラスサビB、Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モザイクロール Reloaded",
+  "artist": "DECO*27",
+  "scale": "G サビA# ラスサビB、Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モス",
+  "artist": "サカナクション",
+  "scale": "Fm",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モノクロトーキョー",
+  "artist": "サカナクション",
+  "scale": "F＃m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "MOTTAI",
+  "artist": "真島ゆろ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "morning",
+  "artist": "雨のパレード",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "モニタリング",
+  "artist": "DECO*27",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ま行",
+  "initial": "も"
+ },
+ {
+  "title": "ヤミタイガール",
+  "artist": "れるりり",
+  "scale": "＋6 Gm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "や"
+ },
+ {
+  "title": "ヤンキーボーイ・ヤンキーガール",
+  "artist": "トーマ",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "や"
+ },
+ {
+  "title": "Ur-Style",
+  "artist": "DATEKEN",
+  "scale": "-3 B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "YOU & I",
+  "artist": "メガテラ・ゼロ",
+  "scale": "B Minor",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "誘蛾灯",
+  "artist": "烏屋茶房",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "ユリイカ",
+  "artist": "サカナクション",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "幽霊東京",
+  "artist": "Ayase",
+  "scale": "A# 半音下がり A有り　ラスB",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "夕景イエスタデイ",
+  "artist": "じん",
+  "scale": "F#m サビG#m ラスA#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "you′re hero",
+  "artist": "マイキ",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "夢地図",
+  "artist": "40mP",
+  "scale": "A#",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "ゆ"
+ },
+ {
+  "title": "酔いどれ知らず",
+  "artist": "Kanaria",
+  "scale": "F#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "浴槽とネオンテトラ",
+  "artist": "REISAI",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "吉原ラメント",
+  "artist": "亜沙",
+  "scale": "C# ラスサビD",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "吉原ラメント piano ver.",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "YONA YONA DANCE",
+  "artist": "和田アキ子",
+  "scale": "C#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜咄ディセイブ",
+  "artist": "じん",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜もすがら君想う",
+  "artist": "TOKOTOKO(西沢さんP)",
+  "scale": "-5 F F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜撫でるメノウ",
+  "artist": "Ayase",
+  "scale": "-5 A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜に駆ける",
+  "artist": "YOASOBI",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜の踊り子",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "夜の鼓動",
+  "artist": "FABLED NUMBER",
+  "scale": "F＃",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "ヨンジュウナナ",
+  "artist": "みきとP",
+  "scale": "-5 C",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "や行",
+  "initial": "よ"
+ },
+ {
+  "title": "Lamb.",
+  "artist": "GARNiDELiA",
+  "scale": "A#",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ライカ",
+  "artist": "yamada",
+  "scale": "E　＋3 G major",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ライトダンス",
+  "artist": "サカナクション",
+  "scale": "G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "LiFE",
+  "artist": "Osanzi",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "Life goes on~side K~",
+  "artist": "Chemistry",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ライラック",
+  "artist": "Mrs.GREEN APPLE",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラヴィ",
+  "artist": "すりぃ",
+  "scale": "C#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラヴィット",
+  "artist": "ピノキオピー",
+  "scale": "B",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラストファンタジー",
+  "artist": "ツカダタカシゲ",
+  "scale": "E",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラストダンス",
+  "artist": "Eve",
+  "scale": "F#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "Lust Blue",
+  "artist": "R Sound Design",
+  "scale": "-3 G#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラズベリー＊モンスター",
+  "artist": "HoneyWorks",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "Lovers",
+  "artist": "sumika",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラビットホール",
+  "artist": "DECO*27",
+  "scale": "A　サビG＃",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラブカ？",
+  "artist": "柊キライ",
+  "scale": "F",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラブ&デストロイ",
+  "artist": "ナポリP",
+  "scale": "Em",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "らぶびーむ！！",
+  "artist": "たかやん",
+  "scale": "C#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラプラスショコラ",
+  "artist": "kai",
+  "scale": "G# ラスA　みやこ D ラスD#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "ラブレター・フロム・メランコリー",
+  "artist": "カラスヤサボウ",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "LUVORATORRRRRY!",
+  "artist": "REOL",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら"
+ },
+ {
+  "title": "リア",
+  "artist": "Eve×りぶ",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "Little Scarlet Bad Girl",
+  "artist": "八王子P",
+  "scale": "G",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "Reply",
+  "artist": "kz",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リメンシア",
+  "artist": "せきこみごはん",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リモコン",
+  "artist": "Wonderful★opportunity",
+  "scale": "G#m ラスAm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リモコン Remix",
+  "artist": "sat1080 Mix",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リライト",
+  "artist": "ASIAN KANG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リリリリ★バーニングナイト",
+  "artist": "samfree",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "リンちゃんなう！",
+  "artist": "オワタP",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "Limbo",
+  "artist": "春野",
+  "scale": "C",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "り"
+ },
+ {
+  "title": "ルカルカ★ナイトフィーバー",
+  "artist": "samfree",
+  "scale": "Fm",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ルシファー",
+  "artist": "¿?shimon",
+  "scale": "D#m ラスEm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ルシファー self cover",
+  "artist": "¿?shimon",
+  "scale": "F＃　ラスG",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ループ＆ループ",
+  "artist": "ASIAN KANG-FU GENERATION",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ルーマー",
+  "artist": "ポリスピカデリー",
+  "scale": "D、-3 F#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ルームNo.4",
+  "artist": "超学生",
+  "scale": "E F、C#m",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "LOOP",
+  "artist": "SIRUP",
+  "scale": "B",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る"
+ },
+ {
+  "title": "ray",
+  "artist": "BUMP OF CHICKEN",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "レーザービーム",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "レッド・パージ！！！",
+  "artist": "P.I.N.A",
+  "scale": "Dm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "Ready Steady",
+  "artist": "Giga",
+  "scale": "Dm1",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "レディーレ",
+  "artist": "バルーン",
+  "scale": "C",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "レプリカント",
+  "artist": "buzzG",
+  "scale": "D",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "劣等上等",
+  "artist": "Giga",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "レモネード",
+  "artist": "nqrse",
+  "scale": "G#m",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "恋愛裁判",
+  "artist": "40mP",
+  "scale": "E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "恋愛勇者",
+  "artist": "Last Note.",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "れ"
+ },
+ {
+  "title": "ロウワー",
+  "artist": "ぬゆり",
+  "scale": "C#m→D＃ｍ→Ｅｍ",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロウワー セカイver.",
+  "artist": "",
+  "scale": "B→G#→A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロキ",
+  "artist": "みきとP",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "1/6-out of the gravity-",
+  "artist": "",
+  "scale": "B",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "六兆年と一夜物語",
+  "artist": "kemu",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロケットサイダー",
+  "artist": "ナユタン星人",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "炉心融解",
+  "artist": "iroha",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロスタイムメモリー",
+  "artist": "じん",
+  "scale": "D→FF",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロストアンブレラ",
+  "artist": "稲葉曇",
+  "scale": "Am",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロストワンの号哭",
+  "artist": "Neru",
+  "scale": "G",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロベリア",
+  "artist": "sequel,ユミソラ",
+  "scale": "-4 C#",
+  "jasrac": "ng",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ロメオ",
+  "artist": "LIP×LIP",
+  "scale": "C",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "ローリンガール",
+  "artist": "wowaka",
+  "scale": "Bm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ"
+ },
+ {
+  "title": "YMM",
+  "artist": "Suchmos",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "若者のすべて",
+  "artist": "フジファブリック",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "惑星ループ",
+  "artist": "ナユタン星人",
+  "scale": "A#",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワーストリグレット",
+  "artist": "youまん",
+  "scale": "Em",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "忘れられないの",
+  "artist": "サカナクション",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワールズエンド・ダンスホール",
+  "artist": "wowaka",
+  "scale": "D#m",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワールドイズマイン",
+  "artist": "ryo",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワールド・ランプシェード",
+  "artist": "buzzG",
+  "scale": "G#　−1 　　-5  E",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワールドワイドワンダー",
+  "artist": "TOKOTOKO(西沢さんP)",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ONESELF",
+  "artist": "Twinfield",
+  "scale": "Fm",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "Wonderland",
+  "artist": "iri",
+  "scale": "C",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワンダールインズ",
+  "artist": "晴いちばん",
+  "scale": "",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワンルームオール・ザット・ジャズ",
+  "artist": "DATEKEN",
+  "scale": "C♯ minor",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ワンルーム・ディスコ",
+  "artist": "Perfume",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ"
+ },
+ {
+  "title": "ヲズワルド",
+  "artist": "煮ル果実",
+  "scale": "A",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "を"
+ },
+ {
+  "title": "『んっあっあっ。』",
+  "artist": "SLAVE.V-V-R",
+  "scale": "",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "ん"
+ },
+ {
+  "title": "11 vapor lamp",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "ん"
+ },
+ {
+  "title": "メリューG G#",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "ん"
+ },
+ {
+  "title": "君の神様になりたい Dm?",
+  "artist": "",
+  "scale": "",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "ん"
+ }
+]
