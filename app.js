@@ -110,9 +110,6 @@ function badge(label, status) {
 }
 
 function songCard(song, query = "", { showArtist = true } = {}) {
-  const scale = song.scale
-    ? `<span class="badge scale">${escapeHtml(song.scale)}</span>`
-    : "";
   const isSelected = selected.has(song._id);
   return `<article class="song-card${isSelected ? " selected" : ""}" data-song-id="${song._id}"
       role="checkbox" aria-checked="${isSelected}" tabindex="0"
@@ -123,7 +120,6 @@ function songCard(song, query = "", { showArtist = true } = {}) {
       ${showArtist ? `<div class="song-artist">${highlight(song.artist || "—", query)}</div>` : ""}
     </div>
     <div class="song-meta">
-      ${scale}
       ${badge("JASRAC", song.jasrac)}
       ${badge("NexTone", song.nextone)}
     </div>

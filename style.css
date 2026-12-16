@@ -195,11 +195,13 @@ html, body {
   border-color: var(--panel-border);
   box-shadow: 0 0 14px rgba(0, 255, 128, 0.18);
 }
-.song-main { flex: 1; min-width: 0; }
+.song-main { flex: 1 1 auto; min-width: 0; max-width: 100%; }
 .song-title {
   font-weight: bold;
   font-size: 1.02rem;
   overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.45;
 }
 .song-artist {
   color: var(--muted);
@@ -208,6 +210,8 @@ html, body {
   overflow-wrap: anywhere;
 }
 .song-meta {
+  flex: 0 1 auto;
+  max-width: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -220,7 +224,6 @@ html, body {
   border: 1px solid;
   white-space: nowrap;
 }
-.badge.scale { color: #c9ffe2; border-color: rgba(0,255,128,0.4); background: rgba(0,255,128,0.08); }
 .badge.ok { color: var(--neon); border-color: var(--neon-dim); background: rgba(0,255,128,0.1); }
 .badge.ng { color: var(--ng); border-color: rgba(255,84,112,0.55); background: rgba(255,84,112,0.08); }
 .badge.unknown { color: var(--unknown); border-color: rgba(122,138,128,0.5); }
@@ -242,7 +245,9 @@ html, body {
   .site-header { padding: 20px 16px 6px; gap: 12px; }
   .site-icon { width: 58px; height: 58px; }
   .container { padding: 12px 14px 32px; }
-  .song-card { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .song-card { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; }
+  .song-main { flex: 1 1 calc(100% - 40px); }
+  .song-meta { flex-basis: 100%; padding-left: 36px; box-sizing: border-box; }
   .song-meta { justify-content: flex-start; }
   .random-btn { padding: 12px 12px; }
 }
@@ -406,6 +411,8 @@ body.splash-open { overflow: hidden; }
   border-radius: 6px;
 }
 .artist-heading {
+  overflow-wrap: anywhere;
+  word-break: break-word;
   margin: 0 0 10px;
   font-size: 1.12rem;
   color: #fff;

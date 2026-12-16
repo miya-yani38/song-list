@@ -70,7 +70,6 @@ def main():
             {
                 "title": title,
                 "artist": artist,
-                "scale": scale,
                 "jasrac": normalize_mark(jasrac),
                 "nextone": normalize_mark(nextone),
                 "group": current_group,
