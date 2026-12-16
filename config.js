@@ -38,10 +38,9 @@ window.SITE_CONFIG = {
   // と表示されます。空文字 "" の場合は songs.json の最終更新日時から自動表示を試みます
   updatedAt: "2026-12-16",
 
-  // 新台入替（新しく覚えた曲）。曲名を並べると「全て」の冒頭に
-  // オレンジ枠の「🔥 新台入替 🔥」セクションが出ます。空配列なら非表示。
-  // 例: newSongs: ["曲名A", "曲名B"],
-  newSongs: [],
+  // 新台入替（新しく覚えた曲）はスプレッドシート「Muse用」タブの
+  // H列に○を付けると、「全て」の冒頭にオレンジ枠の
+  // 「🔥 新台入替 🔥」セクションが出ます（tools/update_songs.py で取り込み）。
 
   // Spoon リクエスト BOT の API ベースURL（Cloudflare Worker）。
   // 例: "https://spoon-song-request-bot.<subdomain>.workers.dev"

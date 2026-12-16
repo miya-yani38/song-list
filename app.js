@@ -8,11 +8,8 @@ const selected = new Set(); // songs 配列のインデックス。検索・絞�
 let toastTimer = null;
 // Spoon リクエスト BOT の API（config.js で設定。空ならリクエストボタン非表示）
 const requestApiBase = (config.requestApiBase || "").replace(/\/$/, "");
-// 新台入替（config.js の newSongs に曲名を並べる）
-const newSongTitles = new Set(
-  Array.isArray(config.newSongs) ? config.newSongs.filter(Boolean) : []
-);
-const isNew = (song) => newSongTitles.has(song.title);
+// 新台入替（スプレッドシート「Muse用」タブのH列○ → songs.json の isNew）
+const isNew = (song) => song.isNew === true;
 
 const $ = (id) => document.getElementById(id);
 const GROUPS = ["あ行", "か行", "さ行", "た行", "な行", "は行", "ま行", "や行", "ら行", "わ行"];
