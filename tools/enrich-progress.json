@@ -860,13 +860,6 @@
   "checked": true,
   "note": "検索結果で確認。2022/10/12配信・MV公開。ニコニコ本家未確認"
  },
- "Satisfaction\tkz": {
-  "releaseDate": "2016-03-24",
-  "youtubeUrl": "https://www.youtube.com/watch?v=4h6n6Q4BLVs",
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "検索結果で確認。Project DIVA X書き下ろし、ゲーム発売日を初出とした。YouTubeはlivetune公式音源(℗livetune)。ニコニコ本家単独投稿未確認"
- },
  "サイバーパンクデッドボーイ\tマイキP": {
   "releaseDate": "2024-02-04",
   "youtubeUrl": "https://www.youtube.com/watch?v=vk9vWRG3snk",
@@ -986,13 +979,6 @@
   "checked": true,
   "note": "ソニー公式プレス。検索結果で確認"
  },
- "スカイライン\thiguma": {
-  "releaseDate": "2024-08-06",
-  "youtubeUrl": "https://www.youtube.com/watch?v=G7NU3KQ4fAw",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43918740",
-  "checked": true,
-  "note": "higma feat.狐子として確認（入力表記higuma）。検索結果で確認"
- },
  "スカイクロウラー\tぽてんしゃる0": {
   "releaseDate": "2013-06-03",
   "youtubeUrl": "https://www.youtube.com/watch?v=aM27RWvPNb4",
@@ -1062,13 +1048,6 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18198019",
   "checked": true,
   "note": "ニコニコ大百科で投稿日・sm確認。YouTubeはKEMU VOXX公式、検索結果で確認"
- },
- "チルドレンレコード\tじん": {
-  "releaseDate": "2012-07-21",
-  "youtubeUrl": null,
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18406343",
-  "checked": true,
-  "note": "ニコニコ大百科で投稿日・sm確認。YouTube本家未確認"
  },
  "チューリングラブ\tナナヲアカリ": {
   "releaseDate": "2020-02-05",
@@ -2904,13 +2883,6 @@
   "checked": true,
   "note": "公式YT動画公開日時表記、URLなし"
  },
- "チルドレンレコード【Re:boot】\t": {
-  "releaseDate": "2021-04-01",
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "じん Re:boot投稿日。無印版ニコは別版のため不採用"
- },
  "DAYBREAK FRONTLINE\tOrangestar": {
   "releaseDate": "2016-12-03",
   "youtubeUrl": "https://www.youtube.com/embed/emrt46SRyYs",
@@ -2945,13 +2917,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "2024年コンピ収録のみ確認、日付・URL確証なし"
- },
- "DECORATOR\tlivetune": {
-  "releaseDate": "2014-03-05",
-  "youtubeUrl": "https://www.youtube.com/watch?v=FlxQl7xsz1c",
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "DECORATOR EP発売日"
  },
  "Tell Your World\tlivetune": {
   "releaseDate": "2012-01-18",
@@ -3288,13 +3253,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "検索で該当曲を特定できず"
- },
- "ねむるまち feat.yama\tくじら": {
-  "releaseDate": "2019-11-15",
-  "youtubeUrl": "https://www.youtube.com/watch?v=ePBjUMEeqBw",
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "feat.yama版シングル発売日 | YouTube再検索で付与: 公式動画「ねむるまち feat.yama (Official Video)」くじら、2019-11-02。ブログ埋め込みと歌ってみたOriginalクレジットが一致"
  },
  "眠れない夜に\t40mP": {
   "releaseDate": null,
@@ -4590,5 +4548,47 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm32025594",
   "checked": true,
   "note": "カンザキイオリ「君の神様になりたい。」と特定（末尾Dm?はキー表記と推定）。2017-09-30公開、ニコニコ本家sm32025594、YouTubeは本家様として検索結果に現れたID。"
+ },
+ "DECORATOR\tkz-livetune": {
+  "releaseDate": "2014-03-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FlxQl7xsz1c",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "DECORATOR EP発売日"
+ },
+ "Satisfaction\tkz-livetune": {
+  "releaseDate": "2016-03-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4h6n6Q4BLVs",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果で確認。Project DIVA X書き下ろし、ゲーム発売日を初出とした。YouTubeはlivetune公式音源(℗livetune)。ニコニコ本家単独投稿未確認"
+ },
+ "ねむるまち\tくじら": {
+  "releaseDate": "2019-11-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ePBjUMEeqBw",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "feat.yama版シングル発売日 | YouTube再検索で付与: 公式動画「ねむるまち feat.yama (Official Video)」くじら、2019-11-02。ブログ埋め込みと歌ってみたOriginalクレジットが一致"
+ },
+ "スカイライン\thigma": {
+  "releaseDate": "2024-08-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=G7NU3KQ4fAw",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43918740",
+  "checked": true,
+  "note": "higma feat.狐子として確認（入力表記higuma）。検索結果で確認"
+ },
+ "チルドレンレコード\tじん(自然の敵P)": {
+  "releaseDate": "2012-07-21",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18406343",
+  "checked": true,
+  "note": "ニコニコ大百科で投稿日・sm確認。YouTube本家未確認"
+ },
+ "チルドレンレコード【Re:boot】\tじん(自然の敵P)": {
+  "releaseDate": "2021-04-01",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "じん Re:boot投稿日。無印版ニコは別版のため不採用"
  }
 }
