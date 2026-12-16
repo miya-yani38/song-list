@@ -265,7 +265,7 @@ body.has-selection { padding-bottom: 104px; }
 }
 #search {
   width: 100%;
-  padding: 13px 42px 13px 16px;
+  padding: 13px 16px;
   background: rgba(7, 19, 12, 0.9);
   border: 1px solid var(--green-dim);
   border-radius: 0;
@@ -275,7 +275,15 @@ body.has-selection { padding-bottom: 104px; }
   font-family: var(--sans);
   outline: none;
 }
-#search::placeholder { color: var(--muted); font-family: var(--mono); font-size: 0.92rem; }
+/* クリアボタンが出ている間だけ右側にその分の余白を取る */
+.search-wrap:has(.search-clear:not([hidden])) #search { padding-right: 42px; }
+#search::placeholder {
+  color: var(--muted);
+  font-family: var(--mono);
+  /* スマホ幅でも全文が収まるよう画面幅に合わせて縮める */
+  font-size: clamp(0.7rem, 3.5vw, 0.92rem);
+  letter-spacing: -0.02em;
+}
 #search:focus {
   border-color: var(--green);
   filter: drop-shadow(0 0 10px rgba(43, 255, 136, 0.35));
@@ -671,6 +679,8 @@ body.has-selection .to-top { bottom: 112px; }
   .filter-btn { padding: 8px 13px; font-size: 0.9rem; }
   .search-row { flex-wrap: wrap; }
   .search-wrap { flex-basis: 100%; }
+  #search { padding-left: 12px; padding-right: 12px; }
+  .search-wrap:has(.search-clear:not([hidden])) #search { padding-right: 42px; }
   .random-btn { padding: 8px 14px; }
   .song-row { padding: 11px 14px 15px; gap: 9px; min-height: 86px; }
   .song-title { font-size: 1.03rem; }
