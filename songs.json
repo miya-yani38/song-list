@@ -96,14 +96,11 @@
  },
  {
   "title": "アウターサイエンス",
-  "artist": "じん",
+  "artist": "じん(自然の敵P)",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ",
-  "releaseDate": "2013-08-31",
-  "youtubeUrl": "https://www.youtube.com/watch?v=HswIHVN5D4o",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21720819"
+  "initial": "あ"
  },
  {
   "title": "アウトサイダー",
@@ -147,14 +144,11 @@
  },
  {
   "title": "悪魔の踊り方",
-  "artist": "キタニタツヤ",
+  "artist": "こんにちは谷田さん",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ",
-  "releaseDate": "2018-04-27",
-  "youtubeUrl": "https://www.youtube.com/watch?v=v7_Jo4SfICk",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33141569"
+  "initial": "あ"
  },
  {
   "title": "阿修羅ちゃん",
@@ -291,16 +285,6 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm39473738"
  },
  {
-  "title": "Untouchable",
-  "artist": "超学生",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "あ行",
-  "initial": "あ",
-  "releaseDate": "2022-06-29",
-  "youtubeUrl": "https://www.youtube.com/watch?v=97FVoXELcUg"
- },
- {
   "title": "アンダースタンド",
   "artist": "ASIAN KANG-FU GENERATION",
   "jasrac": "ok",
@@ -342,22 +326,19 @@
  },
  {
   "title": "絶望的状況で歌う 最期のアンパンマンマーチ",
-  "artist": "",
+  "artist": "しゃけみー",
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ",
-  "releaseDate": "2021-11-04",
-  "youtubeUrl": "https://www.youtube.com/watch?v=acdD9AvC8A8"
+  "initial": "あ"
  },
  {
   "title": "unravel",
-  "artist": "TKfrom凛として時雨",
+  "artist": "TK from 凛として時雨",
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ",
-  "releaseDate": "2014-07-23"
+  "initial": "あ"
  },
  {
   "title": "いーあるふぁんくらぶ",
@@ -1393,7 +1374,9 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2022-08-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=K4xLi8IF1FM"
  },
  {
   "title": "完全感覚Dreamer",
@@ -1401,7 +1384,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2010-02-03"
  },
  {
   "title": "勘冴えて悔しいわ",
@@ -1409,7 +1393,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2019-06-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4QePrv24TBU"
  },
  {
   "title": "カンタンナコト",
@@ -1417,7 +1403,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2015-07-14"
  },
  {
   "title": "ギガンティックO.T.N",
@@ -1425,7 +1412,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2012-12-08",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19532707"
  },
  {
   "title": "「聴きたかったダンスミュージック、リキッドルームに」",
@@ -1433,7 +1422,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2015-09-30"
  },
  {
   "title": "如月アテンション",
@@ -1441,7 +1431,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2012-05-27",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17930619"
  },
  {
   "title": "GIFT",
@@ -1449,7 +1441,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2008-07-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=wZlgIGsT-Ns"
  },
  {
   "title": "気まぐれメルシィ",
@@ -1457,7 +1451,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2016-06-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=o1iz4L-5zkQ"
  },
  {
   "title": "君色に染まる",
@@ -1465,7 +1461,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2015-11-06"
  },
  {
   "title": "君の脈で踊りたかった",
@@ -1639,7 +1636,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "youtubeUrl": "https://www.youtube.com/watch?v=-L9ZL3MZIsI"
  },
  {
   "title": "金星のダンス",
@@ -1647,7 +1645,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2018-07-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=fd8uXlrr5is"
  },
  {
   "title": "金木犀",
@@ -1655,7 +1655,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2019-12-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Baw-cAvS5xc"
  },
  {
   "title": "金曜日のおはよう",
@@ -1663,7 +1665,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "き"
+  "initial": "き",
+  "releaseDate": "2014-07-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LMj9_tDSZkA",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23910729"
  },
  {
   "title": "クイーンオブハート",
@@ -1671,7 +1676,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "youtubeUrl": "https://www.youtube.com/watch?v=-zHzVveYGeo"
  },
  {
   "title": "GURU",
@@ -1679,7 +1685,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "youtubeUrl": "https://www.youtube.com/watch?v=smYLMgfCD5o",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39735145"
  },
  {
   "title": "傀儡阿修羅",
@@ -1695,7 +1703,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2012-12-05"
  },
  {
   "title": "グッバイ宣言",
@@ -1703,7 +1712,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2020-04-13"
  },
  {
   "title": "クネクネ",
@@ -1711,7 +1721,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2022-04-20"
  },
  {
   "title": "グラスアート",
@@ -1727,7 +1738,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2010-12-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=b2d7UhK5SAE",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16058633"
  },
  {
   "title": "くるみ☆ぽんちお",
@@ -1735,7 +1749,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm8686165"
  },
  {
   "title": "クレイジー・ビート",
@@ -1743,7 +1758,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2018-12-13",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34312814"
  },
  {
   "title": "quiet room",
@@ -1751,7 +1768,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2017-09-18",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31835328"
  },
  {
   "title": "群青",
@@ -1759,7 +1778,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "く"
+  "initial": "く",
+  "releaseDate": "2020-09-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Y4nEEZwckuU"
  },
  {
   "title": "月光潤色ガール",
@@ -1775,7 +1796,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "け"
+  "initial": "け",
+  "releaseDate": "2020-09-04",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37467451"
  },
  {
   "title": "げのげ",
@@ -1783,7 +1806,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "け"
+  "initial": "け",
+  "releaseDate": "2021-08-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TG9IjsxAWUs"
  },
  {
   "title": "ケロケ論リー。",
@@ -1791,7 +1816,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "け"
+  "initial": "け",
+  "releaseDate": "2020-04-24"
  },
  {
   "title": "限界曼荼羅",
@@ -1807,7 +1833,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2021-05-20"
  },
  {
   "title": "高音厨音域テスト",
@@ -1815,7 +1842,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2013-08-21",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21647485"
  },
  {
   "title": "極楽浄土",
@@ -1823,7 +1852,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2016-04-25"
  },
  {
   "title": "ゴーゴー幽霊船",
@@ -1831,7 +1861,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2012-02-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2PqxOytUjz0"
  },
  {
   "title": "ゴーストルール",
@@ -1839,7 +1871,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2015-11-05"
  },
  {
   "title": "心予報",
@@ -1847,7 +1880,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2020-01-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dJf4wCdLU18"
  },
  {
   "title": "心做し",
@@ -1855,7 +1890,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2014-01-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=3SkNrZnoK5w",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22608740"
  },
  {
   "title": "ココロ＊パレット",
@@ -1863,7 +1901,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2013-11-20"
  },
  {
   "title": "虎視眈々",
@@ -1871,7 +1910,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23050861"
  },
  {
   "title": "GOATLIKE",
@@ -1887,7 +1927,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2019-12-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FMHK1OUFu-Q"
  },
  {
   "title": "孤独毒毒",
@@ -1895,7 +1937,8 @@
   "jasrac": "ng",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2021-11-26"
  },
  {
   "title": "ゴールデンタイムラバー",
@@ -1903,7 +1946,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "こ"
+  "initial": "こ",
+  "releaseDate": "2009-10-14"
  },
  {
   "title": "コールボーイ",
@@ -2017,7 +2061,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2011-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=eoe8WikDG1I"
  },
  {
   "title": "さよならミッドナイト",
@@ -2025,7 +2071,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2012-05-09"
  },
  {
   "title": "サラマンダー",
@@ -2033,7 +2080,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2022-01-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=-H2PCK7DJsQ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39853779"
  },
  {
   "title": "サラマンダー 3MinutesRemix",
@@ -2041,7 +2091,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2022-09-09"
  },
  {
   "title": "サリシノハラ",
@@ -2049,7 +2100,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2012-10-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=fAbO6CV7Qko",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19042393"
  },
  {
   "title": "39みゅーじっく！",
@@ -2057,7 +2111,9 @@
   "jasrac": "ng",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "さ"
+  "initial": "さ",
+  "releaseDate": "2016-06-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=OuLZlZ18APQ"
  },
  {
   "title": "Secret Answer",
@@ -2073,7 +2129,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2008-04-16"
  },
  {
   "title": "Secret Lie",
@@ -2081,7 +2138,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2020-10-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zDjWYyfu6fE"
  },
  {
   "title": "shake it！",
@@ -2089,7 +2148,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2012-04-21",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17608134"
  },
  {
   "title": "システマティック・ラヴ",
@@ -2097,7 +2158,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2012-12-20",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19626042"
  },
  {
   "title": "シーソーゲーム",
@@ -2105,7 +2168,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "1995-08-10"
  },
  {
   "title": "ジェニ",
@@ -2121,7 +2185,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8JJXEhqkjZA"
  },
  {
   "title": "ジッタードール",
@@ -2129,7 +2194,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17072889"
  },
  {
   "title": "シニカルナイトプラン",
@@ -2137,7 +2203,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2020-03-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zyRt-nBM3dY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36563884"
  },
  {
   "title": "シネマ",
@@ -2145,7 +2214,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2021-05-08",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8m1cUgLepmY"
  },
  {
   "title": "ジブラ",
@@ -2161,7 +2232,10 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2018-05-17",
+  "youtubeUrl": "https://www.youtube.com/watch?v=y04VHlaZeJo",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33222454"
  },
  {
   "title": "Just Be Friends",
@@ -2169,7 +2243,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2009-07-04",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm7528841"
  },
  {
   "title": "Shadow Shadow",
@@ -2177,7 +2253,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2ZoIHGC-xZU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39398775"
  },
  {
   "title": "シャルル",
@@ -2185,7 +2263,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2016-10-12",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm29822304"
  },
  {
   "title": "ジャンキーナイトタウンオーケストラ",
@@ -2193,7 +2273,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2019-12-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=E1PGiyRjqkU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36109943"
  },
  {
   "title": "シャンティ",
@@ -2201,7 +2284,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2021-09-22",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39336579"
  },
  {
   "title": "十面相",
@@ -2217,7 +2302,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2015-03-09"
  },
  {
   "title": "シュガーソングとビターステップ",
@@ -2225,7 +2311,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2015-05-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ERLEeGVWYxg"
  },
  {
   "title": "春雷",
@@ -2233,7 +2321,9 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2017-11-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zkNzxsaCunU"
  },
  {
   "title": "春嵐",
@@ -2241,7 +2331,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2019-12-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=pUH9vCsvq08",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36053074"
  },
  {
   "title": "純情スカート",
@@ -2249,7 +2342,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2013-02-19",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm20127682"
  },
  {
   "title": "唱",
@@ -2257,7 +2352,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2023-09-06"
  },
  {
   "title": "食虫植物",
@@ -2265,7 +2361,8 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2020-01-03"
  },
  {
   "title": "ショコラと隕石",
@@ -2273,7 +2370,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2012-10-09"
  },
  {
   "title": "少女レイ",
@@ -2281,7 +2379,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2018-07-18",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33546451"
  },
  {
   "title": "Show Time",
@@ -2289,7 +2389,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2022-02-04"
  },
  {
   "title": "しるし",
@@ -2297,7 +2398,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2006-11-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xXA5StMti8c"
  },
  {
   "title": "シリョクケンサ",
@@ -2305,7 +2408,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2011-08-06",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15230821"
  },
  {
   "title": "シル・ヴ・プレジデント",
@@ -2313,7 +2418,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "releaseDate": "2021-03-17",
+  "youtubeUrl": "https://www.youtube.com/watch?v=3V9952osjnc"
  },
  {
   "title": "侵蝕",
@@ -2321,7 +2428,8 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "さ行",
-  "initial": "し"
+  "initial": "し",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41050489"
  },
  {
   "title": "真生活",
@@ -2519,7 +2627,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "す"
+  "initial": "す",
+  "releaseDate": "2021-08-20",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39201056"
  },
  {
   "title": "スパイス",
@@ -2527,7 +2637,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "す"
+  "initial": "す",
+  "releaseDate": "2011-11-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=biMO46z_VSY"
  },
  {
   "title": "Spending_all_my_time",
@@ -2535,7 +2647,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "す"
+  "initial": "す",
+  "releaseDate": "2012-08-15"
  },
  {
   "title": "ズルい幻",
@@ -2543,7 +2656,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "す"
+  "initial": "す",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0V7tLQM82-U"
  },
  {
   "title": "すろぉもぉしょん",
@@ -2551,7 +2665,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "す"
+  "initial": "す",
+  "releaseDate": "2014-05-27"
  },
  {
   "title": "SWAG",
@@ -2567,7 +2682,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2008-06-25"
  },
  {
   "title": "聖槍爆裂ボーイ",
@@ -2575,7 +2691,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2013-08-29"
  },
  {
   "title": "絶対敵対メチャキライヤー",
@@ -2583,7 +2700,10 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2022-04-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kGDWVV_1do4",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40355503"
  },
  {
   "title": "セツナトリップ",
@@ -2591,7 +2711,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2012-05-03"
  },
  {
   "title": "絶頂讃歌",
@@ -2599,7 +2720,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2022-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=pLBX9vdrtn4"
  },
  {
   "title": "セレナーデ",
@@ -2607,7 +2730,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2026-01-21",
+  "youtubeUrl": "https://www.youtube.com/watch?v=gNg2Qw5R-Q4"
  },
  {
   "title": "全力少年",
@@ -2615,7 +2740,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "せ"
+  "initial": "せ",
+  "releaseDate": "2005-04-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=IvDTkTKi5pA"
  },
  {
   "title": "センティメント",
@@ -2631,7 +2758,8 @@
   "jasrac": "unknown",
   "nextone": "ok",
   "group": "さ行",
-  "initial": "そ"
+  "initial": "そ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16846374"
  },
  {
   "title": "ソラニン",
@@ -2639,7 +2767,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "さ行",
-  "initial": "そ"
+  "initial": "そ",
+  "releaseDate": "2010-03-31"
  },
  {
   "title": "ダイダイダイダイダイキライ",
