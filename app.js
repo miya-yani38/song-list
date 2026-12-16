@@ -215,6 +215,28 @@ function songRow(song, query = "", { showArtist = true, showNewBadge = true } = 
   </article>`;
 }
 
+
+/* 長い曲名・アーティスト名は折り返さず、文字サイズを縮めて全文を表示する */
+const FIT_MIN_FONT_PX = 8;
+function fitSongText(root = document) {
+  const els = [...root.querySelectorAll(".song-title, .song-artist")];
+  if (!els.length) return;
+  // まず全て元のサイズに戻してから実測する（読み取りと書き込みを分けてレイアウト再計算を抑える）
+  for (const el of els) el.style.fontSize = "";
+  const jobs = [];
+  for (const el of els) {
+    const available = el.clientWidth;
+    const needed = el.scrollWidth;
+    if (!available || needed <= available) continue;
+    const base = parseFloat(getComputedStyle(el).fontSize);
+    if (!base) continue;
+    // 収まるサイズまで比例縮小。下限でも収まらない極端な長さだけ省略表示に任せる
+    const size = Math.max(FIT_MIN_FONT_PX, Math.floor((base * available / needed) * 10) / 10);
+    jobs.push([el, size]);
+  }
+  for (const [el, size] of jobs) el.style.fontSize = `${size}px`;
+}
+
 function sectionHtml(title, list, { query = "", sub = "", cls = "", small = false, rowOpts = {} } = {}) {
   return `<section class="list-section ${cls}">
     <h2 class="section-heading">
@@ -401,6 +423,7 @@ function render() {
   }
 
   $("song-list").innerHTML = html;
+  fitSongText($("song-list"));
   syncSelectionBar();
 }
 
@@ -570,6 +593,7 @@ function pickRandom() {
     `<p class="label">🎲 ランダムピック（タップで選択できます）</p>` +
     `<div class="song-frame">${songRow(song)}</div>`;
   box.hidden = false;
+  fitSongText(box);
   box.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
@@ -617,6 +641,13 @@ function setupControls() {
     const list = [...selected].map((id) => songs[id]).filter(Boolean);
     sendRequests(list, e.currentTarget);
   });
+
+  let fitTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(() => fitSongText(), 120);
+  });
+  if (document.fonts?.ready) document.fonts.ready.then(() => fitSongText());
 
   const toTop = $("to-top");
   window.addEventListener(
