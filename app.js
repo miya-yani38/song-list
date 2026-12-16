@@ -636,7 +636,7 @@ async function init() {
   setupSplash();
   setupControls();
   try {
-    const res = await fetch("songs.json");
+    const res = await fetch(`songs.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(res.status);
     songs = await res.json();
     songs.forEach((s, i) => (s._id = i));

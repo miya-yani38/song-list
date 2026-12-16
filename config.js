@@ -22,11 +22,11 @@ window.SITE_CONFIG = {
   subtitle: "",
 
   // アイコン画像（差し替える場合はこのファイルを置き換えるか、パスを変更）
-  icon: "assets/IMG_5663_Original.jpeg",
+  icon: "assets/IMG_5663_Original.jpeg?v=20261216-2",
 
   // 背景画像（スプラッシュとページ背景に使用。差し替える場合はこのファイルを
   // 置き換えるか、パスを変更。空文字 "" にするとCSSグラデーションのみ）
-  background: "assets/background.svg",
+  background: "assets/background.svg?v=20261216-2",
 
   // スプラッシュ画面の表示時間（ミリ秒）。0 にすると表示しません
   splashMs: 2800,
