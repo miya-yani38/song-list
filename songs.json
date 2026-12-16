@@ -705,17 +705,6 @@
   "youtubeUrl": "https://www.youtube.com/watch?v=EvuXIk2Bh78"
  },
  {
-  "title": "エバ",
-  "artist": "柊キライ",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "あ行",
-  "initial": "え",
-  "releaseDate": "2020-01-03",
-  "youtubeUrl": "https://www.youtube.com/watch?v=z_RmuScgWOQ",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36165193"
- },
- {
   "title": "エビカニクス",
   "artist": "ケロポンズ",
   "jasrac": "ok",
@@ -774,6 +763,7 @@
   "group": "あ行",
   "initial": "え",
   "releaseDate": "2013-07-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=bBbnxPgsIJg",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm21436114"
  },
  {
@@ -1341,18 +1331,16 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "き",
-  "releaseDate": "2015-09-30"
+  "releaseDate": "2015-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=a9b_JWrFyEk"
  },
  {
   "title": "如月アテンション",
-  "artist": "じん",
+  "artist": "じん(自然の敵P)",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "き",
-  "releaseDate": "2012-05-27",
-  "youtubeUrl": "https://www.youtube.com/watch?v=-y3BSoHOT9A",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17930619"
+  "initial": "き"
  },
  {
   "title": "GIFT",
@@ -1377,8 +1365,8 @@
  {
   "title": "君色に染まる",
   "artist": "TOKOTOKO(西沢さんP)",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "か行",
   "initial": "き",
   "releaseDate": "2015-11-06",
