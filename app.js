@@ -16,6 +16,38 @@ const GROUPS = ["あ行", "か行", "さ行", "た行", "な行", "は行", "ま
 
 /* ---------- 設定・スプラッシュ ---------- */
 
+// 外部リンクの公式アイコン（インラインSVG、currentColorで文字色に追従）
+function linkIcon(link) {
+  const key = `${link.label || ""} ${link.url || ""}`.toLowerCase();
+  const svg = (inner) =>
+    `<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${inner}</svg>`;
+  if (key.includes("youtube")) {
+    // 角丸長方形＋再生三角（三角はくり抜き）
+    return svg(
+      `<path fill="currentColor" fill-rule="evenodd" d="M5.2 5h13.6A4.2 4.2 0 0 1 23 9.2v5.6a4.2 4.2 0 0 1-4.2 4.2H5.2A4.2 4.2 0 0 1 1 14.8V9.2A4.2 4.2 0 0 1 5.2 5Zm4.8 4.3v5.4L15 12Z"/>`
+    );
+  }
+  if (key.includes("spoon")) {
+    // スプーンのシルエット
+    return svg(
+      `<g fill="currentColor" transform="rotate(32 12 12)"><ellipse cx="12" cy="6.6" rx="4.1" ry="5.6"/><rect x="10.7" y="10.8" width="2.6" height="10.4" rx="1.3"/></g>`
+    );
+  }
+  if (key.includes("twitcasting") || key.includes("ツイキャス")) {
+    // 放送・電波マーク（中心の点＋左右の弧）
+    return svg(
+      `<g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M8.6 9.2a4 4 0 0 0 0 5.6"/><path d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path d="M6 6.6a7.6 7.6 0 0 0 0 10.8"/><path d="M18 6.6a7.6 7.6 0 0 1 0 10.8"/></g><circle cx="12" cy="12" r="2.1" fill="currentColor"/>`
+    );
+  }
+  if (/(^|\s)x(\s|$)|x\.com|twitter/.test(key)) {
+    // X 公式ロゴ形状
+    return svg(
+      `<path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3Z"/>`
+    );
+  }
+  return "";
+}
+
 function applyConfig() {
   if (config.title) {
     document.title = config.title;
@@ -32,7 +64,7 @@ function applyConfig() {
       .filter((l) => l && l.label && /^https:\/\//.test(l.url || ""))
       .map(
         (l) =>
-          `<a class="link-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(l.label)} ↗</span></a>`
+          `<a class="link-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"><span>${linkIcon(l)}${escapeHtml(l.label)} ↗</span></a>`
       )
       .join("");
   }

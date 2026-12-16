@@ -191,7 +191,18 @@ body.has-selection { padding-bottom: 104px; }
   background: var(--card);
   clip-path: var(--cut);
 }
-.link-chip span { position: relative; z-index: 1; }
+.link-chip span {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.link-icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
 .link-chip:hover { color: #06130b; filter: drop-shadow(0 0 10px var(--glow)); }
 .link-chip:hover::before { background: var(--green); }
 .site-intro {
