@@ -1582,8 +1582,8 @@
  {
   "title": "クイーンオブハート",
   "artist": "奏音69",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "か行",
   "initial": "く",
   "youtubeUrl": "https://www.youtube.com/watch?v=-zHzVveYGeo"
@@ -1625,16 +1625,6 @@
   "initial": "く",
   "releaseDate": "2020-04-13",
   "youtubeUrl": "https://www.youtube.com/watch?v=dHXC_ahjtEE"
- },
- {
-  "title": "クネクネ",
-  "artist": "Raon",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "か行",
-  "initial": "く",
-  "releaseDate": "2022-04-20",
-  "youtubeUrl": "https://www.youtube.com/watch?v=38-cJT320aw"
  },
  {
   "title": "グラスアート",
@@ -3109,7 +3099,8 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "て",
-  "releaseDate": "2014-03-05"
+  "releaseDate": "2014-03-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=FlxQl7xsz1c"
  },
  {
   "title": "Tell Your World",
