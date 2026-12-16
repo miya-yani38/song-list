@@ -552,19 +552,22 @@ body.has-selection { padding-bottom: 84px; }
   z-index: 50;
   display: flex;
   align-items: center;
-  gap: 10px;
-  max-width: calc(100vw - 24px);
-  padding: 10px 14px;
+  gap: 8px;
+  width: max-content;
+  max-width: calc(100vw - 16px);
+  box-sizing: border-box;
+  padding: 9px 12px;
   background: rgba(7, 19, 12, 0.96);
   border: 1px solid var(--green-dim);
   border-radius: 999px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6), 0 0 18px rgba(43, 255, 136, 0.2);
 }
-.selection-count { font-size: 0.9rem; white-space: nowrap; }
+.selection-count { font-size: 0.82rem; white-space: nowrap; flex: none; }
 .selection-btn {
   border-radius: 999px;
-  padding: 8px 16px;
-  font-size: 0.9rem;
+  padding: 7px 12px;
+  font-size: 0.82rem;
+  flex: none;
   cursor: pointer;
   white-space: nowrap;
 }
@@ -626,6 +629,7 @@ body.has-selection .to-top { bottom: 92px; }
   .song-row { padding: 12px 12px; gap: 9px; }
   .request-btn { padding: 5px 10px; font-size: 0.8rem; }
   .section-title { font-size: 1.45rem; }
-  .selection-bar { gap: 7px; padding: 9px 11px; }
-  .selection-btn { padding: 7px 12px; font-size: 0.85rem; }
+  .selection-bar { gap: 6px; padding: 8px 9px; bottom: 12px; }
+  .selection-count { font-size: 0.75rem; }
+  .selection-btn { padding: 6px 9px; font-size: 0.75rem; }
 }
