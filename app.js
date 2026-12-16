@@ -7,6 +7,8 @@ let activeInitial = "";  // 例: "あ"。空文字は全て
 let sortMode = "artist"; // "artist" | "title"
 const selected = new Set(); // songs 配列のインデックス。検索・絞り込み変更後も保持
 let toastTimer = null;
+// Spoon リクエスト BOT の API（config.js で設定。空ならリクエストボタン非表示）
+const requestApiBase = (config.requestApiBase || "").replace(/\/$/, "");
 
 const $ = (id) => document.getElementById(id);
 
@@ -122,6 +124,7 @@ function songCard(song, query = "", { showArtist = true } = {}) {
     <div class="song-meta">
       ${badge("JASRAC", song.jasrac)}
       ${badge("NexTone", song.nextone)}
+      ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}">🎵 リクエスト</button>` : ""}
     </div>
   </article>`;
 }
@@ -341,6 +344,44 @@ async function copySelection() {
   showToast(`${selected.size}曲をコピーしました`);
 }
 
+/* ---------- Spoon リクエスト送信 ---------- */
+
+async function sendRequest(song, button) {
+  if (!requestApiBase || !song) return;
+  const savedName = localStorage.getItem("spoonRequestName") || "";
+  const input = window.prompt(
+    `「${song.title}」をリクエストします。\nお名前（任意・空欄でもOK）`,
+    savedName
+  );
+  if (input === null) return; // キャンセル
+  const name = input.trim().slice(0, 30);
+  localStorage.setItem("spoonRequestName", name);
+
+  if (button) {
+    button.disabled = true;
+    button.textContent = "送信中…";
+  }
+  try {
+    const res = await fetch(`${requestApiBase}/request`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ title: song.title, artist: song.artist || "", name }),
+    });
+    const data = await res.json().catch(() => ({}));
+    showToast(
+      data.message ||
+        (res.ok ? "リクエストを送りました！" : "送信に失敗しました。少し待って再度お試しください。")
+    );
+  } catch {
+    showToast("送信に失敗しました。通信環境を確認して再度お試しください。");
+  } finally {
+    if (button) {
+      button.disabled = false;
+      button.textContent = "🎵 リクエスト";
+    }
+  }
+}
+
 function showToast(message) {
   const toast = $("toast");
   toast.textContent = message;
@@ -395,6 +436,12 @@ function setupControls() {
 
   // 曲タップで選択トグル（リストとランダム結果の両方）
   const onCardActivate = (e) => {
+    const requestBtn = e.target.closest("[data-request-id]");
+    if (requestBtn) {
+      e.stopPropagation();
+      sendRequest(songs[Number(requestBtn.dataset.requestId)], requestBtn);
+      return;
+    }
     const card = e.target.closest("[data-song-id]");
     if (!card) return;
     toggleSelect(Number(card.dataset.songId));
@@ -403,6 +450,7 @@ function setupControls() {
   $("random-result").addEventListener("click", onCardActivate);
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Enter" && e.key !== " ") return;
+    if (e.target.closest?.("[data-request-id]")) return; // ボタン本来の動作に任せる
     const card = e.target.closest?.("[data-song-id]");
     if (!card) return;
     e.preventDefault();

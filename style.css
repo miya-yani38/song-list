@@ -227,6 +227,23 @@ html, body {
 .badge.ok { color: var(--neon); border-color: var(--neon-dim); background: rgba(0,255,128,0.1); }
 .badge.ng { color: var(--ng); border-color: rgba(255,84,112,0.55); background: rgba(255,84,112,0.08); }
 .badge.unknown { color: var(--unknown); border-color: rgba(122,138,128,0.5); }
+.request-btn {
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--neon);
+  background: rgba(0, 255, 128, 0.14);
+  color: var(--neon);
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.request-btn:hover:not(:disabled) {
+  background: rgba(0, 255, 128, 0.28);
+  box-shadow: 0 0 12px rgba(0, 255, 128, 0.45);
+}
+.request-btn:disabled { opacity: 0.55; cursor: wait; }
 
 .empty {
   text-align: center;
