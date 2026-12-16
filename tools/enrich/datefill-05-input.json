@@ -1,0 +1,112 @@
+[
+ {
+  "title": "ラブ&デストロイ",
+  "artist": "ナポリP",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TePMB9zv9Ss",
+  "prevNote": "確証ある日付・本家URLを検索結果で確認できず全てnull。"
+ },
+ {
+  "title": "らぶびーむ！！",
+  "artist": "たかやん",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=RqCb55Cpbk8",
+  "prevNote": "検索結果に崩れたYouTube URLらしき文字列があったが本家と確証できず不採用。全てnull。"
+ },
+ {
+  "title": "ラプラスショコラ",
+  "artist": "kai",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=easT0DZDAs8",
+  "prevNote": "2026-05-25は小説版発売日であり楽曲日付として不採用。全てnull。 | YT再検索: Kai公式「ラプラスショコラ / 初音ミク」"
+ },
+ {
+  "title": "Reply",
+  "artist": "kz-livetune",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り",
+  "youtubeUrl": "https://www.youtube.com/watch?v=QiSE1n_X4qU",
+  "prevNote": "2026年公開映画『超かぐや姫！』劇中曲でMV解禁は2026年3月頃との情報のみ。楽曲リリース日を確定できずnull。 | YT再検索: 映画「超かぐや姫！」劇中歌MV（kz(livetune)）"
+ },
+ {
+  "title": "リメンシア",
+  "artist": "せきこみごはん",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41087797",
+  "prevNote": "関連情報を検索結果で確認できず全てnull。"
+ },
+ {
+  "title": "リモコン Remix",
+  "artist": "sat1080 Mix",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "り",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm29622222",
+  "prevNote": "対象曲を特定できる情報を検索結果で確認できず全てnull。"
+ },
+ {
+  "title": "ルームNo.4",
+  "artist": "超学生",
+  "jasrac": "ok",
+  "nextone": "unknown",
+  "group": "ら行",
+  "initial": "る",
+  "youtubeUrl": "https://www.youtube.com/watch?v=u8JQL5D4Y9E",
+  "prevNote": "検索結果はカバー動画中心で本家URL・日付を確定できず全てnull（作詞・作曲はすりぃとの情報あり）。 | YT再検索: 本家として引用されている超学生公式動画"
+ },
+ {
+  "title": "ロスタイムメモリー",
+  "artist": "じん",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yJTQuDCnMjg",
+  "prevNote": "検索結果の2014-10-08はアニメ関連商品発売日で楽曲初出日として不採用。日付・本家URLともnull。 | YT再検索: じん公式Original MV（IA版）"
+ },
+ {
+  "title": "ロストアンブレラ",
+  "artist": "稲葉曇",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "ら行",
+  "initial": "ろ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=DeKLpgzh-qQ",
+  "prevNote": "アルバム『アンチサイクロン』（2019-11-17発売）収録は確認できたが楽曲初出日を確定できずnull。本家URL未確認。 | YT再検索: 稲葉曇公式（歌愛ユキ版）"
+ },
+ {
+  "title": "ワーストリグレット",
+  "artist": "youまん",
+  "jasrac": "unknown",
+  "nextone": "unknown",
+  "group": "わ行",
+  "initial": "わ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_nqZc0KOc1U",
+  "prevNote": "ニコニコID sm43435072 は確認できたが完全URL未出現のためnull。検索結果のYouTubeはSouのカバーで不採用。日付も未確認。 | YT再検索: youまん公式（feat.GUMI）"
+ },
+ {
+  "title": "ワールド・ランプシェード",
+  "artist": "buzzG",
+  "jasrac": "ng",
+  "nextone": "ok",
+  "group": "わ行",
+  "initial": "わ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=028kKwwcJu8",
+  "prevNote": "検索結果はカバー（osu!譜面等）中心で本家日付・URLを確定できず全てnull。 | YT再検索: buzzG公式（GUMI版）"
+ }
+]

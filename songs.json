@@ -101,6 +101,7 @@
   "nextone": "ok",
   "group": "あ行",
   "initial": "あ",
+  "releaseDate": "2013-08-31",
   "youtubeUrl": "https://www.youtube.com/watch?v=HswIHVN5D4o"
  },
  {
@@ -278,6 +279,7 @@
   "nextone": "ok",
   "group": "あ行",
   "initial": "あ",
+  "releaseDate": "2016-07-30",
   "youtubeUrl": "https://www.youtube.com/watch?v=V3cKo8OffwI",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm29348475"
  },
@@ -372,6 +374,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "い",
+  "releaseDate": "2015-08-03",
   "youtubeUrl": "https://www.youtube.com/watch?v=ERNNq4kWS10"
  },
  {
@@ -498,6 +501,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "う",
+  "releaseDate": "2022-04-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=6GjRRX-YPR8"
  },
  {
@@ -527,6 +531,7 @@
   "nextone": "ok",
   "group": "あ行",
   "initial": "う",
+  "releaseDate": "2012-09-22",
   "youtubeUrl": "https://www.youtube.com/watch?v=Tjoq6bhKyHg",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18945135"
  },
@@ -537,6 +542,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "う",
+  "releaseDate": "2021-07-10",
   "youtubeUrl": "https://www.youtube.com/watch?v=0nnVWl4qbWM"
  },
  {
@@ -643,6 +649,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "え",
+  "releaseDate": "2010-09-11",
   "youtubeUrl": "https://www.youtube.com/watch?v=L0Suh8qLvEU",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm12071713"
  },
@@ -1028,6 +1035,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "お",
+  "releaseDate": "2018-07-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=B_FLR-b9n1E"
  },
  {
@@ -1118,6 +1126,7 @@
   "nextone": "unknown",
   "group": "か行",
   "initial": "か",
+  "releaseDate": "2011-09-30",
   "youtubeUrl": "https://www.youtube.com/watch?v=EMGyiiTC7sg"
  },
  {
@@ -1257,6 +1266,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "か",
+  "releaseDate": "2014-10-24",
   "youtubeUrl": "https://www.youtube.com/watch?v=aJVSkoq84Ec",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm24761070"
  },
@@ -1338,6 +1348,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "き",
+  "releaseDate": "2012-05-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=-y3BSoHOT9A"
  },
  {
@@ -1536,6 +1547,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "き",
+  "releaseDate": "2021-01-29",
   "youtubeUrl": "https://www.youtube.com/watch?v=LfI8sxSFtuE"
  },
  {
@@ -1545,6 +1557,7 @@
   "nextone": "unknown",
   "group": "か行",
   "initial": "き",
+  "releaseDate": "2023-08-28",
   "youtubeUrl": "https://www.youtube.com/watch?v=-L9ZL3MZIsI"
  },
  {
@@ -1585,6 +1598,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "く",
+  "releaseDate": "2014-07-21",
   "youtubeUrl": "https://www.youtube.com/watch?v=-zHzVveYGeo"
  },
  {
@@ -1594,6 +1608,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "く",
+  "releaseDate": "2021-12-10",
   "youtubeUrl": "https://www.youtube.com/watch?v=smYLMgfCD5o",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm39735145"
  },
@@ -1604,6 +1619,7 @@
   "nextone": "ng",
   "group": "か行",
   "initial": "く",
+  "releaseDate": "2022-05-11",
   "youtubeUrl": "https://www.youtube.com/watch?v=MenDsq-BK4Y"
  },
  {
@@ -1633,6 +1649,7 @@
   "nextone": "unknown",
   "group": "か行",
   "initial": "く",
+  "releaseDate": "2014-10-27",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm24778591"
  },
  {
@@ -1653,6 +1670,7 @@
   "nextone": "unknown",
   "group": "か行",
   "initial": "く",
+  "releaseDate": "2009-11-02",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm8686165"
  },
  {
@@ -1694,6 +1712,7 @@
   "nextone": "unknown",
   "group": "か行",
   "initial": "け",
+  "releaseDate": "2014-12-07",
   "youtubeUrl": "https://www.youtube.com/watch?v=vDhDx3Y4udQ"
  },
  {
@@ -1814,8 +1833,9 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "こ",
+  "releaseDate": "2013-10-24",
   "youtubeUrl": "https://www.youtube.com/watch?v=2SBkkwZYc9g",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23050861"
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22110492"
  },
  {
   "title": "GOATLIKE",
@@ -1824,6 +1844,7 @@
   "nextone": "ok",
   "group": "か行",
   "initial": "こ",
+  "releaseDate": "2022-08-02",
   "youtubeUrl": "https://www.youtube.com/watch?v=yZZKeBdISZg"
  },
  {
@@ -2000,6 +2021,7 @@
   "nextone": "unknown",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2016-08-05",
   "youtubeUrl": "https://www.youtube.com/watch?v=pwLP3GDIhAk"
  },
  {
@@ -2060,6 +2082,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2023-06-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=rZToN-L9HRs"
  },
  {
@@ -2069,6 +2092,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2019-11-17",
   "youtubeUrl": "https://www.youtube.com/watch?v=8JJXEhqkjZA"
  },
  {
@@ -2078,6 +2102,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2012-02-25",
   "youtubeUrl": "https://www.youtube.com/watch?v=tHYDGMt15dE",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm17072889"
  },
@@ -2109,6 +2134,7 @@
   "nextone": "unknown",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2022-06-24",
   "youtubeUrl": "https://www.youtube.com/watch?v=4ADFK6BMbig"
  },
  {
@@ -2140,6 +2166,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2021-09-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=2ZoIHGC-xZU",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm39398775"
  },
@@ -2317,6 +2344,7 @@
   "nextone": "ng",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2022-09-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=aAphqlCp6t4",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm41050489"
  },
@@ -2327,6 +2355,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "し",
+  "releaseDate": "2019-09-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=_wJBZrmjaw4"
  },
  {
@@ -2539,6 +2568,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "す",
+  "releaseDate": "2022-02-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=0V7tLQM82-U"
  },
  {
@@ -2558,6 +2588,7 @@
   "nextone": "unknown",
   "group": "さ行",
   "initial": "す",
+  "releaseDate": "2022-04-29",
   "youtubeUrl": "https://www.youtube.com/watch?v=KuEuNuKdEUE"
  },
  {
@@ -2628,6 +2659,7 @@
   "nextone": "unknown",
   "group": "さ行",
   "initial": "せ",
+  "releaseDate": "2020-07-15",
   "youtubeUrl": "https://www.youtube.com/watch?v=AI0B5awBveU"
  },
  {
@@ -2637,6 +2669,7 @@
   "nextone": "ok",
   "group": "さ行",
   "initial": "そ",
+  "releaseDate": "2012-02-01",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm16846374"
  },
  {
@@ -2686,6 +2719,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "た",
+  "releaseDate": "2020-11-07",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm37782547"
  },
  {
@@ -2705,6 +2739,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "た",
+  "releaseDate": "2023-01-18",
   "youtubeUrl": "https://www.youtube.com/watch?v=gwAuvX9i8yQ"
  },
  {
@@ -2990,6 +3025,7 @@
   "nextone": "ng",
   "group": "た行",
   "initial": "て",
+  "releaseDate": "2024-07-05",
   "youtubeUrl": "https://www.youtube.com/watch?v=JVSyQA1IATY"
  },
  {
@@ -3090,6 +3126,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "て",
+  "releaseDate": "2022-10-07",
   "youtubeUrl": "https://www.youtube.com/watch?v=Td210slURro"
  },
  {
@@ -3209,6 +3246,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "と",
+  "releaseDate": "2020-04-28",
   "youtubeUrl": "https://www.youtube.com/watch?v=xAAPSpfgogE"
  },
  {
@@ -3228,6 +3266,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "と",
+  "releaseDate": "2013-05-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=bcLYdxMusHc"
  },
  {
@@ -3237,6 +3276,7 @@
   "nextone": "ok",
   "group": "た行",
   "initial": "と",
+  "releaseDate": "2022-03-05",
   "youtubeUrl": "https://www.youtube.com/watch?v=5XehRIb81k8"
  },
  {
@@ -3460,6 +3500,7 @@
   "nextone": "unknown",
   "group": "な行",
   "initial": "な",
+  "releaseDate": "2022-04-15",
   "youtubeUrl": "https://www.youtube.com/watch?v=scmZJtHFN1c"
  },
  {
@@ -3591,6 +3632,7 @@
   "group": "な行",
   "initial": "ね",
   "isNew": true,
+  "releaseDate": "2026-02-06",
   "youtubeUrl": "https://www.youtube.com/watch?v=ZF_d6LymgIQ"
  },
  {
@@ -3610,6 +3652,7 @@
   "nextone": "ok",
   "group": "な行",
   "initial": "ね",
+  "releaseDate": "2020-05-09",
   "youtubeUrl": "https://www.youtube.com/watch?v=KraSujZoBC4"
  },
  {
@@ -3639,6 +3682,7 @@
   "nextone": "ng",
   "group": "な行",
   "initial": "の",
+  "releaseDate": "2023-04-28",
   "youtubeUrl": "https://www.youtube.com/watch?v=0gdchMuwuXE"
  },
  {
@@ -3648,6 +3692,7 @@
   "nextone": "ok",
   "group": "な行",
   "initial": "の",
+  "releaseDate": "2021-10-15",
   "youtubeUrl": "https://www.youtube.com/watch?v=-FB8ndjAp_U",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm39481813"
  },
@@ -3769,6 +3814,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "は",
+  "releaseDate": "2016-01-06",
   "youtubeUrl": "https://www.youtube.com/watch?v=KuI5I5q990Y",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm27966373"
  },
@@ -3996,6 +4042,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "は",
+  "releaseDate": "2015-07-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=RKtoreimcQ8"
  },
  {
@@ -4005,6 +4052,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ひ",
+  "releaseDate": "2020-05-01",
   "youtubeUrl": "https://www.youtube.com/watch?v=NArXe-Wg2D0"
  },
  {
@@ -4024,6 +4072,7 @@
   "nextone": "ng",
   "group": "は行",
   "initial": "ひ",
+  "releaseDate": "2017-04-29",
   "youtubeUrl": "https://www.youtube.com/watch?v=9aJVr5tTTWk"
  },
  {
@@ -4043,6 +4092,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ひ",
+  "releaseDate": "2014-04-01",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm23229863"
  },
  {
@@ -4142,6 +4192,7 @@
   "nextone": "ng",
   "group": "は行",
   "initial": "ひ",
+  "releaseDate": "2023-04-30",
   "youtubeUrl": "https://www.youtube.com/watch?v=TGRFxdAcPwU"
  },
  {
@@ -4395,6 +4446,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
+  "releaseDate": "2022-05-21",
   "youtubeUrl": "https://www.youtube.com/watch?v=B6C9OzaLGfg"
  },
  {
@@ -4444,6 +4496,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
+  "releaseDate": "2019-05-31",
   "youtubeUrl": "https://www.youtube.com/watch?v=a-Nf3QUFkOU"
  },
  {
@@ -4474,6 +4527,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
+  "releaseDate": "2017-11-08",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm32234716"
  },
  {
@@ -4493,6 +4547,7 @@
   "nextone": "unknown",
   "group": "は行",
   "initial": "ふ",
+  "releaseDate": "2023-07-10",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm42461482"
  },
  {
@@ -4585,6 +4640,7 @@
   "nextone": "ok",
   "group": "は行",
   "initial": "へ",
+  "releaseDate": "2021-03-30",
   "youtubeUrl": "https://www.youtube.com/watch?v=0rTc0nyhE0Q"
  },
  {
@@ -4644,6 +4700,7 @@
   "nextone": "ng",
   "group": "は行",
   "initial": "ほ",
+  "releaseDate": "2012-06-22",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18164676"
  },
  {
@@ -4673,6 +4730,7 @@
   "nextone": "unknown",
   "group": "は行",
   "initial": "ほ",
+  "releaseDate": "2020-08-19",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm37381399"
  },
  {
@@ -4969,6 +5027,7 @@
   "nextone": "ok",
   "group": "ま行",
   "initial": "め",
+  "releaseDate": "2018-02-16",
   "youtubeUrl": "https://www.youtube.com/watch?v=ZEy36W1xX8c"
  },
  {
@@ -5050,6 +5109,7 @@
   "nextone": "unknown",
   "group": "ま行",
   "initial": "も",
+  "releaseDate": "2014-06-07",
   "youtubeUrl": "https://www.youtube.com/watch?v=oAoERs_3ziE"
  },
  {
@@ -5120,6 +5180,7 @@
   "nextone": "ok",
   "group": "ま行",
   "initial": "も",
+  "releaseDate": "2022-07-01",
   "youtubeUrl": "https://www.youtube.com/watch?v=K8Mdjq5sxgY"
  },
  {
@@ -5150,6 +5211,7 @@
   "nextone": "unknown",
   "group": "や行",
   "initial": "や",
+  "releaseDate": "2020-05-22",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm36897459"
  },
  {
@@ -5243,6 +5305,7 @@
   "nextone": "ok",
   "group": "や行",
   "initial": "よ",
+  "releaseDate": "2021-01-02",
   "youtubeUrl": "https://www.youtube.com/watch?v=NrfLlgv02hs"
  },
  {
@@ -5252,6 +5315,7 @@
   "nextone": "unknown",
   "group": "や行",
   "initial": "よ",
+  "releaseDate": "2012-07-20",
   "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm18395392"
  },
@@ -5262,6 +5326,7 @@
   "nextone": "ok",
   "group": "や行",
   "initial": "よ",
+  "releaseDate": "2012-07-20",
   "youtubeUrl": "https://www.youtube.com/watch?v=NKYqJ3UvjIk"
  },
  {
@@ -5281,6 +5346,7 @@
   "nextone": "ok",
   "group": "や行",
   "initial": "よ",
+  "releaseDate": "2013-05-29",
   "youtubeUrl": "https://www.youtube.com/watch?v=aPDaFGqMX4I"
  },
  {
@@ -5290,6 +5356,7 @@
   "nextone": "ok",
   "group": "や行",
   "initial": "よ",
+  "releaseDate": "2014-03-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=sFhKP57Nk1U"
  },
  {
@@ -5359,6 +5426,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
+  "releaseDate": "2016-12-18",
   "youtubeUrl": "https://www.youtube.com/watch?v=UtCjq6X21eQ"
  },
  {
@@ -5368,6 +5436,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
+  "releaseDate": "2009-01-21",
   "youtubeUrl": "https://www.youtube.com/watch?v=P93HaHCScjM"
  },
  {
@@ -5486,6 +5555,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
+  "releaseDate": "2016-07-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=TePMB9zv9Ss"
  },
  {
@@ -5495,6 +5565,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
+  "releaseDate": "2022-12-04",
   "youtubeUrl": "https://www.youtube.com/watch?v=RqCb55Cpbk8"
  },
  {
@@ -5504,6 +5575,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ら",
+  "releaseDate": "2024-02-14",
   "youtubeUrl": "https://www.youtube.com/watch?v=easT0DZDAs8"
  },
  {
@@ -5553,6 +5625,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "り",
+  "releaseDate": "2026-01-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=QiSE1n_X4qU"
  },
  {
@@ -5562,6 +5635,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "り",
+  "releaseDate": "2022-09-23",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm41087797"
  },
  {
@@ -5581,6 +5655,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "り",
+  "releaseDate": "2016-09-10",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm29622222"
  },
  {
@@ -5672,6 +5747,7 @@
   "nextone": "unknown",
   "group": "ら行",
   "initial": "る",
+  "releaseDate": "2020-12-18",
   "youtubeUrl": "https://www.youtube.com/watch?v=u8JQL5D4Y9E"
  },
  {
@@ -5848,6 +5924,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ろ",
+  "releaseDate": "2013-03-30",
   "youtubeUrl": "https://www.youtube.com/watch?v=yJTQuDCnMjg"
  },
  {
@@ -5857,6 +5934,7 @@
   "nextone": "ok",
   "group": "ら行",
   "initial": "ろ",
+  "releaseDate": "2018-02-27",
   "youtubeUrl": "https://www.youtube.com/watch?v=DeKLpgzh-qQ"
  },
  {
@@ -5926,6 +6004,7 @@
   "nextone": "unknown",
   "group": "わ行",
   "initial": "わ",
+  "releaseDate": "2024-02-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=_nqZc0KOc1U"
  },
  {
@@ -5955,6 +6034,7 @@
   "nextone": "ok",
   "group": "わ行",
   "initial": "わ",
+  "releaseDate": "2013-08-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=028kKwwcJu8"
  },
  {
