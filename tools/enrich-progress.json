@@ -1732,8 +1732,8 @@
   "releaseDate": null,
   "youtubeUrl": null,
   "niconicoUrl": null,
-  "checked": false,
-  "note": "検索エラーで未確認（再試行不可指示のため保留）"
+  "checked": true,
+  "note": "検索結果はカバー動画中心で本家URL・日付を確定できず全てnull（作詞・作曲はすりぃとの情報あり）。"
  },
  "LOOP\tSIRUP": {
   "releaseDate": "2018-05-16",
@@ -4184,5 +4184,411 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "りぶへ提供・MV公開が2014年1月と確認。本家URLは確証なくnull"
+ },
+ "Lamb.\tGARNiDELiA": {
+  "releaseDate": "2013-10",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2013年10月にニコニコ動画へ投稿されたとの検索結果に基づく年月。本家URLは検索結果に完全な形で現れずnull。"
+ },
+ "ライカ\tyamada": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "関連する楽曲情報を検索結果で確認できず全てnull。"
+ },
+ "ライトダンス\tサカナクション": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2009年アルバム『シンシロ』収録との情報のみで年月まで確定できずnull。本家URLも未確認。"
+ },
+ "LiFE\tOsanzi": {
+  "releaseDate": "2020-09-04",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "OsanziのYouTube人気動画一覧に同日付で掲載されていた。本家URLは完全な形で現れずnull。"
+ },
+ "Life goes on~side K~\tChemistry": {
+  "releaseDate": "2008-08-20",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。本家URLは検索結果に現れずnull。"
+ },
+ "ライラック\tMrs.GREEN APPLE": {
+  "releaseDate": "2024-04-12",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信リリース日として採用（一部に4月11日配信開始表記あり）。本家URLは未確認。"
+ },
+ "ラヴィ\tすりぃ": {
+  "releaseDate": "2022-10",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2022年10月末公開との情報に基づく年月。2022-12-24の「すりぃ ver.」配信日は不採用。本家URL未確認。"
+ },
+ "ラヴィット\tピノキオピー": {
+  "releaseDate": "2020-10-16",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37674814",
+  "checked": true,
+  "note": "投稿日とニコニコ本家URLを検索結果で確認。YouTube本家URLは未確認。"
+ },
+ "ラストファンタジー\tツカダタカシゲ": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "関連情報を検索結果で確認できず全てnull。"
+ },
+ "ラストダンス\tEve": {
+  "releaseDate": "2018-12-14",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "原曲投稿日として検索結果にあった日付（アルバム『おとぎ』発売日ではない）。本家URL未確認。"
+ },
+ "Lust Blue\tR Sound Design": {
+  "releaseDate": "2018-03-30",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。検索結果のYouTubeはカバー/予測動画のため不採用。"
+ },
+ "ラズベリー＊モンスター\tHoneyWorks": {
+  "releaseDate": "2013-06-06",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。ニコニコID sm21051219 は確認できたが完全URLが検索結果に現れずURLはnull。"
+ },
+ "Lovers\tsumika": {
+  "releaseDate": "2016-03-09",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。本家URL未確認。"
+ },
+ "ラビットホール\tDECO*27": {
+  "releaseDate": "2023-05-19",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "公開日を検索結果で確認。本家URLは完全な形で現れずnull。"
+ },
+ "ラブカ？\t柊キライ": {
+  "releaseDate": "2020-12-11",
+  "youtubeUrl": "https://youtu.be/1Esz9ONM9X8",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "カバー動画説明欄に「本家MV」として掲載されたYouTube URLを採用。ニコニコID sm37928776 は確認できたが完全URL未出現のためnull。"
+ },
+ "ラブ&デストロイ\tナポリP": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "確証ある日付・本家URLを検索結果で確認できず全てnull。"
+ },
+ "らぶびーむ！！\tたかやん": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果に崩れたYouTube URLらしき文字列があったが本家と確証できず不採用。全てnull。"
+ },
+ "ラプラスショコラ\tkai": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2026-05-25は小説版発売日であり楽曲日付として不採用。全てnull。"
+ },
+ "ラブレター・フロム・メランコリー\tカラスヤサボウ": {
+  "releaseDate": "2015-03-15",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "公開日を検索結果で確認。YouTube埋め込みID vZTTUwU5t8Y は公式チャンネルか確証できずURLはnull。"
+ },
+ "LUVORATORRRRRY!\tREOL": {
+  "releaseDate": "2014-02-22",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "VOCALOID版公開日として検索結果にあった日付。本家URL未確認。"
+ },
+ "リア\tEve×りぶ": {
+  "releaseDate": "2019-09",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "りぶのアルバム『Ribing fossil』収録曲。2019年9月頃のMV公開/チャート情報から年月まで採用、正確な日は未確認。本家URL未確認。"
+ },
+ "Little Scarlet Bad Girl\t八王子P": {
+  "releaseDate": "2015-07-22",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
+ },
+ "Reply\tkz": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2026年公開映画『超かぐや姫！』劇中曲でMV解禁は2026年3月頃との情報のみ。楽曲リリース日を確定できずnull。"
+ },
+ "リメンシア\tせきこみごはん": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "関連情報を検索結果で確認できず全てnull。"
+ },
+ "リモコン\tWonderful★opportunity": {
+  "releaseDate": "2011-02-15",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日として採用（一部に2月16日表記あり）。本家URL未確認。"
+ },
+ "リモコン Remix\tsat1080 Mix": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "対象曲を特定できる情報を検索結果で確認できず全てnull。"
+ },
+ "リライト\tASIAN KANG-FU GENERATION": {
+  "releaseDate": "2004-08-04",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。本家URL未確認。"
+ },
+ "リリリリ★バーニングナイト\tsamfree": {
+  "releaseDate": "2010-08-26",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
+ },
+ "リンちゃんなう！\tオワタP": {
+  "releaseDate": "2011-12-27",
+  "youtubeUrl": "https://youtu.be/_oS2aIhE2_U",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "投稿日と公式YouTube動画として示されたURLを検索結果で確認。ニコニコ本家URL未確認。"
+ },
+ "1/6-out of the gravity-\t": {
+  "releaseDate": "2009-05-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EUsU8kDOv_g",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/nm6971638",
+  "checked": true,
+  "note": "ぼーかりおどP（noa）の楽曲として日付・YouTube・ニコニコ本家URLを検索結果で確認。artistは入力どおり空欄。"
+ },
+ "六兆年と一夜物語\tkemu": {
+  "releaseDate": "2012-04-11",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "投稿日を検索結果で確認。本家URLは完全な形で現れずnull。"
+ },
+ "ロケットサイダー\tナユタン星人": {
+  "releaseDate": "2015-08-04",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "投稿日を検索結果で確認。本家URL未確認。"
+ },
+ "炉心融解\tiroha": {
+  "releaseDate": "2008-12-20",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "動画公開日を検索結果で確認。本家URL未確認。"
+ },
+ "ロスタイムメモリー\tじん": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果の2014-10-08はアニメ関連商品発売日で楽曲初出日として不採用。日付・本家URLともnull。"
+ },
+ "ロストアンブレラ\t稲葉曇": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『アンチサイクロン』（2019-11-17発売）収録は確認できたが楽曲初出日を確定できずnull。本家URL未確認。"
+ },
+ "ロストワンの号哭\tNeru": {
+  "releaseDate": "2013-03-04",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "投稿日を検索結果で確認。本家URL未確認。"
+ },
+ "ロベリア\tsequel,ユミソラ": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "sequel feat.初音ミクの楽曲であることは確認できたが日付・本家URLを確定できず全てnull。"
+ },
+ "ロメオ\tLIP×LIP": {
+  "releaseDate": "2016-12-17",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "映画『好きになるその瞬間を。〜告白実行委員会〜』公開・挿入歌としての初出日。ニコニコ「ロメオ－N Edit－」公開は2017-02-20との情報あり。本家URL未確認。"
+ },
+ "ローリンガール\twowaka": {
+  "releaseDate": "2010-02-14",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm9714351",
+  "checked": true,
+  "note": "投稿日とOfficialとして掲載されたニコニコURLを検索結果で確認。YouTube本家URL未確認。"
+ },
+ "YMM\tSuchmos": {
+  "releaseDate": "2015-07-08",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『THE BAY』発売日（同曲はリード曲）。本家URL未確認。"
+ },
+ "若者のすべて\tフジファブリック": {
+  "releaseDate": "2007-11-07",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。本家URL未確認。"
+ },
+ "惑星ループ\tナユタン星人": {
+  "releaseDate": "2016-10-26",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
+ },
+ "ワーストリグレット\tyouまん": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコID sm43435072 は確認できたが完全URL未出現のためnull。検索結果のYouTubeはSouのカバーで不採用。日付も未確認。"
+ },
+ "忘れられないの\tサカナクション": {
+  "releaseDate": "2019-08-21",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル『忘れられないの/モス』発売日（アルバム『834.194』からのリカットシングル）。本家URL未確認。"
+ },
+ "ワールズエンド・ダンスホール\twowaka": {
+  "releaseDate": "2010-05-18",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日。ニコニコID sm10759623 は確認できたが完全URLが検索結果に現れずURLはnull。"
+ },
+ "ワールドイズマイン\tryo": {
+  "releaseDate": "2008-05-31",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日を検索結果で確認。本家URLは完全な形で現れずnull。"
+ },
+ "ワールド・ランプシェード\tbuzzG": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "検索結果はカバー（osu!譜面等）中心で本家日付・URLを確定できず全てnull。"
+ },
+ "ワールドワイドワンダー\tTOKOTOKO(西沢さんP)": {
+  "releaseDate": "2021-12",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "プロセカ書き下ろし曲。公開日は2021-12-17/18と情報が割れるため年月まで採用。本家URL未確認。"
+ },
+ "ONESELF\tTwinfield": {
+  "releaseDate": "2022-04-20",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル『ONESELF (feat. Hatsune Miku)』配信日（Apple Music）。プロセカ追加は2022-04-15。本家URL未確認。"
+ },
+ "Wonderland\tiri": {
+  "releaseDate": "2019-03-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=3WlOZTy072k",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "3rdアルバム『Shade』収録曲として2019-03-06発売。YouTubeは本家MVとして検索結果に現れたID。ニコニコ本家は確認できずnull。"
+ },
+ "ワンダールインズ\t晴いちばん": {
+  "releaseDate": "2022-10",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41192422",
+  "checked": true,
+  "note": "ボカコレ2022秋参加曲で2022年10月投稿（sm41192422）。正確な日付は検索結果で確定できず年月まで。本家YouTubeは確認できずnull。"
+ },
+ "ワンルームオール・ザット・ジャズ\tDATEKEN": {
+  "releaseDate": "2012-02-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=d8Zh7OmqQd4",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16875924",
+  "checked": true,
+  "note": "ニコニコ本家sm16875924、2012-02-04投稿。YouTubeは原曲として検索結果に現れたID。"
+ },
+ "ワンルーム・ディスコ\tPerfume": {
+  "releaseDate": "2009-03-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cMsGcW-xaYU",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日2009-03-25。YouTubeはOfficial Music Videoとして検索結果に現れたID。ニコニコ本家は確認できずnull。"
+ },
+ "ヲズワルド\t煮ル果実": {
+  "releaseDate": "2019-02-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=mVjyVppveGY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34595420",
+  "checked": true,
+  "note": "2019-02-10投稿。本家YouTubeとニコニコ本家sm34595420を検索結果で確認。"
+ },
+ "『んっあっあっ。』\tSLAVE.V-V-R": {
+  "releaseDate": "2021-03-28",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2021-03-28にニコニコ・YouTubeへ投稿されたことは確認できたが、本家動画IDが検索結果に現れず両リンクともnull。"
+ },
+ "11 vapor lamp\t": {
+  "releaseDate": "2022-04-06",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "歩く人 feat.初音ミクの曲と特定。収録アルバム『atelier』発売日2022-04-06を採用（それ以前の投稿日は確証不足）。本家YouTube・ニコニコは確認できずnull。"
+ },
+ "メリューG G#\t": {
+  "releaseDate": "2015-05-12",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Jak2qiq_jJo",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm26238908",
+  "checked": true,
+  "note": "n-buna「メリュー」と特定（末尾G G#はキー表記と推定）。2015-05-12投稿、ニコニコ本家sm26238908、YouTubeは原曲として検索結果に現れたID。"
+ },
+ "君の神様になりたい Dm?\t": {
+  "releaseDate": "2017-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=X5kQR92kYn0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32025594",
+  "checked": true,
+  "note": "カンザキイオリ「君の神様になりたい。」と特定（末尾Dm?はキー表記と推定）。2017-09-30公開、ニコニコ本家sm32025594、YouTubeは本家様として検索結果に現れたID。"
  }
 }
