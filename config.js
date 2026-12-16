@@ -28,7 +28,7 @@ window.SITE_CONFIG = {
   // Spoon リクエスト BOT の API ベースURL（Cloudflare Worker）。
   // 例: "https://spoon-song-request-bot.<subdomain>.workers.dev"
   // 空文字の間は「リクエスト」ボタンが表示されません。
-  requestApiBase: "",
+  requestApiBase: "https://spoon-song-request-bot.miya-yani38.workers.dev",
 
   // 将来追加できる機能の余地（現在は未使用）。
   // スプレッドシートに列が増えたら、ここを true にして表示側を足す想定です。
