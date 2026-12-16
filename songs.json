@@ -299,7 +299,8 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "あ",
-  "releaseDate": "2003-11-19"
+  "releaseDate": "2003-11-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=jlws_LCoHE4"
  },
  {
   "title": "アンチグラビティーズ",
@@ -4511,7 +4512,8 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "は行",
-  "initial": "ふ"
+  "initial": "ふ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25794813"
  },
  {
   "title": "FREELY TOMORROW",
@@ -4752,7 +4754,8 @@
   "nextone": "ok",
   "group": "ま行",
   "initial": "ま",
-  "releaseDate": "2023-06-05"
+  "releaseDate": "2023-06-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Si1Nvyd7-Ks"
  },
  {
   "title": "マトリョシカ",
@@ -5364,7 +5367,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "ら"
+  "initial": "ら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=P93HaHCScjM"
  },
  {
   "title": "LiFE",
