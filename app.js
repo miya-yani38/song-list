@@ -194,22 +194,30 @@ function rightsMark(label, status) {
   return status === "ok" ? `<span class="rights-mark">${label} ○</span>` : "";
 }
 
+
+/* 統一アイコン（Lucide風の線画、currentColor） */
+const ICON = {
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+  play: '<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>',
+  music: '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+};
+
 function songRow(song, query = "", { showArtist = true, showNewBadge = true } = {}) {
   const isSelected = selected.has(song._id);
   const release = releaseLabel(song);
   return `<article class="song-row${isSelected ? " selected" : ""}" data-song-id="${song._id}"
       role="checkbox" aria-checked="${isSelected}" tabindex="0"
       aria-label="${escapeHtml(song.title)}${song.artist ? " / " + escapeHtml(song.artist) : ""}">
-    <span class="check" aria-hidden="true">${isSelected ? "✓" : ""}</span>
+    <span class="check" aria-hidden="true">${isSelected ? ICON.check : ""}</span>
     <div class="song-main">
       <div class="song-title" title="${escapeHtml(song.title)}">${showNewBadge && isNew(song) ? `<span class="new-badge" title="新台入替">🔥</span>` : ""}${highlight(song.title, query)}</div>
       ${showArtist ? `<div class="song-artist" title="${escapeHtml(song.artist || "")}">${highlight(song.artist || "—", query)}</div>` : ""}
       ${release ? `<div class="song-release">${release}</div>` : ""}
     </div>
     <div class="song-side">
-      ${song.youtubeUrl ? `<a class="song-link youtube" href="${escapeHtml(song.youtubeUrl)}" target="_blank" rel="noopener"><span>▶ YouTube</span></a>` : ""}
-      ${song.niconicoUrl ? `<a class="song-link niconico" href="${escapeHtml(song.niconicoUrl)}" target="_blank" rel="noopener"><span>▶ ニコ動</span></a>` : ""}
-      ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}"><span>🎵 リクエスト</span></button>` : ""}
+      ${song.youtubeUrl ? `<a class="song-link youtube" href="${escapeHtml(song.youtubeUrl)}" target="_blank" rel="noopener"><span>${ICON.play}YouTube</span></a>` : ""}
+      ${song.niconicoUrl ? `<a class="song-link niconico" href="${escapeHtml(song.niconicoUrl)}" target="_blank" rel="noopener"><span>${ICON.play}ニコ動</span></a>` : ""}
+      ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}"><span>${ICON.music}リクエスト</span></button>` : ""}
     </div>
     <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
   </article>`;
@@ -465,7 +473,7 @@ function toggleSelect(id) {
     const on = selected.has(id);
     card.classList.toggle("selected", on);
     card.setAttribute("aria-checked", String(on));
-    card.querySelector(".check").textContent = on ? "✓" : "";
+    card.querySelector(".check").innerHTML = on ? ICON.check : "";
   });
   syncSelectionBar();
 }
