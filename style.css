@@ -15,6 +15,8 @@
   --sans: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
   --cut: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
   --cut-sm: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+  --cut-lg: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  --cut-lg-in: polygon(13px 0, 100% 0, 100% calc(100% - 13px), calc(100% - 13px) 100%, 0 100%, 0 13px);
 }
 
 * { box-sizing: border-box; }
@@ -370,14 +372,24 @@ body.has-selection { padding-bottom: 84px; }
 }
 .year-heading:first-of-type { margin-top: 4px; }
 
+/* 枠は切り欠き形状。clip-pathで枠線が消えないよう、
+   外側の背景色を枠線色にし、内側に面色を重ねて1pxの枠らしく見せる */
 .song-frame {
-  border: 1px solid var(--green-dim);
-  border-radius: 16px;
-  background: rgba(7, 19, 12, 0.72);
-  overflow: hidden;
+  position: relative;
+  padding: 1px;
+  background: var(--green-dim);
+  clip-path: var(--cut-lg);
+}
+.song-frame::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  background: rgba(7, 19, 12, 0.88);
+  clip-path: var(--cut-lg-in);
 }
 .song-row {
   position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -511,8 +523,11 @@ body.has-selection { padding-bottom: 84px; }
 }
 .new-section .section-line { background: linear-gradient(90deg, rgba(255, 159, 46, 0.55), transparent); }
 .new-section .song-frame {
-  border-color: rgba(255, 159, 46, 0.6);
-  box-shadow: 0 0 22px rgba(255, 159, 46, 0.18);
+  background: rgba(255, 159, 46, 0.6);
+}
+/* 発光はclip-pathで切れないよう親側のdrop-shadowで付ける */
+.new-section {
+  filter: drop-shadow(0 0 12px rgba(255, 159, 46, 0.16));
 }
 
 /* 空状態 */
