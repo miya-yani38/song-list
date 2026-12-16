@@ -1,0 +1,386 @@
+[
+ {
+  "title": "君色に染まる",
+  "artist": "TOKOTOKO(西沢さんP)",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dDK8fk17MqQ",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "公式チャンネル TOKOTOKO / 西沢さんP / zawaso Official の投稿"
+ },
+ {
+  "title": "共犯者",
+  "artist": "カラスヤサボウ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=COjBFFGNtT4",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "烏屋茶房（カラスヤサボウ）公式チャンネルの人気動画一覧に「共犯者/カラスヤサボウ(Vo.鏡音リン)」として掲載"
+ },
+ {
+  "title": "KING Remix",
+  "artist": "",
+  "youtubeUrl": null,
+  "status": "uncertain",
+  "candidateUrl": "https://www.youtube.com/watch?v=cm-l2h6GB8Q",
+  "note": "候補はKanaria公式「KING」原曲。入力アーティストが空欄で、Remix版（柊マグネタイトのKING (REMIX)等）を指すのか原曲なのか特定できないため要確認"
+ },
+ {
+  "title": "傀儡阿修羅",
+  "artist": "柊マグネタイト",
+  "youtubeUrl": "https://www.youtube.com/watch?v=MenDsq-BK4Y",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "柊マグネタイト公式チャンネルの動画一覧に掲載"
+ },
+ {
+  "title": "GLIDE",
+  "artist": "niki",
+  "youtubeUrl": null,
+  "status": "not_found",
+  "candidateUrl": null,
+  "note": "niki公式プレイリストに「GLIDE / niki feat.Lily」は含まれるが、動画IDを特定できる検索結果が得られなかった。ニコニコ sm19511216 が本家"
+ },
+ {
+  "title": "グッバイ宣言",
+  "artist": "Chinozo",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dHXC_ahjtEE",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Chinozo公式MV。複数媒体がオリジナルとして掲載"
+ },
+ {
+  "title": "クネクネ",
+  "artist": "Raon",
+  "youtubeUrl": "https://www.youtube.com/watch?v=38-cJT320aw",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Raon公式「クネクネ (Wiggle Wiggle) M/V」"
+ },
+ {
+  "title": "グラスアート",
+  "artist": "パトリチェフ",
+  "youtubeUrl": null,
+  "status": "uncertain",
+  "candidateUrl": "https://www.youtube.com/watch?v=ehPX8npD65g",
+  "note": "候補が2つ競合（ehPX8npD65g と XYn2d3mCnx4）。どちらもパトリチェフ公式チャンネル投稿か確認できず、公式YouTube投稿の確証がないため要確認。本家はニコニコ sm24778591"
+ },
+ {
+  "title": "くるみ☆ぽんちお",
+  "artist": "まだ仔",
+  "youtubeUrl": null,
+  "status": "uncertain",
+  "candidateUrl": "https://www.youtube.com/watch?v=fmQ52T8N5yo",
+  "note": "タイトルのみの動画でチャンネル不明。まだ仔公式投稿か転載か確認できないため要確認。本家はニコニコ sm8686165"
+ },
+ {
+  "title": "クレイジー・ビート",
+  "artist": "さつき が てんこもり",
+  "youtubeUrl": "https://www.youtube.com/watch?v=A2CLaPzWypk",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Official videoとして掲載"
+ },
+ {
+  "title": "quiet room",
+  "artist": "有機酸",
+  "youtubeUrl": "https://www.youtube.com/watch?v=pYoCy5BHoo0",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "有機酸 self cover MV。入力のreleaseDate 2017-09-18がセルフカバー公開日と一致（初音ミク版は2017-08-30）"
+ },
+ {
+  "title": "月光潤色ガール",
+  "artist": "れるりり",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vDhDx3Y4udQ",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "れるりり feat.ミク&GUMI、概要欄が本人"
+ },
+ {
+  "title": "GETCHA!",
+  "artist": "Giga & KIRA",
+  "youtubeUrl": "https://www.youtube.com/watch?v=KRVFPPYcJUc",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Giga公式MV"
+ },
+ {
+  "title": "ケロケ論リー。",
+  "artist": "泣き虫☔︎",
+  "youtubeUrl": "https://www.youtube.com/watch?v=D7ZxLCD4NAE",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Official Music Video"
+ },
+ {
+  "title": "限界曼荼羅",
+  "artist": "烏屋茶房",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Tt00cAnH9W8",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "カバー動画概要欄の「Original」リンク先、烏屋茶房チャンネル"
+ },
+ {
+  "title": "小悪魔だってかまわない！",
+  "artist": "めいちゃん",
+  "youtubeUrl": "https://www.youtube.com/watch?v=SMEyLYGGLKc",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "めいちゃん公式MV（Meychanチャンネル）"
+ },
+ {
+  "title": "高音厨音域テスト",
+  "artist": "木村わいP",
+  "youtubeUrl": "https://www.youtube.com/watch?v=f91sM4rI76w",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "木村わいPチャンネル「オリジナルPV」"
+ },
+ {
+  "title": "極楽浄土",
+  "artist": "GARNiDELiA",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yv32__UWhVs",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "GARNiDELiA「-Official-」Lyrics Video"
+ },
+ {
+  "title": "ゴーストルール",
+  "artist": "DECO*27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=KushW6zvazM",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "DECO*27公式MV"
+ },
+ {
+  "title": "ココロ＊パレット",
+  "artist": "40mP",
+  "youtubeUrl": "https://www.youtube.com/watch?v=mC_cqOD3WV8",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "ピクシブ百科がYouTube関連動画として掲載する「【GUMI(40㍍)】ココロ＊パレット【オリジナルPV】」（40meterP公式）"
+ },
+ {
+  "title": "虎視眈々",
+  "artist": "梅とら",
+  "youtubeUrl": "https://www.youtube.com/watch?v=2SBkkwZYc9g",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "official梅とら OFFICIAL MUSIC VIDEO"
+ },
+ {
+  "title": "GOATLIKE",
+  "artist": "Somari",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yZZKeBdISZg",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Somari / ソマリ公式チャンネル「GOATLIKE ft.初音ミク」。動画紹介ページにYouTube URL明記"
+ },
+ {
+  "title": "孤独毒毒",
+  "artist": "syudou",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_FhgjDhBAWI",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "本家様リンクとして掲載、syudou公式"
+ },
+ {
+  "title": "ゴールデンタイムラバー",
+  "artist": "スキマスイッチ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=0iAF8TJAqp4",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "スキマスイッチ公式MV"
+ },
+ {
+  "title": "Summer Rain",
+  "artist": "oga",
+  "youtubeUrl": null,
+  "status": "not_found",
+  "candidateUrl": null,
+  "note": "公式YouTube投稿が見つからない。本家はニコニコ sm11491467（oga/鮭P）のみ確認"
+ },
+ {
+  "title": "さよならミッドナイト",
+  "artist": "大柴広己",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7SsUG1aJ4Nc",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "大柴広己MV"
+ },
+ {
+  "title": "サラマンダー 3MinutesRemix",
+  "artist": "DECO*27 / TAKU INOUE",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ve-WM1_a12U",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "DECO*27 / TAKU INOUE 公式Remix MV"
+ },
+ {
+  "title": "Secret Answer",
+  "artist": "XYZ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=pwLP3GDIhAk",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "XYZ公式MV（XYZ TOURテーマ曲）"
+ },
+ {
+  "title": "シークレットシークレット",
+  "artist": "Perfume",
+  "youtubeUrl": "https://www.youtube.com/watch?v=th8H34qOk30",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "[Official Music Video] Perfume公式チャンネル"
+ },
+ {
+  "title": "shake it！",
+  "artist": "emon",
+  "youtubeUrl": "https://www.youtube.com/watch?v=WxexMGe83No",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "emon-Tes. Official Channel（10周年再投稿）"
+ },
+ {
+  "title": "システマティック・ラヴ",
+  "artist": "かめりあ",
+  "youtubeUrl": null,
+  "status": "not_found",
+  "candidateUrl": null,
+  "note": "公式YouTube投稿が見つからない。本家はニコニコ sm19626042（かめりあ）のみ確認"
+ },
+ {
+  "title": "シーソーゲーム",
+  "artist": "Mr.Children",
+  "youtubeUrl": "https://www.youtube.com/watch?v=mOJIchNt3RY",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Mr.Children Official Channel公式MV"
+ },
+ {
+  "title": "ジェニ",
+  "artist": "¿?shimon",
+  "youtubeUrl": "https://www.youtube.com/watch?v=rZToN-L9HRs",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "公式プレスリリース掲載の flower ver. MV（¿?shimon作曲、「僕たちは夜な夜な」第3弾）。いゔどっとver.も公式だがアーティスト表記に合わせflower版を採用"
+ },
+ {
+  "title": "ジッタードール",
+  "artist": "niki",
+  "youtubeUrl": "https://www.youtube.com/watch?v=tHYDGMt15dE",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "niki officialチャンネル"
+ },
+ {
+  "title": "ジブラ",
+  "artist": "すりぃ",
+  "youtubeUrl": "https://www.youtube.com/watch?v=4ADFK6BMbig",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "すりぃ公式（可不feat.鏡音レン版）"
+ },
+ {
+  "title": "Just Be Friends",
+  "artist": "Dixie Flatline",
+  "youtubeUrl": "https://www.youtube.com/watch?v=li1WjKl2boY",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "dixie flatline公式チャンネルに2023-12-30投稿の「【巡音ルカ】Just Be Friends【オリジナルPV】」。チャンネル動画一覧でID確認"
+ },
+ {
+  "title": "シャルル",
+  "artist": "バルーン",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TA5OFS_xX0c",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "シャルル／flower、須田景凪（バルーン）公式。2016-10-12で入力日付と一致"
+ },
+ {
+  "title": "シャンティ",
+  "artist": "wotaku",
+  "youtubeUrl": "https://www.youtube.com/watch?v=POy0RvJeaqM",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "wotaku公式"
+ },
+ {
+  "title": "十面相",
+  "artist": "YM",
+  "youtubeUrl": "https://www.youtube.com/watch?v=OKlZjKSP8PQ",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "YM本人投稿（概要欄「どうもYMです」）"
+ },
+ {
+  "title": "シュガーバイン",
+  "artist": "Dixie Flatline",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TQbw-8aLbqM",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "dixie flatlineチャンネル"
+ },
+ {
+  "title": "純情スカート",
+  "artist": "40mP",
+  "youtubeUrl": "https://www.youtube.com/watch?v=NvAh_YiAfws",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "40meterP公式PV「【初音ミク(40㍍)】純情スカート Pure-Hearted Skirt【オリジナルPV】」。TypingTubeの公式PVページのサムネイルIDで特定"
+ },
+ {
+  "title": "唱",
+  "artist": "Ado",
+  "youtubeUrl": "https://www.youtube.com/watch?v=pgXpM4l_MwI",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Ado公式MV「【Ado】Show（唱）」。複数媒体が公式MVとして掲載、2023-09-06公開で入力日付と一致"
+ },
+ {
+  "title": "食虫植物",
+  "artist": "理芽",
+  "youtubeUrl": "https://www.youtube.com/watch?v=F9eCSWEJYjk",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "理芽公式「食虫植物 / RIM - Carnivorous Plant (Official Music Video)」"
+ },
+ {
+  "title": "ショコラと隕石",
+  "artist": "monaca:factory",
+  "youtubeUrl": "https://www.youtube.com/watch?v=aUnRye01T_A",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "EXIT TUNES提供の公式Topic音源「ショコラと隕石 feat.GUMI · monaca:factory」（Provided to YouTube by エグジットチューンズ）"
+ },
+ {
+  "title": "少女レイ",
+  "artist": "みきとP",
+  "youtubeUrl": "https://www.youtube.com/watch?v=JW3N-HvU0MA",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "みきとP公式MV「mikitoP『Shoujo Rei』MV」。公式HPも同URLを掲載"
+ },
+ {
+  "title": "Show Time",
+  "artist": "Osanzi",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8Ko11LuJDck",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "Osanzi公式「Show Time / Osanzi feat.初音ミク」。公式動画として埋め込み紹介、2022-02-04投稿で入力日付と一致"
+ },
+ {
+  "title": "シリョクケンサ",
+  "artist": "40mP",
+  "youtubeUrl": "https://www.youtube.com/watch?v=aB-pIUzPB-I",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "「【GUMI(40㍍)】シリョクケンサ Eye Examination【オリジナル】」。アニメイトタイムズ/UtaTenが40mP代表曲として埋め込み"
+ },
+ {
+  "title": "侵蝕",
+  "artist": "niki",
+  "youtubeUrl": "https://www.youtube.com/watch?v=aAphqlCp6t4",
+  "status": "adopted",
+  "candidateUrl": null,
+  "note": "niki公式「侵蝕 niki feat.星界」。歌ってみた概要欄の本家リンクとも一致"
+ }
+]
