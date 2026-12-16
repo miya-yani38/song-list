@@ -36,7 +36,7 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 body.splash-open { overflow: hidden; }
-body.has-selection { padding-bottom: 84px; }
+body.has-selection { padding-bottom: 104px; }
 
 /* 背景: 格子 + 緑の煙（背景画像が設定されればその上に重なる） */
 .bg-layer {
@@ -591,21 +591,22 @@ body.has-selection { padding-bottom: 84px; }
   z-index: 50;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   width: max-content;
   max-width: calc(100vw - 16px);
   box-sizing: border-box;
-  padding: 9px 12px;
+  padding: 11px 14px;
   background: rgba(7, 19, 12, 0.96);
   border: 1px solid var(--green-dim);
   clip-path: var(--cut);
   filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.6));
 }
-.selection-count { font-family: var(--mono); font-size: 0.82rem; color: var(--green); white-space: nowrap; flex: none; }
+.selection-count { font-family: var(--mono); font-size: 0.9rem; color: var(--green); white-space: nowrap; flex: none; }
 .selection-btn {
   clip-path: var(--cut-sm);
-  padding: 7px 12px;
-  font-size: 0.82rem;
+  min-height: 48px;
+  padding: 11px 18px;
+  font-size: 0.95rem;
   flex: none;
   cursor: pointer;
   white-space: nowrap;
@@ -639,11 +640,11 @@ body.has-selection { padding-bottom: 84px; }
   cursor: pointer;
   filter: drop-shadow(0 0 10px rgba(43, 255, 136, 0.35));
 }
-body.has-selection .to-top { bottom: 92px; }
+body.has-selection .to-top { bottom: 112px; }
 .toast {
   position: fixed;
   left: 50%;
-  bottom: 92px;
+  bottom: 112px;
   transform: translateX(-50%) translateY(8px);
   z-index: 60;
   max-width: calc(100vw - 32px);
@@ -677,7 +678,14 @@ body.has-selection .to-top { bottom: 92px; }
   .song-link, .request-btn { padding: 5px 4px; font-size: 0.76rem; }
   .song-rights { right: 14px; }
   .section-title { font-size: 1.45rem; }
-  .selection-bar { gap: 6px; padding: 8px 9px; bottom: 12px; }
-  .selection-count { font-size: 0.75rem; }
-  .selection-btn { padding: 6px 9px; font-size: 0.75rem; }
+  .selection-bar {
+    display: grid;
+    grid-template-columns: auto 1fr 1fr 1.9fr;
+    gap: 8px;
+    width: calc(100vw - 16px);
+    padding: 10px;
+    bottom: 12px;
+  }
+  .selection-count { font-size: 0.8rem; align-self: center; }
+  .selection-btn { min-height: 50px; padding: 11px 4px; font-size: 0.92rem; }
 }
