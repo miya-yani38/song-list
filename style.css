@@ -8,12 +8,12 @@
   --green-faint: rgba(43, 255, 136, 0.14);
   --orange: #ff9f2e;
   --cyan: #59d7e8;
-  --cyan-dim: var(--cyan-dim);
-  --orange-dim: var(--orange-dim);
-  --orange-faint: var(--orange-faint);
-  --glow: var(--glow);
+  --cyan-dim: rgba(89, 215, 232, 0.4);
+  --orange-dim: rgba(255, 159, 46, 0.45);
+  --orange-faint: rgba(255, 159, 46, 0.12);
+  --glow: rgba(43, 255, 136, 0.55);
   --glow-soft: rgba(43, 255, 136, 0.4);
-  --ink: var(--ink);
+  --ink: #04120a;
   --text: #e6f5ea;
   --muted: #8fae97;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -240,10 +240,10 @@ body.has-selection { padding-bottom: 104px; }
 .filter-btn .tab-label { position: relative; z-index: 1; }
 .filter-btn:hover { color: var(--green); }
 .filter-btn.active {
-  background: var(--green);
+  background: linear-gradient(135deg, #3dff97, #12d96f);
   color: var(--ink);
   font-weight: 700;
-  filter: drop-shadow(0 0 10px var(--glow));
+  filter: drop-shadow(0 0 12px var(--glow));
 }
 .filter-btn.active::before { background: transparent; }
 .filter-btn.active:hover { color: var(--ink); }
@@ -619,7 +619,7 @@ body.has-selection { padding-bottom: 104px; }
   color: var(--muted);
 }
 .selection-btn.primary {
-  background: var(--green);
+  background: linear-gradient(135deg, #3dff97, #12d96f);
   border: 1px solid var(--green);
   color: var(--ink);
   font-weight: 700;
@@ -689,3 +689,17 @@ body.has-selection .to-top { bottom: 112px; }
   .selection-count { font-size: 0.8rem; align-self: center; }
   .selection-btn { min-height: 50px; padding: 11px 4px; font-size: 0.92rem; }
 }
+
+/* 押下時も緑×黒で統一（白っぽくならないように） */
+.filter-btn:active, .link-chip:active, .random-btn:active,
+.song-link:active, .request-btn:active, .selection-btn:active,
+.search-clear:active, .to-top:active {
+  background: linear-gradient(135deg, #3dff97, #12d96f);
+  color: var(--ink);
+  filter: drop-shadow(0 0 12px var(--glow));
+}
+.link-chip:active::before, .song-link:active::before, .request-btn:active::before {
+  background: linear-gradient(135deg, #3dff97, #12d96f);
+}
+.selection-btn.ghost:active { border-color: var(--green); }
+.song-row:active { background: rgba(43, 255, 136, 0.1); }
