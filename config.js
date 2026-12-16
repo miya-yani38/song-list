@@ -30,6 +30,10 @@ window.SITE_CONFIG = {
   // 空文字の間は「リクエスト」ボタンが表示されません。
   requestApiBase: "https://spoon-song-request-bot.miya-yani38.workers.dev",
 
+  // リクエスト受付前の案内文。空文字にすると実際に送信します。
+  // Spoonアプリの審査が通ったら空文字にしてください。
+  requestNotice: "BOT審査中です。もう少しお待ちください",
+
   // 将来追加できる機能の余地（現在は未使用）。
   // スプレッドシートに列が増えたら、ここを true にして表示側を足す想定です。
   futureFeatures: {

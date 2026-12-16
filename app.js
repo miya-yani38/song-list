@@ -348,6 +348,10 @@ async function copySelection() {
 
 async function sendRequest(song, button) {
   if (!requestApiBase || !song) return;
+  if (config.requestNotice) {
+    showToast(config.requestNotice);
+    return;
+  }
   const savedName = localStorage.getItem("spoonRequestName") || "";
   const input = window.prompt(
     `「${song.title}」をリクエストします。\nお名前（任意・空欄でもOK）`,
