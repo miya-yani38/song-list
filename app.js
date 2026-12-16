@@ -2,33 +2,42 @@
 
 const config = window.SITE_CONFIG || {};
 let songs = [];
-let activeGroup = "";    // 例: "あ行"。空文字は全て
-let sortMode = "title"; // "artist" | "title"
+// 表示モード: "all" | "group:あ行" など | "decades" | "artists"
+let viewMode = "all";
 const selected = new Set(); // songs 配列のインデックス。検索・絞り込み変更後も保持
 let toastTimer = null;
 // Spoon リクエスト BOT の API（config.js で設定。空ならリクエストボタン非表示）
 const requestApiBase = (config.requestApiBase || "").replace(/\/$/, "");
+// 新台入替（config.js の newSongs に曲名を並べる）
+const newSongTitles = new Set(
+  Array.isArray(config.newSongs) ? config.newSongs.filter(Boolean) : []
+);
+const isNew = (song) => newSongTitles.has(song.title);
 
 const $ = (id) => document.getElementById(id);
+const GROUPS = ["あ行", "か行", "さ行", "た行", "な行", "は行", "ま行", "や行", "ら行", "わ行"];
 
 /* ---------- 設定・スプラッシュ ---------- */
 
 function applyConfig() {
   if (config.title) {
     document.title = config.title;
-    $("site-title").textContent = config.name || config.title;
     $("splash-title").textContent = config.title;
   }
+  $("site-title").textContent = config.name || config.title || "";
   $("site-intro").textContent = config.intro || config.subtitle || "";
   if (config.kicker) $("site-kicker").textContent = config.kicker;
   if (config.catchphrase) $("site-catch").textContent = config.catchphrase;
   if (Array.isArray(config.links)) {
     $("site-links").innerHTML = config.links
       .filter((l) => l && l.label && /^https:\/\//.test(l.url || ""))
-      .map((l) => `<a class="link-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)}</a>`)
+      .map(
+        (l) =>
+          `<a class="link-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(l.label)} ↗</span></a>`
+      )
       .join("");
   }
-  $("site-footer").textContent = config.footer || "";
+  $("site-footer").textContent = config.footer || "GREEN SMOKE TERMINAL";
   if (config.icon) {
     $("site-icon").src = config.icon;
     $("splash-icon").src = config.icon;
@@ -39,14 +48,14 @@ function applyConfig() {
     const img = new Image();
     img.onload = () => {
       layer.style.backgroundImage =
-        `linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.72)), url("${config.background}")`;
+        `linear-gradient(180deg, rgba(2,6,4,0.35), rgba(2,6,4,0.78)), url("${config.background}")`;
       splash.style.backgroundImage =
-        `linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.82)), url("${config.background}")`;
+        `linear-gradient(180deg, rgba(2,6,4,0.45), rgba(2,6,4,0.82)), url("${config.background}")`;
     };
     img.src = config.background;
   }
   if (config.updatedAt) {
-    $("site-updated").textContent = `曲データ更新日: ${formatDate(config.updatedAt)}`;
+    $("site-updated").textContent = `${formatDate(config.updatedAt)}時点の曲リストです。`;
   }
 }
 
@@ -111,139 +120,283 @@ function highlight(text, query) {
   );
 }
 
-/* ---------- 曲カード ---------- */
+/* ---------- 公開日（将来 songs.json に releaseDate が入ったら有効） ---------- */
+
+function parseRelease(song) {
+  const raw = song.releaseDate;
+  if (!raw) return null;
+  const m = String(raw).match(/^(\d{4})(?:[-/](\d{1,2}))?(?:[-/](\d{1,2}))?/);
+  if (!m) return null;
+  return {
+    year: Number(m[1]),
+    month: m[2] ? Number(m[2]) : null,
+    day: m[3] ? Number(m[3]) : null,
+  };
+}
+
+function releaseLabel(song) {
+  const r = parseRelease(song);
+  if (!r) return "";
+  let label = `${r.year}`;
+  if (r.month) label += `.${String(r.month).padStart(2, "0")}`;
+  if (r.day) label += `.${String(r.day).padStart(2, "0")}`;
+  return label;
+}
+
+function matchesRelease(song, query) {
+  // 公開年「2013」、公開日「0730」（7月30日）で検索できる
+  const r = parseRelease(song);
+  if (!r || !/^\d+$/.test(query)) return false;
+  if (String(r.year).includes(query)) return true;
+  if (r.month && r.day) {
+    const mmdd =
+      String(r.month).padStart(2, "0") + String(r.day).padStart(2, "0");
+    if (mmdd.includes(query)) return true;
+  }
+  return false;
+}
+
+/* ---------- 曲行 ---------- */
 
 function rightsMark(label, status) {
-  // ○（ok）の場合だけ小さく表記する。✕や−は表示しない
+  // ○（ok）の場合だけ右下に小さく表記する。✕や−は表示しない
   return status === "ok" ? `<span class="rights-mark">${label} ○</span>` : "";
 }
 
-function songCard(song, query = "", { showArtist = true } = {}) {
+function songRow(song, query = "", { showArtist = true, showNewBadge = true } = {}) {
   const isSelected = selected.has(song._id);
-  return `<article class="song-card${isSelected ? " selected" : ""}" data-song-id="${song._id}"
+  const release = releaseLabel(song);
+  return `<article class="song-row${isSelected ? " selected" : ""}" data-song-id="${song._id}"
       role="checkbox" aria-checked="${isSelected}" tabindex="0"
       aria-label="${escapeHtml(song.title)}${song.artist ? " / " + escapeHtml(song.artist) : ""}">
     <span class="check" aria-hidden="true">${isSelected ? "✓" : ""}</span>
     <div class="song-main">
-      <div class="song-title">${highlight(song.title, query)}</div>
+      <div class="song-title">${showNewBadge && isNew(song) ? `<span class="new-badge" title="新台入替">🔥</span>` : ""}${highlight(song.title, query)}</div>
       ${showArtist ? `<div class="song-artist">${highlight(song.artist || "—", query)}</div>` : ""}
+      ${release ? `<div class="song-release">${release}</div>` : ""}
     </div>
-    <div class="song-meta">
+    <div class="song-side">
       ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}">🎵 リクエスト</button>` : ""}
       <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
     </div>
   </article>`;
 }
 
-/* ---------- 絞り込み・並び替え ---------- */
-
-function filteredSongs() {
-  const query = normalize($("search").value.trim());
-  return songs.filter((song) => {
-    if (activeGroup && song.group !== activeGroup) return false;
-    if (
-      query &&
-      !normalize(song.title).includes(query) &&
-      !normalize(song.artist).includes(query)
-    )
-      return false;
-    return true;
-  });
+function sectionHtml(title, list, { query = "", sub = "", cls = "", small = false, rowOpts = {} } = {}) {
+  return `<section class="list-section ${cls}">
+    <h2 class="section-heading">
+      <span class="section-title${small ? " small" : ""}">${title}</span>
+      <span class="count-pill">${list.length}曲</span>
+      <span class="section-line" aria-hidden="true"></span>
+    </h2>
+    ${sub ? `<p class="section-sub">${sub}</p>` : ""}
+    <div class="song-frame">${list.map((s) => songRow(s, query, rowOpts)).join("")}</div>
+  </section>`;
 }
 
-function renderTitleView(list, query) {
+function noSignalHtml(message) {
+  return `<p class="no-signal">NO SIGNAL</p><p>${escapeHtml(message)}</p>`;
+}
+
+/* ---------- 表示モードごとの描画 ---------- */
+
+function renderAll() {
   let html = "";
-  let lastGroup = null;
-  for (const song of list) {
-    if (song.group && song.group !== lastGroup) {
-      html += `<h2 class="group-heading" id="jump-${escapeHtml(song.group)}">${escapeHtml(song.group)}</h2>`;
-      lastGroup = song.group;
-    }
-    html += songCard(song, query);
+  const newSongs = songs.filter(isNew);
+  if (newSongs.length) {
+    html += sectionHtml("🔥 新台入替 🔥", newSongs, {
+      sub: "新しく覚えた曲。毎月更新",
+      cls: "new-section",
+      rowOpts: { showNewBadge: false },
+    });
+  }
+  // 頭文字セクション（新着は重複表示しない）
+  const byInitial = new Map();
+  for (const song of songs) {
+    if (newSongs.length && isNew(song)) continue;
+    const key = song.initial || "他";
+    if (!byInitial.has(key)) byInitial.set(key, []);
+    byInitial.get(key).push(song);
+  }
+  for (const [initial, list] of byInitial) {
+    html += sectionHtml(escapeHtml(initial), list);
   }
   return html;
 }
 
-function renderArtistView(list, query) {
-  const byArtist = new Map();
+function renderGroup(group) {
+  const list = songs.filter((s) => s.group === group);
+  if (!list.length) return null; // 空状態は呼び出し側で表示
+  const byInitial = new Map();
   for (const song of list) {
+    const key = song.initial || "他";
+    if (!byInitial.has(key)) byInitial.set(key, []);
+    byInitial.get(key).push(song);
+  }
+  return [...byInitial.entries()]
+    .map(([initial, initialSongs]) => sectionHtml(escapeHtml(initial), initialSongs))
+    .join("");
+}
+
+function renderDecades() {
+  let html = `<section class="list-section">
+    <h2 class="section-heading">
+      <span class="section-title small">原曲の公開年</span>
+      <span class="section-line" aria-hidden="true"></span>
+    </h2>
+    <p class="section-sub">年代・年ごと</p>
+  </section>`;
+
+  const dated = [];
+  const undated = [];
+  for (const song of songs) {
+    const r = parseRelease(song);
+    if (r) dated.push({ song, ...r });
+    else undated.push(song);
+  }
+
+  // 年代（新しい順）→ 年（新しい順）の小見出し
+  const byDecade = new Map();
+  for (const item of dated) {
+    const decade = Math.floor(item.year / 10) * 10;
+    if (!byDecade.has(decade)) byDecade.set(decade, new Map());
+    const byYear = byDecade.get(decade);
+    if (!byYear.has(item.year)) byYear.set(item.year, []);
+    byYear.get(item.year).push(item.song);
+  }
+  for (const decade of [...byDecade.keys()].sort((a, b) => b - a)) {
+    const byYear = byDecade.get(decade);
+    const decadeSongs = [...byYear.values()].flat();
+    let inner = "";
+    for (const year of [...byYear.keys()].sort((a, b) => b - a)) {
+      inner += `<h3 class="year-heading">${year}</h3>
+        <div class="song-frame">${byYear.get(year).map((s) => songRow(s)).join("")}</div>`;
+    }
+    html += `<section class="list-section">
+      <h2 class="section-heading">
+        <span class="section-title">${decade}年代</span>
+        <span class="count-pill">${decadeSongs.length}曲</span>
+        <span class="section-line" aria-hidden="true"></span>
+      </h2>
+      ${inner}
+    </section>`;
+  }
+
+  if (undated.length) {
+    html += sectionHtml("公開年はこれから", undated, { small: true });
+  }
+  return html;
+}
+
+function renderArtists() {
+  const byArtist = new Map();
+  for (const song of songs) {
     const key = song.artist || "—";
     if (!byArtist.has(key)) byArtist.set(key, []);
     byArtist.get(key).push(song);
   }
-  const artists = [...byArtist.entries()].sort((a, b) =>
-    a[0].localeCompare(b[0], "ja")
+  const artists = [...byArtist.entries()].sort(
+    (a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja")
   );
 
-  const anchoredGroups = new Set();
-  let html = "";
+  let html = `<section class="list-section">
+    <h2 class="section-heading">
+      <span class="section-title small">アーティスト</span>
+      <span class="section-line" aria-hidden="true"></span>
+    </h2>
+    <p class="section-sub">${artists.length}組・曲数が多い順</p>
+  </section>`;
+
   for (const [artist, artistSongs] of artists) {
-    // 行ジャンプ用アンカー（その行の曲が最初に現れるカードの直前）
-    for (const song of artistSongs) {
-      if (song.group && !anchoredGroups.has(song.group)) {
-        anchoredGroups.add(song.group);
-        html += `<span class="jump-anchor" id="jump-${escapeHtml(song.group)}"></span>`;
-      }
-    }
-    const heart = artistSongs.length >= 20 ? `<span class="heart" title="20曲以上">♥</span>` : "";
-    html += `<section class="artist-card">
-      <h2 class="artist-heading">${heart}${highlight(artist, query)}
-        <span class="artist-count">${artistSongs.length}曲</span></h2>
-      ${artistSongs.map((s) => songCard(s, query)).join("")}
-    </section>`;
+    html += sectionHtml(escapeHtml(artist), artistSongs, {
+      small: true,
+      rowOpts: { showArtist: false },
+    });
   }
   return html;
 }
 
+function searchSongs(query) {
+  return songs.filter(
+    (song) =>
+      normalize(song.title).includes(query) ||
+      normalize(song.artist).includes(query) ||
+      matchesRelease(song, query)
+  );
+}
+
 function render() {
-  const list = filteredSongs();
-  const query = normalize($("search").value.trim());
-  $("count").innerHTML = `<strong>${list.length}</strong>曲ヒット`;
+  const rawQuery = $("search").value.trim();
+  const query = normalize(rawQuery);
   $("search-clear").hidden = !$("search").value;
-  $("empty").hidden = list.length > 0;
-  $("song-list").innerHTML =
-    sortMode === "artist" ? renderArtistView(list, query) : renderTitleView(list, query);
+
+  const empty = $("empty");
+  const count = $("count");
+  let html = "";
+
+  if (query) {
+    // 検索は表示モードに関わらず全体から平らなリストで出す
+    const list = searchSongs(query);
+    count.hidden = false;
+    count.innerHTML = `<strong>${list.length}</strong>曲 見つかりました`;
+    if (list.length) {
+      html = `<div class="song-frame">${list.map((s) => songRow(s, query)).join("")}</div>`;
+      empty.hidden = true;
+    } else {
+      empty.innerHTML = noSignalHtml("見つかりませんでした。別の言葉で探してみてください。");
+      empty.hidden = false;
+    }
+  } else {
+    count.hidden = true;
+    empty.hidden = true;
+    if (viewMode === "all") {
+      html = renderAll();
+    } else if (viewMode === "decades") {
+      html = renderDecades();
+    } else if (viewMode === "artists") {
+      html = renderArtists();
+    } else if (viewMode.startsWith("group:")) {
+      const group = viewMode.slice("group:".length);
+      const groupHtml = renderGroup(group);
+      if (groupHtml === null) {
+        empty.innerHTML = noSignalHtml(`${group}の曲は、まだ入っていません。`);
+        empty.hidden = false;
+      } else {
+        html = groupHtml;
+      }
+    }
+  }
+
+  $("song-list").innerHTML = html;
   syncSelectionBar();
 }
 
-/* ---------- 統計 ---------- */
-
-function renderStats() {
-  const artistCount = new Set(songs.map((s) => s.artist).filter(Boolean)).size;
-  const groupCount = new Set(songs.map((s) => s.group).filter(Boolean)).size;
-  $("stats").innerHTML = [
-    `<span class="stat"><strong>${songs.length}</strong> 曲</span>`,
-    `<span class="stat"><strong>${artistCount}</strong> アーティスト</span>`,
-    `<span class="stat"><strong>${groupCount}</strong> 行</span>`,
-  ].join("");
-}
-
-/* ---------- フィルタ・ジャンプ ---------- */
+/* ---------- フィルタタブ ---------- */
 
 function buildFilters() {
-  const groups = [...new Set(songs.map((s) => s.group).filter(Boolean))];
-  const countOf = (g) => songs.filter((s) => s.group === g).length;
-  const groupBox = $("group-filters");
-  groupBox.innerHTML =
-    `<button type="button" class="filter-btn active" role="tab" data-group="">全て<span class="filter-count">${songs.length}</span></button>` +
-    groups
-      .map(
-        (g) =>
-          `<button type="button" class="filter-btn" role="tab" data-group="${escapeHtml(g)}">${escapeHtml(g)}<span class="filter-count">${countOf(g)}</span></button>`
-      )
-      .join("");
-  groupBox.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-group]");
+  const tabs = [
+    { mode: "all", label: `全て<span class="filter-count">${songs.length}</span>` },
+    ...GROUPS.map((g) => ({ mode: `group:${g}`, label: escapeHtml(g) })),
+    { mode: "decades", label: "年代別" },
+    { mode: "artists", label: "アーティスト別" },
+  ];
+  const box = $("group-filters");
+  box.innerHTML = tabs
+    .map(
+      (t) =>
+        `<button type="button" class="filter-btn${t.mode === viewMode ? " active" : ""}" role="tab" aria-selected="${t.mode === viewMode}" data-mode="${escapeHtml(t.mode)}"><span class="tab-label">${t.label}</span></button>`
+    )
+    .join("");
+  box.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-mode]");
     if (!btn) return;
-    activeGroup = btn.dataset.group;
-    syncFilterButtons();
+    viewMode = btn.dataset.mode;
+    box.querySelectorAll("[data-mode]").forEach((b) => {
+      const on = b.dataset.mode === viewMode;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", String(on));
+    });
     render();
-  });
-}
-
-function syncFilterButtons() {
-  document.querySelectorAll("[data-group]").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.group === activeGroup);
   });
 }
 
@@ -252,14 +405,12 @@ function syncFilterButtons() {
 function toggleSelect(id) {
   if (selected.has(id)) selected.delete(id);
   else selected.add(id);
-  document
-    .querySelectorAll(`[data-song-id="${id}"]`)
-    .forEach((card) => {
-      const on = selected.has(id);
-      card.classList.toggle("selected", on);
-      card.setAttribute("aria-checked", String(on));
-      card.querySelector(".check").textContent = on ? "✓" : "";
-    });
+  document.querySelectorAll(`[data-song-id="${id}"]`).forEach((card) => {
+    const on = selected.has(id);
+    card.classList.toggle("selected", on);
+    card.setAttribute("aria-checked", String(on));
+    card.querySelector(".check").textContent = on ? "✓" : "";
+  });
   syncSelectionBar();
 }
 
@@ -354,14 +505,20 @@ function showToast(message) {
 /* ---------- ランダム ---------- */
 
 function pickRandom() {
-  const list = filteredSongs();
+  const query = normalize($("search").value.trim());
+  let pool = songs;
+  if (query) pool = searchSongs(query);
+  else if (viewMode.startsWith("group:"))
+    pool = songs.filter((s) => s.group === viewMode.slice("group:".length));
   const box = $("random-result");
-  if (!list.length) {
+  if (!pool.length) {
     box.hidden = true;
     return;
   }
-  const song = list[Math.floor(Math.random() * list.length)];
-  box.innerHTML = `<p class="label">🎲 ランダムピック（タップで選択できます）</p>` + songCard(song);
+  const song = pool[Math.floor(Math.random() * pool.length)];
+  box.innerHTML =
+    `<p class="label">🎲 ランダムピック（タップで選択できます）</p>` +
+    `<div class="song-frame">${songRow(song)}</div>`;
   box.hidden = false;
   box.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
@@ -376,18 +533,6 @@ function setupControls() {
     $("search").focus();
   });
   $("random-btn").addEventListener("click", pickRandom);
-
-  document.querySelectorAll("[data-sort]").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.sort === sortMode);
-    btn.addEventListener("click", () => {
-      sortMode = btn.dataset.sort;
-      document
-        .querySelectorAll("[data-sort]")
-        .forEach((b) => b.classList.toggle("active", b.dataset.sort === sortMode));
-      render();
-    });
-  });
-
 
   // 曲タップで選択トグル（リストとランダム結果の両方）
   const onCardActivate = (e) => {
@@ -443,14 +588,15 @@ async function init() {
     if (!config.updatedAt) {
       const modified = res.headers.get("Last-Modified");
       if (modified) {
-        $("site-updated").textContent = `曲データ更新日: ${formatDate(modified)}`;
+        $("site-updated").textContent = `${formatDate(modified)}時点の曲リストです。`;
       }
     }
   } catch (err) {
-    $("count").textContent = "曲データの読み込みに失敗しました。";
+    const empty = $("empty");
+    empty.innerHTML = noSignalHtml("曲データの読み込みに失敗しました。");
+    empty.hidden = false;
     return;
   }
-  renderStats();
   buildFilters();
   render();
 }

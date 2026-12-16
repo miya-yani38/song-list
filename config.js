@@ -31,12 +31,17 @@ window.SITE_CONFIG = {
   // スプラッシュ画面の表示時間（ミリ秒）。0 にすると表示しません
   splashMs: 2800,
 
-  // フッターの文言
-  footer: "曲リストは随時更新中です",
+  // フッターのブランド表記（等幅・字間広めで表示）
+  footer: "GREEN SMOKE TERMINAL",
 
-  // 曲データの更新日（YYYY-MM-DD）。空文字 "" の場合は songs.json の
-  // 最終更新日時から自動表示を試みます
+  // 曲リストの時点（YYYY-MM-DD）。フッターに「◯年◯月◯日時点の曲リストです。」
+  // と表示されます。空文字 "" の場合は songs.json の最終更新日時から自動表示を試みます
   updatedAt: "2026-12-16",
+
+  // 新台入替（新しく覚えた曲）。曲名を並べると「全て」の冒頭に
+  // オレンジ枠の「🔥 新台入替 🔥」セクションが出ます。空配列なら非表示。
+  // 例: newSongs: ["曲名A", "曲名B"],
+  newSongs: [],
 
   // Spoon リクエスト BOT の API ベースURL（Cloudflare Worker）。
   // 例: "https://spoon-song-request-bot.<subdomain>.workers.dev"

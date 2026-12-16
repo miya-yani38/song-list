@@ -21,46 +21,41 @@
 </div>
 
 <header class="site-header">
-  <img class="site-icon" id="site-icon" src="assets/icon.svg" alt="アイコン">
-  <div class="site-heading">
-    <p class="site-kicker" id="site-kicker">SONG LIST</p>
+  <p class="site-kicker"><span class="kicker-dot" aria-hidden="true"></span><span id="site-kicker">SONG LIST</span></p>
+  <div class="hero-name-row">
+    <img class="site-icon" id="site-icon" src="assets/icon.svg" alt="アイコン">
     <h1 id="site-title">₃₈𝐌𝐈𝐘𝐀</h1>
-    <p class="site-catch" id="site-catch"></p>
-    <nav class="site-links" id="site-links" aria-label="外部リンク"></nav>
-    <p id="site-intro"></p>
-    <div class="stats" id="stats" aria-label="統計"></div>
   </div>
+  <p class="site-catch" id="site-catch"></p>
+  <nav class="site-links" id="site-links" aria-label="外部リンク"></nav>
+  <p id="site-intro" class="site-intro"></p>
 </header>
+
+<div class="divider-band" aria-hidden="true"></div>
 
 <main class="container">
   <section class="controls" id="controls">
+    <div class="filter-row" id="group-filters" role="tablist" aria-label="表示の切り替え"></div>
     <div class="search-row">
       <div class="search-wrap">
-        <input type="search" id="search" placeholder="曲名・アーティストで検索" autocomplete="off" aria-label="曲名・アーティストで検索">
+        <input type="search" id="search" placeholder="&gt;_ 曲名・アーティスト名・公開年・公開日で検索" autocomplete="off" aria-label="曲名・アーティスト名・公開年・公開日で検索">
         <button type="button" id="search-clear" class="search-clear" aria-label="検索をクリア" hidden>×</button>
       </div>
+      <button type="button" id="random-btn" class="random-btn">🎲 ランダム</button>
     </div>
-    <p class="search-hint">曲名・アーティスト名・ひらがなでも探せます</p>
-    <div class="filter-row" id="group-filters" role="tablist" aria-label="行で絞り込み"></div>
-    <div class="controls-sub">
-      <div class="sort-row" role="group" aria-label="並び順">
-        <button type="button" class="sort-btn" data-sort="title">曲名順</button>
-        <button type="button" class="sort-btn" data-sort="artist">アーティスト順</button>
-      </div>
-      <button type="button" id="random-btn" class="random-btn small">🎲 ランダム</button>
-      <p class="count" id="count"></p>
-    </div>
+    <p class="search-hint">曲名とアーティスト名のほか、公開年は「<span class="hint-chip">2013</span>」、公開日は7月30日なら「<span class="hint-chip">0730</span>」と打つと出てきます。ひらがなでも探せます。</p>
+    <p class="count" id="count" hidden></p>
   </section>
 
   <section id="random-result" class="random-result" hidden></section>
 
   <section id="song-list" class="song-list"></section>
-  <p id="empty" class="empty" hidden>該当する曲がありません。</p>
+  <div id="empty" class="empty" hidden></div>
 </main>
 
 <footer class="site-footer">
-  <p id="site-footer"></p>
   <p id="site-updated" class="updated"></p>
+  <p id="site-footer" class="footer-brand"></p>
 </footer>
 
 <!-- 選択バー -->
