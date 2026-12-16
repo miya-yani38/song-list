@@ -13,6 +13,7 @@ window.SITE_CONFIG = {
     { label: "X", url: "https://x.com/miya_yani38?s=11&t=SUbjpuaPUvj_v6GKLRrkPQ" },
     { label: "spoon", url: "https://spoon.onelink.me/Uuzo/pulw0g9k" },
     { label: "YouTube", url: "https://youtube.com/@mi38ya?si=HV2HHMXl8usjUFCs" },
+    { label: "ツイキャス", url: "https://twitcasting.tv/miya_yani38" },
   ],
 
   // ヘッダーの短い紹介文
