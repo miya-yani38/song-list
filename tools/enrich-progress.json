@@ -1693,13 +1693,6 @@
   "checked": true,
   "note": "検索結果で公式self coverと公開日確認"
  },
- "ループ＆ループ\tASIAN KANG-FU GENERATION": {
-  "releaseDate": "2004-05-19",
-  "youtubeUrl": "https://www.youtube.com/watch?v=Aq6gMHBobcA",
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "Wikipedia発売日、公式MV埋め込み確認。入力artist表記はKANG"
- },
  "ルーマー\tポリスピカデリー": {
   "releaseDate": "2019-09-13",
   "youtubeUrl": "https://www.youtube.com/watch?v=DWwFK2gjwa8",
@@ -1972,13 +1965,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "6thシングル発売日2022-06-29。公式YouTubeを確認。ニコニコ本家投稿は確認できずnull"
- },
- "アンダースタンド\tASIAN KANG-FU GENERATION": {
-  "releaseDate": "2003-11-19",
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "アルバム『君繋ファイブエム』収録・発売日2003-11-19。本家動画IDは検索結果に出ずnull"
  },
  "アンチグラビティーズ\tsasakure.UK": {
   "releaseDate": "2013-05-29",
@@ -3296,20 +3282,6 @@
   "checked": true,
   "note": "投稿日。本家YT埋め込みが記事に掲載"
  },
- "Half Step\tlivetune": {
-  "releaseDate": "2012-03-14",
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "収録EP『Tell Your World EP』発売日"
- },
- "Packaged\tlivetune": {
-  "releaseDate": "2007-09-22",
-  "youtubeUrl": "https://www.youtube.com/watch?v=f5kUd72R_tg",
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "ニコニコShort版投稿日（Full版は9/25） | YouTube再検索で付与: リミックス配信ページの原曲クレジット「Packaged Full Ver. kz livetune様」リンク"
- },
  "ハイファイレイヴァー\tEasyPop": {
   "releaseDate": "2012-01-16",
   "youtubeUrl": null,
@@ -3359,13 +3331,6 @@
   "checked": true,
   "note": "ニコニコPV投稿日（2010年アルバム収録が先行）"
  },
- "Hand in Hand\tlivetune": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "マジカルミライ2015公式テーマ曲だが正確な発売/投稿日を確認できず"
- },
  "ビーバー\tすりぃ": {
   "releaseDate": null,
   "youtubeUrl": null,
@@ -3379,13 +3344,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "プロジェクトセカイ追加日。バーチャルシンガー版MVは2021-07-18公開で本家YTとして採用"
- },
- "ピースサイン\t": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "アーティスト未記載のため曲を一意に特定できず"
  },
  "PIECES OF A DREAM\tChemistry": {
   "releaseDate": "2001-03-07",
@@ -3673,13 +3631,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "動画一覧の日付。YTは説明欄の本家リンク"
- },
- "Blessing\t": {
-  "releaseDate": "2014-04-11",
-  "youtubeUrl": null,
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23304692",
-  "checked": true,
-  "note": "halyosyの曲と判断。ニコIDはカバー説明欄の原曲表記から"
  },
  "ブレス・ユア・ブレス\t和田たけあき": {
   "releaseDate": null,
@@ -4297,13 +4248,6 @@
   "checked": true,
   "note": "ニコニコ投稿日。本家URLは完全な形で現れずnull。"
  },
- "Reply\tkz": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "2026年公開映画『超かぐや姫！』劇中曲でMV解禁は2026年3月頃との情報のみ。楽曲リリース日を確定できずnull。"
- },
  "リメンシア\tせきこみごはん": {
   "releaseDate": null,
   "youtubeUrl": null,
@@ -4324,13 +4268,6 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "対象曲を特定できる情報を検索結果で確認できず全てnull。"
- },
- "リライト\tASIAN KANG-FU GENERATION": {
-  "releaseDate": "2004-08-04",
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": true,
-  "note": "シングル発売日。本家URL未確認。"
  },
  "リリリリ★バーニングナイト\tsamfree": {
   "releaseDate": "2010-08-26",
@@ -4590,5 +4527,68 @@
   "niconicoUrl": null,
   "checked": true,
   "note": "じん Re:boot投稿日。無印版ニコは別版のため不採用"
+ },
+ "Blessing\thalyosy": {
+  "releaseDate": "2014-04-11",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm23304692",
+  "checked": true,
+  "note": "halyosyの曲と判断。ニコIDはカバー説明欄の原曲表記から"
+ },
+ "Half Step\tkz-livetune": {
+  "releaseDate": "2012-03-14",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "収録EP『Tell Your World EP』発売日"
+ },
+ "Hand in Hand\tkz-livetune": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "マジカルミライ2015公式テーマ曲だが正確な発売/投稿日を確認できず"
+ },
+ "Packaged\tkz-livetune": {
+  "releaseDate": "2007-09-22",
+  "youtubeUrl": "https://www.youtube.com/watch?v=f5kUd72R_tg",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコShort版投稿日（Full版は9/25） | YouTube再検索で付与: リミックス配信ページの原曲クレジット「Packaged Full Ver. kz livetune様」リンク"
+ },
+ "Reply\tkz-livetune": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2026年公開映画『超かぐや姫！』劇中曲でMV解禁は2026年3月頃との情報のみ。楽曲リリース日を確定できずnull。"
+ },
+ "アンダースタンド\tASIAN KUNG-FU GENERATION": {
+  "releaseDate": "2003-11-19",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『君繋ファイブエム』収録・発売日2003-11-19。本家動画IDは検索結果に出ずnull"
+ },
+ "ピースサイン\t米津玄師": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アーティスト未記載のため曲を一意に特定できず"
+ },
+ "リライト\tASIAN KUNG-FU GENERATION": {
+  "releaseDate": "2004-08-04",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。本家URL未確認。"
+ },
+ "ループ＆ループ\tASIAN KUNG-FU GENERATION": {
+  "releaseDate": "2004-05-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Aq6gMHBobcA",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Wikipedia発売日、公式MV埋め込み確認。入力artist表記はKANG"
  }
 }

@@ -292,7 +292,7 @@
  },
  {
   "title": "アンダースタンド",
-  "artist": "ASIAN KANG-FU GENERATION",
+  "artist": "ASIAN KUNG-FU GENERATION",
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
@@ -895,8 +895,8 @@
  {
   "title": "乙女解剖 TeddyLoid Allies Remix",
   "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "あ行",
   "initial": "お",
   "releaseDate": "2020-04-16",
@@ -1286,7 +1286,7 @@
  {
   "title": "勘冴えて悔しいわ",
   "artist": "ずっと真夜中でいいのに。",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
   "initial": "か",
@@ -1524,8 +1524,8 @@
  {
   "title": "KING Remix",
   "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ok",
+  "nextone": "ok",
   "group": "か行",
   "initial": "き"
  },
@@ -1870,7 +1870,7 @@
  {
   "title": "Satisfaction",
   "artist": "kz-livetune",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
   "initial": "さ",
@@ -1954,8 +1954,8 @@
  {
   "title": "サラマンダー 3MinutesRemix",
   "artist": "DECO*27 / TAKU INOUE",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "さ行",
   "initial": "さ",
   "releaseDate": "2022-09-09",
@@ -2352,8 +2352,8 @@
  {
   "title": "シンデレラ Giga",
   "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "さ行",
   "initial": "し",
   "releaseDate": "2021-11-27",
@@ -2627,7 +2627,7 @@
  {
   "title": "ソラニン",
   "artist": "ASIAN KUNG-FU GENERATION",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "さ行",
   "initial": "そ",
@@ -2826,8 +2826,8 @@
  {
   "title": "チルドレンレコード【Re:boot】",
   "artist": "じん(自然の敵P)",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "た行",
   "initial": "ち",
   "releaseDate": "2021-04-01"
@@ -2917,8 +2917,8 @@
  {
   "title": "帝国少女 JAZZ Remix",
   "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "た行",
   "initial": "て",
   "releaseDate": "2022-04-22",
@@ -3505,8 +3505,8 @@
  {
   "title": "ネイティブダンサー",
   "artist": "サカナクション",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "な行",
   "initial": "ね",
   "releaseDate": "2009-01-07",
@@ -3585,7 +3585,7 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "な行",
-  "initial": "ね",
+  "initial": "の",
   "releaseDate": "2012-10",
   "youtubeUrl": "https://www.youtube.com/watch?v=Ey_NHZNYTeE"
  },
@@ -3630,16 +3630,16 @@
  },
  {
   "title": "Half Step",
-  "artist": "livetune",
+  "artist": "kz-livetune",
   "jasrac": "ng",
   "nextone": "ok",
-  "group": "な行",
-  "initial": "の",
+  "group": "は行",
+  "initial": "は",
   "releaseDate": "2012-03-14"
  },
  {
   "title": "Packaged",
-  "artist": "livetune",
+  "artist": "kz-livetune",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
@@ -3704,17 +3704,6 @@
   "initial": "は",
   "releaseDate": "1999-04-23",
   "youtubeUrl": "https://www.youtube.com/watch?v=bzLgbHY5xbs"
- },
- {
-  "title": "PARTY ROCK ETERNITY",
-  "artist": "八王子P",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "は行",
-  "initial": "は",
-  "releaseDate": "2024-02-23",
-  "youtubeUrl": "https://www.youtube.com/watch?v=MyV8DhouDXY",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43426632"
  },
  {
   "title": "808",
@@ -3912,14 +3901,6 @@
   "youtubeUrl": "https://www.youtube.com/watch?v=DC6JppqHkaM"
  },
  {
-  "title": "Pallet",
-  "artist": "みかん汁",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "は行",
-  "initial": "は"
- },
- {
   "title": "＊ハロー、プラネット。",
   "artist": "sasakure.UK",
   "jasrac": "ng",
@@ -3972,7 +3953,7 @@
  },
  {
   "title": "Hand in Hand",
-  "artist": "livetune",
+  "artist": "kz-livetune",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
@@ -3984,7 +3965,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
-  "initial": "は"
+  "initial": "ひ"
  },
  {
   "title": "Beat Eater",
@@ -3998,9 +3979,9 @@
  },
  {
   "title": "ピースサイン",
-  "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "artist": "米津玄師",
+  "jasrac": "ok",
+  "nextone": "ng",
   "group": "は行",
   "initial": "ひ"
  },
@@ -4023,19 +4004,10 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm23229863"
  },
  {
-  "title": "ピッカーン！",
-  "artist": "Giga,TeddyLoid&櫻坂46",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "は行",
-  "initial": "ひ",
-  "releaseDate": "2024-10-18"
- },
- {
   "title": "ビック・ラブ・ミュージック",
   "artist": "猫舘 こたつ",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "は行",
   "initial": "ひ"
  },
@@ -4057,14 +4029,6 @@
   "initial": "ひ",
   "releaseDate": "2012-11-29",
   "youtubeUrl": "https://www.youtube.com/watch?v=UKVioegPPds"
- },
- {
-  "title": "ヒステリックナイトガール",
-  "artist": "PSYQUI",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "は行",
-  "initial": "ひ"
  },
  {
   "title": "ヒバナ",
@@ -4102,16 +4066,6 @@
   "group": "は行",
   "initial": "ひ",
   "releaseDate": "2024-03-23"
- },
- {
-  "title": "秒針",
-  "artist": "nqrse",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "は行",
-  "initial": "ひ",
-  "releaseDate": "2022-08-13",
-  "youtubeUrl": "https://www.youtube.com/watch?v=BM75ALugj9w"
  },
  {
   "title": "秒針を噛む",
@@ -4157,13 +4111,13 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
-  "initial": "ひ",
+  "initial": "ふ",
   "releaseDate": "2008-01-05"
  },
  {
   "title": "FUNNY GOLD",
   "artist": "Suchmos",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "は行",
   "initial": "ふ",
@@ -4224,10 +4178,11 @@
  {
   "title": "フィラデルフィア",
   "artist": "wotaku",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
+  "isNew": true,
   "releaseDate": "2025-06-20",
   "youtubeUrl": "https://www.youtube.com/watch?v=lF7k4FN3D7A",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm45101221"
@@ -4246,8 +4201,8 @@
  {
   "title": "Booo!",
   "artist": "TOKOTOKO(西沢さんP)",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "は行",
   "initial": "ふ",
   "releaseDate": "2018-10-24",
@@ -4294,16 +4249,6 @@
   "initial": "ふ",
   "releaseDate": "2020-01-22",
   "youtubeUrl": "https://www.youtube.com/watch?v=Gbz2C2gQREI"
- },
- {
-  "title": "福音",
-  "artist": "wotaku",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "は行",
-  "initial": "ふ",
-  "releaseDate": "2021-09-17",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39662203"
  },
  {
   "title": "プシ",
@@ -4438,7 +4383,7 @@
  },
  {
   "title": "Blessing",
-  "artist": "",
+  "artist": "halyosy",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
@@ -4539,7 +4484,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "は行",
-  "initial": "ふ",
+  "initial": "へ",
   "releaseDate": "2019-07-19"
  },
  {
@@ -4608,7 +4553,7 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "は行",
-  "initial": "へ",
+  "initial": "ほ",
   "releaseDate": "2010-08-11"
  },
  {
@@ -4688,8 +4633,8 @@
   "artist": "My Hair is Bad",
   "jasrac": "ok",
   "nextone": "unknown",
-  "group": "は行",
-  "initial": "ほ",
+  "group": "ま行",
+  "initial": "ま",
   "releaseDate": "2015-07-08",
   "youtubeUrl": "https://www.youtube.com/watch?v=0M3HoC2uGhM"
  },
@@ -4766,16 +4711,6 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm11809611"
  },
  {
-  "title": "まなざしは光",
-  "artist": "キタニタツヤ",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "ま行",
-  "initial": "ま",
-  "releaseDate": "2025-07-06",
-  "youtubeUrl": "https://www.youtube.com/watch?v=fvrS1KjmG-g"
- },
- {
   "title": "マフィア",
   "artist": "wotaku",
   "jasrac": "ng",
@@ -4844,7 +4779,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ま行",
-  "initial": "ま",
+  "initial": "み",
   "releaseDate": "2016-06-24",
   "youtubeUrl": "https://www.youtube.com/watch?v=WXk69QJ-Wr4"
  },
@@ -4880,17 +4815,9 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm25275605"
  },
  {
-  "title": "水色侵略",
-  "artist": "ナユタン星人",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "ま行",
-  "initial": "み"
- },
- {
   "title": "ミュージック",
   "artist": "サカナクション",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ま行",
   "initial": "み",
@@ -4904,15 +4831,6 @@
   "group": "ま行",
   "initial": "み",
   "releaseDate": "2015-04-26"
- },
- {
-  "title": "無限∞VISION",
-  "artist": "40mP",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "ま行",
-  "initial": "み",
-  "releaseDate": "2021-11-20"
  },
  {
   "title": "MOVE",
@@ -4929,7 +4847,7 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "ま行",
-  "initial": "む"
+  "initial": "め"
  },
  {
   "title": "メグメグ☆ファイアーエンドレスナイト",
@@ -5006,7 +4924,7 @@
  {
   "title": "メルト CPK! Remix",
   "artist": "",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ま行",
   "initial": "め",
@@ -5017,7 +4935,7 @@
  {
   "title": "メロウ",
   "artist": "須田景凪",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ま行",
   "initial": "め",
@@ -5038,7 +4956,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ま行",
-  "initial": "め",
+  "initial": "も",
   "releaseDate": "2016-09"
  },
  {
@@ -5103,7 +5021,7 @@
  {
   "title": "モス",
   "artist": "サカナクション",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ま行",
   "initial": "も",
@@ -5112,7 +5030,7 @@
  {
   "title": "モノクロトーキョー",
   "artist": "サカナクション",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ま行",
   "initial": "も",
@@ -5151,8 +5069,8 @@
   "artist": "れるりり",
   "jasrac": "ok",
   "nextone": "unknown",
-  "group": "ま行",
-  "initial": "も",
+  "group": "や行",
+  "initial": "や",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm36897459"
  },
  {
@@ -5171,7 +5089,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "や行",
-  "initial": "や",
+  "initial": "ゆ",
   "releaseDate": "2009-09-24",
   "niconicoUrl": "https://www.nicovideo.jp/watch/nm8325511"
  },
@@ -5184,17 +5102,6 @@
   "initial": "ゆ",
   "releaseDate": "2023-05-31",
   "youtubeUrl": "https://www.youtube.com/watch?v=tGiM8AqvvMs"
- },
- {
-  "title": "誘蛾灯",
-  "artist": "烏屋茶房",
-  "jasrac": "unknown",
-  "nextone": "ok",
-  "group": "や行",
-  "initial": "ゆ",
-  "releaseDate": "2025-11-25",
-  "youtubeUrl": "https://www.youtube.com/watch?v=VzrZ5Tg6Jhk",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm45664211"
  },
  {
   "title": "ユリイカ",
@@ -5229,19 +5136,9 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm21513190"
  },
  {
-  "title": "you′re hero",
-  "artist": "マイキ",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "や行",
-  "initial": "ゆ",
-  "releaseDate": "2015-08-13",
-  "youtubeUrl": "https://www.youtube.com/watch?v=PxOLRvhUwz4"
- },
- {
   "title": "夢地図",
   "artist": "40mP",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "や行",
   "initial": "ゆ",
@@ -5255,7 +5152,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "や行",
-  "initial": "ゆ",
+  "initial": "よ",
   "releaseDate": "2022-05-02",
   "youtubeUrl": "https://www.youtube.com/watch?v=vB8sxY_PJ_w",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm40408445"
@@ -5280,8 +5177,8 @@
  {
   "title": "吉原ラメント piano ver.",
   "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "や行",
   "initial": "よ"
  },
@@ -5360,8 +5257,8 @@
   "artist": "GARNiDELiA",
   "jasrac": "ok",
   "nextone": "unknown",
-  "group": "や行",
-  "initial": "よ",
+  "group": "ら行",
+  "initial": "ら",
   "releaseDate": "2013-10"
  },
  {
@@ -5397,15 +5294,6 @@
   "group": "ら行",
   "initial": "ら",
   "releaseDate": "2008-08-20"
- },
- {
-  "title": "ライラック",
-  "artist": "Mrs.GREEN APPLE",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "ら行",
-  "initial": "ら",
-  "releaseDate": "2024-04-12"
  },
  {
   "title": "ラヴィ",
@@ -5537,7 +5425,7 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "ら",
+  "initial": "り",
   "releaseDate": "2019-09"
  },
  {
@@ -5551,7 +5439,7 @@
  },
  {
   "title": "Reply",
-  "artist": "kz",
+  "artist": "kz-livetune",
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
@@ -5577,14 +5465,14 @@
  {
   "title": "リモコン Remix",
   "artist": "sat1080 Mix",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "ら行",
   "initial": "り"
  },
  {
   "title": "リライト",
-  "artist": "ASIAN KANG-FU GENERATION",
+  "artist": "ASIAN KUNG-FU GENERATION",
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "ら行",
@@ -5626,7 +5514,7 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "ら行",
-  "initial": "り",
+  "initial": "る",
   "releaseDate": "2009-02-12",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm6119955"
  },
@@ -5642,18 +5530,8 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm40840616"
  },
  {
-  "title": "ルシファー self cover",
-  "artist": "¿?shimon",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "ら行",
-  "initial": "る",
-  "releaseDate": "2022-09-15",
-  "youtubeUrl": "https://www.youtube.com/watch?v=aXeCVVKDiYA"
- },
- {
   "title": "ループ＆ループ",
-  "artist": "ASIAN KANG-FU GENERATION",
+  "artist": "ASIAN KUNG-FU GENERATION",
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "ら行",
@@ -5696,7 +5574,7 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "ら行",
-  "initial": "る",
+  "initial": "れ",
   "releaseDate": "2014-03-12",
   "youtubeUrl": "https://www.youtube.com/watch?v=_4BLiOP1aaY"
  },
@@ -5764,16 +5642,6 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm33510542"
  },
  {
-  "title": "レモネード",
-  "artist": "nqrse",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "ら行",
-  "initial": "れ",
-  "releaseDate": "2023-01-13",
-  "youtubeUrl": "https://www.youtube.com/watch?v=B5ZOFzCOm3A"
- },
- {
   "title": "恋愛裁判",
   "artist": "40mP",
   "jasrac": "ng",
@@ -5800,20 +5668,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "ら行",
-  "initial": "れ",
+  "initial": "ろ",
   "releaseDate": "2021-11-11",
   "youtubeUrl": "https://www.youtube.com/watch?v=3sEptl-psU0",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm39608927"
- },
- {
-  "title": "ロウワー セカイver.",
-  "artist": "",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "ら行",
-  "initial": "ろ",
-  "releaseDate": "2021-10-31",
-  "youtubeUrl": "https://www.youtube.com/watch?v=16M9oC-a5bY"
  },
  {
   "title": "ロキ",
@@ -5829,7 +5687,7 @@
  {
   "title": "1/6-out of the gravity-",
   "artist": "",
-  "jasrac": "unknown",
+  "jasrac": "ok",
   "nextone": "unknown",
   "group": "ら行",
   "initial": "ろ",
@@ -5890,14 +5748,6 @@
   "releaseDate": "2013-03-04"
  },
  {
-  "title": "ロベリア",
-  "artist": "sequel,ユミソラ",
-  "jasrac": "ng",
-  "nextone": "unknown",
-  "group": "ら行",
-  "initial": "ろ"
- },
- {
   "title": "ロメオ",
   "artist": "LIP×LIP",
   "jasrac": "ok",
@@ -5921,8 +5771,8 @@
   "artist": "Suchmos",
   "jasrac": "ok",
   "nextone": "unknown",
-  "group": "ら行",
-  "initial": "ろ",
+  "group": "わ行",
+  "initial": "わ",
   "releaseDate": "2015-07-08"
  },
  {
@@ -5968,15 +5818,6 @@
   "group": "わ行",
   "initial": "わ",
   "releaseDate": "2010-05-18"
- },
- {
-  "title": "ワールドイズマイン",
-  "artist": "ryo",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "わ行",
-  "initial": "わ",
-  "releaseDate": "2008-05-31"
  },
  {
   "title": "ワールド・ランプシェード",
@@ -6051,49 +5892,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "わ行",
-  "initial": "わ",
+  "initial": "を",
   "releaseDate": "2019-02-10",
   "youtubeUrl": "https://www.youtube.com/watch?v=mVjyVppveGY",
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm34595420"
- },
- {
-  "title": "『んっあっあっ。』",
-  "artist": "SLAVE.V-V-R",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "わ行",
-  "initial": "を",
-  "releaseDate": "2021-03-28"
- },
- {
-  "title": "11 vapor lamp",
-  "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "わ行",
-  "initial": "ん",
-  "releaseDate": "2022-04-06"
- },
- {
-  "title": "メリューG G#",
-  "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "わ行",
-  "initial": "ん",
-  "releaseDate": "2015-05-12",
-  "youtubeUrl": "https://www.youtube.com/watch?v=Jak2qiq_jJo",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm26238908"
- },
- {
-  "title": "君の神様になりたい Dm?",
-  "artist": "",
-  "jasrac": "unknown",
-  "nextone": "unknown",
-  "group": "わ行",
-  "initial": "ん",
-  "releaseDate": "2017-09-30",
-  "youtubeUrl": "https://www.youtube.com/watch?v=X5kQR92kYn0",
-  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32025594"
  }
 ]
