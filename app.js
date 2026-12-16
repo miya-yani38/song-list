@@ -170,15 +170,16 @@ function songRow(song, query = "", { showArtist = true, showNewBadge = true } = 
       aria-label="${escapeHtml(song.title)}${song.artist ? " / " + escapeHtml(song.artist) : ""}">
     <span class="check" aria-hidden="true">${isSelected ? "✓" : ""}</span>
     <div class="song-main">
-      <div class="song-title">${showNewBadge && isNew(song) ? `<span class="new-badge" title="新台入替">🔥</span>` : ""}${highlight(song.title, query)}</div>
-      ${showArtist ? `<div class="song-artist">${highlight(song.artist || "—", query)}</div>` : ""}
+      <div class="song-title" title="${escapeHtml(song.title)}">${showNewBadge && isNew(song) ? `<span class="new-badge" title="新台入替">🔥</span>` : ""}${highlight(song.title, query)}</div>
+      ${showArtist ? `<div class="song-artist" title="${escapeHtml(song.artist || "")}">${highlight(song.artist || "—", query)}</div>` : ""}
+      ${release ? `<div class="song-release">${release}</div>` : ""}
     </div>
     <div class="song-side">
-      ${release ? `<span class="song-release">${release}</span>` : ""}
-      ${song.youtubeUrl || song.niconicoUrl ? `<span class="song-links">${song.youtubeUrl ? `<a class="song-link youtube" href="${escapeHtml(song.youtubeUrl)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}${song.niconicoUrl ? `<a class="song-link niconico" href="${escapeHtml(song.niconicoUrl)}" target="_blank" rel="noopener">ニコニコ動画 ↗</a>` : ""}</span>` : ""}
-      ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}">🎵 リクエスト</button>` : ""}
-      <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
+      ${song.youtubeUrl ? `<a class="song-link youtube" href="${escapeHtml(song.youtubeUrl)}" target="_blank" rel="noopener"><span>▶ YouTube</span></a>` : ""}
+      ${song.niconicoUrl ? `<a class="song-link niconico" href="${escapeHtml(song.niconicoUrl)}" target="_blank" rel="noopener"><span>▶ ニコ動</span></a>` : ""}
+      ${requestApiBase ? `<button type="button" class="request-btn" data-request-id="${song._id}"><span>🎵 リクエスト</span></button>` : ""}
     </div>
+    <span class="song-rights">${rightsMark("JASRAC", song.jasrac)}${rightsMark("NexTone", song.nextone)}</span>
   </article>`;
 }
 
