@@ -17,6 +17,7 @@
   "nextone": "unknown",
   "group": "あ行",
   "initial": "あ",
+  "isNew": true,
   "releaseDate": "2022-06-22"
  },
  {
@@ -110,7 +111,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2018-04-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GMPjNA_fCj4"
  },
  {
   "title": "Aoi",
@@ -118,7 +121,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2013-02-24"
  },
  {
   "title": "青色絵具",
@@ -126,15 +130,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
- },
- {
-  "title": "青と夏",
-  "artist": "Mrs GREEN APPLE",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2022-01-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_j5rd9kZIZw"
  },
  {
   "title": "アカイト",
@@ -142,15 +140,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
- },
- {
-  "title": "ACUTE",
-  "artist": "黒うさP",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2015-02-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LPQ7ufeBK2M",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25672022"
  },
  {
   "title": "悪魔の踊り方",
@@ -158,7 +151,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2018-04-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=v7_Jo4SfICk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33141569"
  },
  {
   "title": "阿修羅ちゃん",
@@ -166,7 +162,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2021-10-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cyq5-StPISU"
  },
  {
   "title": "明日へ",
@@ -174,7 +172,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2011-12-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Kmcc8WQvlJg"
  },
  {
   "title": "アスノヨゾラ哨戒班",
@@ -182,7 +182,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2014-08-19"
  },
  {
   "title": "[A]ddiction",
@@ -190,7 +191,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2015-11-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=JaBmR8tC1oU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm27594954"
  },
  {
   "title": "あなたしか見えないの",
@@ -198,15 +202,10 @@
   "jasrac": "unknown",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
- },
- {
-  "title": "あなたのことをおしえて",
-  "artist": "キタニタツヤ",
-  "jasrac": "ok",
-  "nextone": "unknown",
-  "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2024-04-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xv7hJ32xK94",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43705618"
  },
  {
   "title": "アニマル",
@@ -214,7 +213,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2021-12-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HtBqK6xsQ9k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39722490"
  },
  {
   "title": "あの娘シークレット",
@@ -222,15 +224,10 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "あ行",
-  "initial": "あ"
- },
- {
-  "title": "あの日葬られた君と",
-  "artist": "雨沢レイ(Ray)",
-  "jasrac": "ng",
-  "nextone": "ok",
-  "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2017-03-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=sgdPlDG1-8k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31562175"
  },
  {
   "title": "アフターダーク",
@@ -238,7 +235,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2007-11-07"
  },
  {
   "title": "雨とペトラ",
@@ -246,7 +244,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2017-03-09",
+  "youtubeUrl": "https://www.youtube.com/watch?v=PdfdOhYVU40",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm30789907"
  },
  {
   "title": "Alice in N.Y.",
@@ -254,7 +255,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2019-03-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Rg5r1k-pZGU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34903038"
  },
  {
   "title": "Alice in 冷凍庫",
@@ -262,7 +266,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2016-02-17",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28242091"
  },
  {
   "title": "ARROW",
@@ -270,7 +276,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm29348475"
  },
  {
   "title": "アンスロポフォビア",
@@ -278,7 +285,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2021-10-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=YyX9J1Azkx0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39473738"
  },
  {
   "title": "Untouchable",
@@ -286,7 +296,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2022-06-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=97FVoXELcUg"
  },
  {
   "title": "アンダースタンド",
@@ -294,7 +306,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2003-11-19"
  },
  {
   "title": "アンチグラビティーズ",
@@ -302,7 +315,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2013-05-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=CI9Gr9kxtJ0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/so24109562"
  },
  {
   "title": "UNDEAD",
@@ -310,7 +326,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2024-07-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Jj1_mfUzjOs"
  },
  {
   "title": "アンパンマンのマーチ",
@@ -318,7 +336,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "1988-11-21",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5GvRdD_qpE4"
  },
  {
   "title": "絶望的状況で歌う 最期のアンパンマンマーチ",
@@ -326,7 +346,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2021-11-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=acdD9AvC8A8"
  },
  {
   "title": "unravel",
@@ -334,7 +356,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "あ"
+  "initial": "あ",
+  "releaseDate": "2014-07-23"
  },
  {
   "title": "いーあるふぁんくらぶ",
@@ -342,7 +365,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2012-08-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Rhr7zqGLvCw",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18623327"
  },
  {
   "title": "イカサマライフゲイム",
@@ -350,7 +376,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2012-02-08",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5Pbx04sT-sU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16915126"
  },
  {
   "title": "い〜や い〜や い〜や",
@@ -358,7 +387,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2017-11-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=y8-6QPEes1k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32246515"
  },
  {
   "title": "Yes",
@@ -366,7 +398,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2015-09-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ERNNq4kWS10"
  },
  {
   "title": "Yellow",
@@ -374,7 +408,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2010-07-14",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/so11251947"
  },
  {
   "title": "いかないで",
@@ -382,7 +418,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2013-10-09",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22001720"
  },
  {
   "title": "イガク",
@@ -390,7 +428,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2024-02-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43436193"
  },
  {
   "title": "命ばっかり",
@@ -398,7 +439,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2017-08-04",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31680050"
  },
  {
   "title": "威風堂々",
@@ -406,7 +449,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2012-10-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xGNQOqtGU_E",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19233263"
  },
  {
   "title": "一騎当千",
@@ -414,7 +460,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2014-12-09",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25086693"
  },
  {
   "title": "一心不乱",
@@ -422,7 +470,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "い"
+  "initial": "い",
+  "releaseDate": "2012-03-03",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17141425"
  },
  {
   "title": "インドア系ならトラックメイカー",
@@ -523,7 +573,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2019-10-31",
+  "youtubeUrl": "https://www.youtube.com/watch?v=27TTyhdoJ2o",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35884875"
  },
  {
   "title": "虚ろを扇ぐ",
@@ -531,7 +584,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2022-09-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nb3iQVE30Uk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41130597"
  },
  {
   "title": "うっせぇわ",
@@ -539,7 +595,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2020-10-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Qp3b-RXtz4w",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37761910"
  },
  {
   "title": "uni",
@@ -547,7 +606,9 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2025-06-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_hSuKAXSm58"
  },
  {
   "title": "UNO",
@@ -555,7 +616,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2024-07-05"
  },
  {
   "title": "ウミユリ海底譚",
@@ -563,7 +625,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2014-02-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7JANm3jOb2k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22960446"
  },
  {
   "title": "梅に鶯",
@@ -571,7 +636,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2024-02-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=AjspnMNkGu8",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43340473"
  },
  {
   "title": "裏表ラバーズ",
@@ -579,7 +647,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2009-08-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=b_cuMcDWwsI",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm8082467"
  },
  {
   "title": "ウルトラトレーラー",
@@ -587,7 +658,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "う"
+  "initial": "う",
+  "releaseDate": "2023-11-17",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Fhg3KsDkMJM",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43035761"
  },
  {
   "title": "え？あぁ、そう。",
@@ -595,7 +669,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2010-03-22",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm10122021"
  },
  {
   "title": "hp",
@@ -603,7 +679,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "youtubeUrl": "https://www.youtube.com/watch?v=L0Suh8qLvEU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm12071713"
  },
  {
   "title": "エイリアンエイリアン",
@@ -611,7 +689,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2016-04-05",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28576299"
  },
  {
   "title": "AAO",
@@ -619,7 +699,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2016-06-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=hmb_PGKYLf4"
  },
  {
   "title": "ECHO",
@@ -627,7 +709,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2014-10-08",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cQKGUgOfD8U",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24643818"
  },
  {
   "title": "エゴロック",
@@ -635,7 +720,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2018-09-07"
  },
  {
   "title": "エゴロック long ver.",
@@ -643,7 +729,10 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2021-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zi7-jk4LdX0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39300654"
  },
  {
   "title": "SOS",
@@ -651,7 +740,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2021-03-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EvuXIk2Bh78"
  },
  {
   "title": "エバ",
@@ -659,7 +750,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2020-01-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=z_RmuScgWOQ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36165193"
  },
  {
   "title": "エビカニクス",
@@ -667,7 +761,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2007-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=U9nmGLZUGR4"
  },
  {
   "title": "ELECT",
@@ -675,7 +771,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2014-01-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=rXee9CxYmTY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22587884"
  },
  {
   "title": "エレクトリック・ラブ",
@@ -683,7 +782,9 @@
   "jasrac": "ng",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2009-12-14",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm9097377"
  },
  {
   "title": "エメラルド",
@@ -691,7 +792,10 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "isNew": true,
+  "releaseDate": "2026-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=58TbfRY2R8Y"
  },
  {
   "title": "えれくとりっく・えんじぇぅ",
@@ -700,7 +804,8 @@
   "nextone": "ok",
   "group": "あ行",
   "initial": "え",
-  "isNew": true
+  "releaseDate": "2007-10-10",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm1249071"
  },
  {
   "title": "エンヴィキャットウォーク",
@@ -708,7 +813,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2011-10-22"
  },
  {
   "title": "エンヴィーベイビー",
@@ -716,7 +822,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2021-02-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dgS6HvEohsw",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm38268550"
  },
  {
   "title": "エンゼルフィッシュ",
@@ -724,7 +833,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2013-07-25",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21436114"
  },
  {
   "title": "遠心力",
@@ -732,7 +843,9 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2022-05-04",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40438693"
  },
  {
   "title": "炎上アリス",
@@ -740,7 +853,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2022-06-15",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40626587"
  },
  {
   "title": "ENTERTAINER",
@@ -748,7 +863,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2020-10-28"
  },
  {
   "title": "エンドレス",
@@ -756,7 +872,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "え"
+  "initial": "え",
+  "releaseDate": "2011-09-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cRHMm-q9Q-M"
  },
  {
   "title": "オートファジー",
@@ -764,7 +882,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2019-08-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=iBFa98VMh2A"
  },
  {
   "title": "Overdose",
@@ -772,7 +892,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2022-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=H08YWE4CIFQ"
  },
  {
   "title": "お気に召すまま",
@@ -780,7 +902,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2017-11-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nROvY9uiYYk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32338124"
  },
  {
   "title": "おこちゃま戦争",
@@ -788,7 +913,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2013-11-29",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22349544"
  },
  {
   "title": "おジャ魔女カーニバル!!",
@@ -796,7 +923,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "1999-03-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_mN4xKRRUkg"
  },
  {
   "title": "おじゃま虫",
@@ -804,7 +933,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2014-02-14",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22872605"
  },
  {
   "title": "おちゃめ機能",
@@ -812,7 +943,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2010-04-01",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm10244728"
  },
  {
   "title": "オツキミリサイタル",
@@ -820,7 +953,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2013-05-30",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21259575"
  },
  {
   "title": "乙女解剖",
@@ -828,7 +963,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2019-01-18",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7zwCIz-Ohn4",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34470195"
  },
  {
   "title": "乙女解剖 TeddyLoid Allies Remix",
@@ -836,7 +974,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "あ行",
-  "initial": "お"
+  "initial": "お",
+  "releaseDate": "2020-04-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EDjYDfRunUk"
  },
  {
   "title": "踊",
@@ -1047,7 +1187,8 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2018-01-11"
  },
  {
   "title": "カゲロウデイズ",
@@ -1055,7 +1196,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2011-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EMGyiiTC7sg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15751190"
  },
  {
   "title": "微かなカオリ",
@@ -1063,7 +1207,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2011-05-18",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vjBRxHq_mxM"
  },
  {
   "title": "カタコト",
@@ -1071,7 +1217,9 @@
   "jasrac": "unknown",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2020-09-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kKLC2D603G0"
  },
  {
   "title": "かっこよくなりたい",
@@ -1087,7 +1235,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2017-12-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HHhFX9zUV2s",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32479585"
  },
  {
   "title": "かなしばりに遭ったら",
@@ -1095,7 +1246,10 @@
   "jasrac": "unknown",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2024-09-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=t1cC3pdFODA",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm44053464"
  },
  {
   "title": "かなしみのなみにおぼれる",
@@ -1103,7 +1257,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2013-03-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5R593n1W_HU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm20645796"
  },
  {
   "title": "カノン",
@@ -1111,7 +1268,10 @@
   "jasrac": "ok",
   "nextone": "ng",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2022-02-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=G07TPX7i56g",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40065212"
  },
  {
   "title": "花瓶に触れた",
@@ -1119,7 +1279,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2016-02-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=1U7KFKO5GPo",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28255984"
  },
  {
   "title": "花弁、それにまつわる音声",
@@ -1127,7 +1290,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2025-02-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LW1KBCgvEPQ"
  },
  {
   "title": "奏",
@@ -1135,7 +1300,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2004-03-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=J5Z7tIq7bco"
  },
  {
   "title": "神っぽいな",
@@ -1143,7 +1310,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2021-09-17",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39334235"
  },
  {
   "title": "神のまにまに",
@@ -1151,7 +1320,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2014-02-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=b2GJcYBoVyg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22831329"
  },
  {
   "title": "カメレオン",
@@ -1159,7 +1331,10 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2021-11-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=6U-5xAh3cKg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39680868"
  },
  {
   "title": "からくりピエロ",
@@ -1167,7 +1342,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2011-07-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xxFkW3PCT5M",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15022913"
  },
  {
   "title": "Calc.",
@@ -1175,7 +1353,9 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2010-09-09",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm12050471"
  },
  {
   "title": "ガールフレンド・イン・ブルー",
@@ -1183,7 +1363,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24761070"
  },
  {
   "title": "カレシのジュード",
@@ -1191,7 +1372,10 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2021-08-14",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8r-_K32fsSU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39171468"
  },
  {
   "title": "カロン",
@@ -1199,7 +1383,9 @@
   "jasrac": "ok",
   "nextone": "unknown",
   "group": "か行",
-  "initial": "か"
+  "initial": "か",
+  "releaseDate": "2011-03-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9UBvB8joUeE"
  },
  {
   "title": "可愛くてごめん",
@@ -1315,8 +1501,8 @@
  {
   "title": "キミノオト",
   "artist": "Heavenz",
-  "jasrac": "unknown",
-  "nextone": "unknown",
+  "jasrac": "ng",
+  "nextone": "ok",
   "group": "か行",
   "initial": "き",
   "releaseDate": "2012-12-10",
@@ -3347,7 +3533,8 @@
   "jasrac": "ng",
   "nextone": "ok",
   "group": "な行",
-  "initial": "ね"
+  "initial": "ね",
+  "isNew": true
  },
  {
   "title": "ねむるまち feat.yama",

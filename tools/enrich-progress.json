@@ -280,144 +280,144 @@
   "note": "シングル発売日、公式MV(FIRE)。検索結果で確認"
  },
  "CocktaiL\tXYZ": {
-  "releaseDate": null,
+  "releaseDate": "2018-01-11",
   "youtubeUrl": null,
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "ニコMV投稿日（配信2021-07-28）。ID未確認"
  },
  "カゲロウデイズ\tじん": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2011-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EMGyiiTC7sg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15751190",
+  "checked": true,
+  "note": "ニコ初公開日。YTは公式MV"
  },
  "微かなカオリ\tPerfume": {
-  "releaseDate": null,
-  "youtubeUrl": null,
+  "releaseDate": "2011-05-18",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vjBRxHq_mxM",
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "シングル『レーザービーム/微かなカオリ』発売日。YTは公式MV"
  },
  "カタコト\tsloppy dim": {
-  "releaseDate": null,
-  "youtubeUrl": null,
+  "releaseDate": "2020-09-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=kKLC2D603G0",
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "配信開始日。YTは公式MV"
  },
  "かっこよくなりたい\tHoneyWorks": {
   "releaseDate": null,
   "youtubeUrl": null,
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "2020年作としか確認できず年月・公式リンクID不明のため全てnull"
  },
  "カトラリー\t有機酸": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2017-12-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HHhFX9zUV2s",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32479585",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
  },
  "かなしばりに遭ったら\tあばらや": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2024-09-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=t1cC3pdFODA",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm44053464",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
  },
  "かなしみのなみにおぼれる\tNeru": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2013-03-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5R593n1W_HU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm20645796",
+  "checked": true,
+  "note": "1stアルバム『世界征服』発売日（ニコ投稿2013-04-19）。YTはNeru公式"
  },
  "カノン\t柊マグネタイト": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2022-02-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=G07TPX7i56g",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40065212",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
  },
  "花瓶に触れた\tバルーン": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2016-02-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=1U7KFKO5GPo",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28255984",
+  "checked": true,
+  "note": "ニコ投稿日時データによる"
  },
  "花弁、それにまつわる音声\tあばらや": {
-  "releaseDate": null,
-  "youtubeUrl": null,
+  "releaseDate": "2025-02-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LW1KBCgvEPQ",
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "ボカコレ2025冬投稿日。ニコID未確認"
  },
  "奏\tスキマスイッチ": {
-  "releaseDate": null,
-  "youtubeUrl": null,
+  "releaseDate": "2004-03-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=J5Z7tIq7bco",
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "2ndシングル発売日。YTは記事埋め込みの公式MV"
  },
  "神っぽいな\tピノキオピー": {
-  "releaseDate": null,
+  "releaseDate": "2021-09-17",
   "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39334235",
+  "checked": true,
+  "note": "動画公開日（配信2021-09-19）。YTのID未確認"
  },
  "神のまにまに\tれるりり": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2014-02-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=b2GJcYBoVyg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22831329",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
  },
  "カメレオン\tすりぃ": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2021-11-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=6U-5xAh3cKg",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39680868",
+  "checked": true,
+  "note": "配信＆YouTube MV公開日（ニコは翌日）"
  },
  "からくりピエロ\t40mP": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2011-07-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xxFkW3PCT5M",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm15022913",
+  "checked": true,
+  "note": "ニコ公開日。YTは40meterP公式チャンネル"
  },
  "Calc.\tジミーサムP": {
-  "releaseDate": null,
+  "releaseDate": "2010-09-09",
   "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm12050471",
+  "checked": true,
+  "note": "ニコ投稿日（コンピCD先行収録2010-08-11）。公式YTのID未確認"
  },
  "ガールフレンド・イン・ブルー\tカラスヤサボウ": {
   "releaseDate": null,
   "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24761070",
+  "checked": true,
+  "note": "2014年作としか確認できず年月不明。ニコはカバー説明文の本家ID、公式YT未確認"
  },
  "カレシのジュード\tsyudou": {
-  "releaseDate": null,
-  "youtubeUrl": null,
-  "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "releaseDate": "2021-08-14",
+  "youtubeUrl": "https://www.youtube.com/watch?v=8r-_K32fsSU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39171468",
+  "checked": true,
+  "note": "MV公開日（配信シングル2021-09-03）"
  },
  "カロン\tねごと": {
-  "releaseDate": null,
-  "youtubeUrl": null,
+  "releaseDate": "2011-03-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=9UBvB8joUeE",
   "niconicoUrl": null,
-  "checked": false,
-  "note": "browser.searchが429レート制限のため未確認。要再実行"
+  "checked": true,
+  "note": "1stシングル発売日。YTはねごと公式チャンネルのMV"
  },
  "可愛くてごめん\tHoneyWorks": {
   "releaseDate": null,
@@ -1832,5 +1832,565 @@
   "niconicoUrl": "https://www.nicovideo.jp/watch/sm32798041",
   "checked": true,
   "note": "Wikipedia/ニコニコ大百科"
+ },
+ "アウトサイダー\tEve": {
+  "releaseDate": "2018-04-06",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GMPjNA_fCj4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "音楽ナタリーが2018-04-06のMV公開を報道。本家YouTube MVを確認。ニコニコ本家投稿は検索結果で確認できずnull"
+ },
+ "Aoi\tサカナクション": {
+  "releaseDate": "2013-02-24",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "先行配信日2013-02-24。MVは制作されていないとの記述あり。ニコニコ動画はNHKテーマ動画で本家MVと確認できずnull"
+ },
+ "青色絵具\tくじら": {
+  "releaseDate": "2022-01-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_j5rd9kZIZw",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ大百科: 2022-01-20にYouTube投稿、ニコニコには本人投稿なし"
+ },
+ "青と夏\tMrs GREEN APPLE": {
+  "releaseDate": "2018-08-01",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日2018-08-01（先行配信2018-07-12）。検索結果のYouTubeはティザー/ダイジェストのみでフルMVのIDが出ずnull"
+ },
+ "アカイト\tみきとP": {
+  "releaseDate": "2015-02-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=LPQ7ufeBK2M",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25672022",
+  "checked": true,
+  "note": "ボカロ版MV投稿日2015-02-27を採用（りぶのアルバム収録は2015-02-04）"
+ },
+ "ACUTE\t黒うさP": {
+  "releaseDate": "2009-08-21",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm7992704",
+  "checked": true,
+  "note": "ニコニコ本家投稿sm7992704・投稿日2009-08-21。本家YouTubeは検索結果で確認できずnull"
+ },
+ "悪魔の踊り方\tキタニタツヤ": {
+  "releaseDate": "2018-04-27",
+  "youtubeUrl": "https://www.youtube.com/watch?v=v7_Jo4SfICk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm33141569",
+  "checked": true,
+  "note": "鏡音リン版が2018-04-27にニコニコ/YouTube公開。YouTubeは本人歌唱MV（公式）"
+ },
+ "阿修羅ちゃん\tAdo": {
+  "releaseDate": "2021-10-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cyq5-StPISU",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信限定シングル2021-10-28。公式YouTube MVを確認。ニコニコ本家投稿は確認できずnull"
+ },
+ "明日へ\tGalileo Galilei": {
+  "releaseDate": "2011-12-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Kmcc8WQvlJg",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "6thシングル発売日2011-12-07。公式チャンネルのMVを確認。ニコニコ本家投稿は確認できずnull"
+ },
+ "アスノヨゾラ哨戒班\tOrangestar": {
+  "releaseDate": "2014-08-19",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコニコ投稿日2014-08-19。公式動画の存在は確認できたがIDが検索結果に出ず両方null"
+ },
+ "[A]ddiction\tEVO+": {
+  "releaseDate": "2015-11-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=JaBmR8tC1oU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm27594954",
+  "checked": true,
+  "note": "GigaReol×EVO+名義の本家投稿。投稿日2015-11-16"
+ },
+ "あなたしか見えないの\tr-906": {
+  "releaseDate": "2024-04-25",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xv7hJ32xK94",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43705618",
+  "checked": true,
+  "note": "日付はYouTube自動生成音源のReleased on: 2024-04-25"
+ },
+ "あなたのことをおしえて\tキタニタツヤ": {
+  "releaseDate": "2025-04-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=MQhd0ne_uYo",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信シングル2025-04-30。公式YouTubeを確認（CM側の動画は不採用）。ニコニコ本家投稿は確認できずnull"
+ },
+ "アニマル\tDECO*27": {
+  "releaseDate": "2021-12-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=HtBqK6xsQ9k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39722490",
+  "checked": true,
+  "note": "本家投稿日2021-12-16。YouTube/ニコニコとも本家を確認"
+ },
+ "あの娘シークレット\tEve": {
+  "releaseDate": "2017-03-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=sgdPlDG1-8k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31562175",
+  "checked": true,
+  "note": "初音ミク版ニコニコ投稿日2017-03-13。YouTubeは本人歌唱MV"
+ },
+ "あの日葬られた君と\t雨沢レイ(Ray)": {
+  "releaseDate": "2021-10-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xvgXmWYCsnY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39458494",
+  "checked": true,
+  "note": "マイリスト表示の2021/10/13を採用（10/14投稿とする記述もあり1日の揺れあり）"
+ },
+ "アフターダーク\tASIAN KUNG-FU GENERATION": {
+  "releaseDate": "2007-11-07",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "10thシングル発売日2007-11-07。検索結果のYouTubeはライブ映像のため不採用、公式MVのIDは出ずnull"
+ },
+ "雨とペトラ\tバルーン": {
+  "releaseDate": "2017-03-09",
+  "youtubeUrl": "https://www.youtube.com/watch?v=PdfdOhYVU40",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm30789907",
+  "checked": true,
+  "note": "本家投稿日2017-03-09。YouTube/ニコニコとも本家を確認"
+ },
+ "Alice in N.Y.\tひとしずく×やま△": {
+  "releaseDate": "2019-03-20",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Rg5r1k-pZGU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34903038",
+  "checked": true,
+  "note": "日付は収録アルバム『Vocalostream』発売日2019-03-20"
+ },
+ "Alice in 冷凍庫\tOrangestar": {
+  "releaseDate": "2016-02-17",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28242091",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2016-02-17。YouTube公式動画の存在は確認できたがIDが出ずnull"
+ },
+ "ARROW\tniki": {
+  "releaseDate": null,
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm29348475",
+  "checked": true,
+  "note": "原曲ニコニコIDは複数の引用で確認できたが投稿日が検索結果に出ず日付null（推測で入れない）"
+ },
+ "アンスロポフォビア\tリスミー": {
+  "releaseDate": "2021-10-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=YyX9J1Azkx0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39473738",
+  "checked": true,
+  "note": "本家投稿日2021-10-15。YouTube/ニコニコとも本家を確認"
+ },
+ "Untouchable\t超学生": {
+  "releaseDate": "2022-06-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=97FVoXELcUg",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "6thシングル発売日2022-06-29。公式YouTubeを確認。ニコニコ本家投稿は確認できずnull"
+ },
+ "アンダースタンド\tASIAN KANG-FU GENERATION": {
+  "releaseDate": "2003-11-19",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『君繋ファイブエム』収録・発売日2003-11-19。本家動画IDは検索結果に出ずnull"
+ },
+ "アンチグラビティーズ\tsasakure.UK": {
+  "releaseDate": "2013-05-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=CI9Gr9kxtJ0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/so24109562",
+  "checked": true,
+  "note": "日付は収録アルバム『トンデモ未来空奏図』発売日2013-05-29（MV投稿は2014-07-29）"
+ },
+ "UNDEAD\tYOASOBI": {
+  "releaseDate": "2024-07-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Jj1_mfUzjOs",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信リリース日2024-07-01（MV公開は2024-09-14）。ニコニコ本家投稿は確認できずnull"
+ },
+ "アンパンマンのマーチ\tドリーミング": {
+  "releaseDate": "1988-11-21",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5GvRdD_qpE4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "デビューシングル発売日1988-11-21。YouTubeは株式会社バップ提供の公式音源"
+ },
+ "絶望的状況で歌う 最期のアンパンマンマーチ\t": {
+  "releaseDate": "2021-11-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=acdD9AvC8A8",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "しゃけみーの投稿自体がこのタイトルの原典（終末シリーズ第2弾）として採用。投稿日2021-11-04"
+ },
+ "unravel\tTKfrom凛として時雨": {
+  "releaseDate": "2014-07-23",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "1stシングル発売日2014-07-23。公式MVのIDが検索結果に出ず（fragment版・ダイジェスト・リミックスのみ）null"
+ },
+ "いーあるふぁんくらぶ\tみきとP": {
+  "releaseDate": "2012-08-15",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Rhr7zqGLvCw",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm18623327",
+  "checked": true,
+  "note": "本家投稿日2012-08-15。YouTube/ニコニコとも本家を確認"
+ },
+ "イカサマライフゲイム\tKEMU": {
+  "releaseDate": "2012-02-08",
+  "youtubeUrl": "https://www.youtube.com/watch?v=5Pbx04sT-sU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm16915126",
+  "checked": true,
+  "note": "本家投稿日2012-02-08。YouTube/ニコニコとも本家を確認"
+ },
+ "い〜や い〜や い〜や\tNeru": {
+  "releaseDate": "2017-11-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=y8-6QPEes1k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32246515",
+  "checked": true,
+  "note": "本家投稿日2017-11-10。YouTube/ニコニコとも本家を確認"
+ },
+ "Yes\tFABLED NUMBER": {
+  "releaseDate": "2015-09-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=ERNNq4kWS10",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "1st EP『FIRE』発売日2015-09-02（MV公開は2015-08-03）。ニコニコ本家投稿は確認できずnull"
+ },
+ "Yellow\tlivetune": {
+  "releaseDate": "2010-07-14",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/so11251947",
+  "checked": true,
+  "note": "シングル「こっち向いて Baby／Yellow」発売日2010-07-14として採用（検索結果に7月14日発売予定とProject DIVA 2ndタイアップの記述）。Re:Dialed版の自動生成音源は不採用"
+ },
+ "いかないで\t想太": {
+  "releaseDate": "2013-10-09",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22001720",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2013-10-09。YouTubeリメイク版（2020-02-27投稿）のIDが出ずnull"
+ },
+ "イガク\t原口沙輔": {
+  "releaseDate": "2024-02-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43436193",
+  "checked": true,
+  "note": "ニコニコ投稿日2024-02-23（YouTube公開は2024-02-28）"
+ },
+ "命ばっかり\tぬゆり": {
+  "releaseDate": "2017-08-04",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm31680050",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2017-08-04。YouTube公式動画の存在は確認できたがIDが出ずnull"
+ },
+ "威風堂々\t梅とら": {
+  "releaseDate": "2012-10-29",
+  "youtubeUrl": "https://www.youtube.com/watch?v=xGNQOqtGU_E",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm19233263",
+  "checked": true,
+  "note": "本家投稿日2012-10-29。YouTube/ニコニコとも本家を確認"
+ },
+ "一騎当千\t梅とら": {
+  "releaseDate": "2014-12-09",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm25086693",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2014-12-09。本家YouTubeは検索結果で確認できずnull"
+ },
+ "一心不乱\t梅とら": {
+  "releaseDate": "2012-03-03",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm17141425",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2012-03-03。本家YouTubeは検索結果で確認できずnull"
+ },
+ "うつけ論争\t獅子志司": {
+  "releaseDate": "2019-10-31",
+  "youtubeUrl": "https://www.youtube.com/watch?v=27TTyhdoJ2o",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm35884875",
+  "checked": true,
+  "note": "本家投稿日2019-10-31。YouTubeは初音ミク版MV（Self Cover版は不採用）"
+ },
+ "虚ろを扇ぐ\t獅子志司": {
+  "releaseDate": "2022-09-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nb3iQVE30Uk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm41130597",
+  "checked": true,
+  "note": "プロセカ提供曲。本家投稿日2022-09-28。YouTubeは初音ミクver. MV（セカイver./本人歌唱版は不採用）"
+ },
+ "うっせぇわ\tAdo": {
+  "releaseDate": "2020-10-23",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Qp3b-RXtz4w",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm37761910",
+  "checked": true,
+  "note": "配信リリース日2020-10-23（ニコニコ投稿は2020-11-02）"
+ },
+ "uni\t梓川": {
+  "releaseDate": "2025-06-04",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_hSuKAXSm58",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "2ndアルバム『端子』発売日2025-06-04・収録曲。YouTubeは公式Visualizer（自動生成音源は不採用）"
+ },
+ "UNO\t阿萨Aza": {
+  "releaseDate": "2024-07-05",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "神山羊提供・デジタルリリース日2024-07-05。公式動画のIDが検索結果に出ず両方null"
+ },
+ "ウミユリ海底譚\tn-buna": {
+  "releaseDate": "2014-02-24",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7JANm3jOb2k",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22960446",
+  "checked": true,
+  "note": "Wikipedia/ニコニコ大百科: 2014-02-24ニコニコ投稿（YouTube公開は2017-04-21）"
+ },
+ "梅に鶯\tr-906": {
+  "releaseDate": "2024-02-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=AjspnMNkGu8",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43340473",
+  "checked": true,
+  "note": "ニコニコ本家投稿日2024-02-01（配信開始は2024-02-14）。YouTubeはr-906公式投稿"
+ },
+ "裏表ラバーズ\twowaka": {
+  "releaseDate": "2009-08-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=b_cuMcDWwsI",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm8082467",
+  "checked": true,
+  "note": "Wikipediaリリース日2009-08-30（ニコニコ一覧表示は2009/8/29で1日の揺れあり）。YouTube公開は2017-09-05"
+ },
+ "ウルトラトレーラー\tマサラダ": {
+  "releaseDate": "2023-11-17",
+  "youtubeUrl": "https://www.youtube.com/watch?v=Fhg3KsDkMJM",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm43035761",
+  "checked": true,
+  "note": "ニコニコ大百科: 2023-11-17にニコニコ・YouTube投稿。原曲IDはカバー動画の引用でも一致"
+ },
+ "え？あぁ、そう。\t蝶々P": {
+  "releaseDate": "2010-03-22",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm10122021",
+  "checked": true,
+  "note": "Wikipedia/ニコニコ大百科: 2010-03-22ニコニコ投稿。原曲の本家YouTube IDは検索結果に出ずnull（10th Anniversary Editionは別版のため不採用）"
+ },
+ "hp\tナカノは4番": {
+  "releaseDate": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=L0Suh8qLvEU",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm12071713",
+  "checked": true,
+  "note": "制作年2010のみ確認で年月不明。YTは記事埋め込み、ニコは本家IDとして出現"
+ },
+ "エイリアンエイリアン\tナユタン星人": {
+  "releaseDate": "2016-04-05",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm28576299",
+  "checked": true,
+  "note": "ニコ投稿日。公式YT再投稿のID未確認のためYTはnull"
+ },
+ "AAO\tFABLED NUMBER": {
+  "releaseDate": "2016-06-01",
+  "youtubeUrl": "https://www.youtube.com/watch?v=hmb_PGKYLf4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ミニアルバム『A Revolutionary』発売日収録。YTは記事のMV埋め込み"
+ },
+ "ECHO\tCrusher-P": {
+  "releaseDate": "2014-10-08",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cQKGUgOfD8U",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm24643818",
+  "checked": true,
+  "note": "ニコ投稿日。YTは百科事典記事の埋め込み"
+ },
+ "エゴロック\tすりぃ": {
+  "releaseDate": "2018-09-07",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ショート版投稿日。公式YT/ニコのID未確認"
+ },
+ "エゴロック long ver.\t": {
+  "releaseDate": "2021-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=zi7-jk4LdX0",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm39300654",
+  "checked": true,
+  "note": "配信リリース＆MV公開日。ニコは歌ってみた説明文の本家ID"
+ },
+ "SOS\t黛冬優子": {
+  "releaseDate": "2021-03-10",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EvuXIk2Bh78",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "リリース表記日。YTはアイドルマスター公式チャンネルのMV"
+ },
+ "エバ\t柊キライ": {
+  "releaseDate": "2020-01-03",
+  "youtubeUrl": "https://www.youtube.com/watch?v=z_RmuScgWOQ",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm36165193",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
+ },
+ "エビカニクス\tケロポンズ": {
+  "releaseDate": "2007-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=U9nmGLZUGR4",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングルカット発売日（アルバム初収録2002年）。YTは公式動画の記事埋め込み"
+ },
+ "ELECT\tniki": {
+  "releaseDate": "2014-01-02",
+  "youtubeUrl": "https://www.youtube.com/watch?v=rXee9CxYmTY",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22587884",
+  "checked": true,
+  "note": "ニコ投稿日。YTはniki official"
+ },
+ "エレクトリック・ラブ\t八王子P": {
+  "releaseDate": "2009-12-14",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm9097377",
+  "checked": true,
+  "note": "ニコ投稿日時データによる"
+ },
+ "エメラルド\tキタニタツヤ": {
+  "releaseDate": "2026-09-30",
+  "youtubeUrl": "https://www.youtube.com/watch?v=58TbfRY2R8Y",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信開始日。YTは公式チャンネルMV"
+ },
+ "えれくとりっく・えんじぇぅ\tヤスオP": {
+  "releaseDate": "2007-10-10",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm1249071",
+  "checked": true,
+  "note": "Full ver.ニコ投稿日"
+ },
+ "エンヴィキャットウォーク\tトーマ": {
+  "releaseDate": "2011-10-22",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "ニコ投稿日。本家sm番号が検索結果に現れずリンクはnull"
+ },
+ "エンヴィーベイビー\tKanaria": {
+  "releaseDate": "2021-02-13",
+  "youtubeUrl": "https://www.youtube.com/watch?v=dgS6HvEohsw",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm38268550",
+  "checked": true,
+  "note": "投稿日。YTは原曲リンクとして出現"
+ },
+ "エンゼルフィッシュ\tパトリチェフ": {
+  "releaseDate": "2013-07-25",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21436114",
+  "checked": true,
+  "note": "ニコ投稿日"
+ },
+ "遠心力\tナナホシ管弦楽団": {
+  "releaseDate": "2022-05-04",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40438693",
+  "checked": true,
+  "note": "YouTube投稿日（ニコは2022-05-08）。YTのID未確認"
+ },
+ "炎上アリス\tマイキ": {
+  "releaseDate": "2022-06-15",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm40626587",
+  "checked": true,
+  "note": "マイキP名義MV公開日。YTのID未確認"
+ },
+ "ENTERTAINER\tI Don't Like Mondays.": {
+  "releaseDate": "2020-10-28",
+  "youtubeUrl": null,
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "配信リリース日。MVのID未確認"
+ },
+ "エンドレス\tサカナクション": {
+  "releaseDate": "2011-09-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cRHMm-q9Q-M",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "アルバム『DocumentaLy』発売日。YTは公式MV"
+ },
+ "オートファジー\t柊キライ": {
+  "releaseDate": "2019-08-19",
+  "youtubeUrl": "https://www.youtube.com/watch?v=iBFa98VMh2A",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "投稿日（配信シングルは2019-10-16）。ニコID未確認"
+ },
+ "Overdose\tなとり": {
+  "releaseDate": "2022-09-07",
+  "youtubeUrl": "https://www.youtube.com/watch?v=H08YWE4CIFQ",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "デジタルシングル発売日"
+ },
+ "お気に召すまま\tEve": {
+  "releaseDate": "2017-11-28",
+  "youtubeUrl": "https://www.youtube.com/watch?v=nROvY9uiYYk",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm32338124",
+  "checked": true,
+  "note": "ニコ公開日"
+ },
+ "おこちゃま戦争\tギガP": {
+  "releaseDate": "2013-11-29",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22349544",
+  "checked": true,
+  "note": "ニコ投稿日。公式YTのID未確認"
+ },
+ "おジャ魔女カーニバル!!\tMAHO堂": {
+  "releaseDate": "1999-03-05",
+  "youtubeUrl": "https://www.youtube.com/watch?v=_mN4xKRRUkg",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "シングル発売日。YTはProvided to YouTube by Beingの公式音源"
+ },
+ "おじゃま虫\tDECO*27": {
+  "releaseDate": "2014-02-14",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm22872605",
+  "checked": true,
+  "note": "ニコ投稿日。YTのID未確認"
+ },
+ "おちゃめ機能\tゴジマジP": {
+  "releaseDate": "2010-04-01",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm10244728",
+  "checked": true,
+  "note": "short版PVニコ投稿日（コンピCD収録2010-03-28）"
+ },
+ "オツキミリサイタル\tじん(自然の敵P)": {
+  "releaseDate": "2013-05-30",
+  "youtubeUrl": null,
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm21259575",
+  "checked": true,
+  "note": "アルバム『メカクシティレコーズ』発売日（ニコMV投稿2013-07-02）"
+ },
+ "乙女解剖\tDECO*27": {
+  "releaseDate": "2019-01-18",
+  "youtubeUrl": "https://www.youtube.com/watch?v=7zwCIz-Ohn4",
+  "niconicoUrl": "https://www.nicovideo.jp/watch/sm34470195",
+  "checked": true,
+  "note": "投稿日・公式動画確認"
+ },
+ "乙女解剖 TeddyLoid Allies Remix\t": {
+  "releaseDate": "2020-04-16",
+  "youtubeUrl": "https://www.youtube.com/watch?v=EDjYDfRunUk",
+  "niconicoUrl": null,
+  "checked": true,
+  "note": "Remix公開日"
  }
 }
