@@ -597,10 +597,17 @@ async function sendRequests(list, button) {
       body: JSON.stringify(body),
     });
     const data = await res.json().catch(() => ({}));
-    showToast(
+    // 重複チェック: 全曲重複（409）・一部重複（200＋duplicates）とも曲名を出す
+    const dupTitles = Array.isArray(data.duplicates)
+      ? data.duplicates.map((s) => `「${s.title}」`).join("、")
+      : "";
+    let toastMessage =
       data.message ||
-        (res.ok ? "リクエストを送りました！" : "送信に失敗しました。少し待って再度お試しください。")
-    );
+      (res.ok ? "リクエストを送りました！" : "送信に失敗しました。少し待って再度お試しください。");
+    if (dupTitles && !toastMessage.includes(dupTitles)) {
+      toastMessage += `（既にリクエスト済み: ${dupTitles}）`;
+    }
+    showToast(toastMessage, dupTitles ? 4500 : undefined);
   } catch {
     showToast("送信に失敗しました。通信環境を確認して再度お試しください。");
   } finally {
@@ -611,7 +618,7 @@ async function sendRequests(list, button) {
   }
 }
 
-function showToast(message) {
+function showToast(message, durationMs = 2200) {
   const toast = $("toast");
   toast.textContent = message;
   toast.hidden = false;
@@ -620,7 +627,7 @@ function showToast(message) {
   toastTimer = setTimeout(() => {
     toast.classList.remove("show");
     setTimeout(() => (toast.hidden = true), 300);
-  }, 2200);
+  }, durationMs);
 }
 
 /* ---------- ランダム ---------- */
