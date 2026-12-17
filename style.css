@@ -757,6 +757,8 @@ body.has-selection .to-top { bottom: 112px; }
   line-height: 1.4;
   color: var(--text);
 }
+.request-title-name { font-family: var(--serif); }
+.request-title-rest { font-family: var(--sans); font-weight: 700; }
 .request-title svg {
   width: 20px; height: 20px;
   flex: none;
