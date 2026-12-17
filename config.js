@@ -22,11 +22,11 @@ window.SITE_CONFIG = {
   subtitle: "",
 
   // アイコン画像（差し替える場合はこのファイルを置き換えるか、パスを変更）
-  icon: "assets/IMG_5663_Original.jpeg?v=20261217-1",
+  icon: "assets/IMG_5663_Original.jpeg?v=20261217-2",
 
   // 背景画像（スプラッシュとページ背景に使用。差し替える場合はこのファイルを
   // 置き換えるか、パスを変更。空文字 "" にするとCSSグラデーションのみ）
-  background: "assets/background.svg?v=20261217-1",
+  background: "assets/background.svg?v=20261217-2",
 
   // スプラッシュ画面の表示時間（ミリ秒）。0 にすると表示しません
   splashMs: 2800,
@@ -49,7 +49,7 @@ window.SITE_CONFIG = {
 
   // リクエスト受付前の案内文。空文字にすると実際に送信します。
   // Spoonアプリの審査が通ったら空文字にしてください。
-  requestNotice: "BOT審査中です。もう少しお待ちください",
+  requestNotice: "",
 
   // 将来追加できる機能の余地（現在は未使用）。
   // スプレッドシートに列が増えたら、ここを true にして表示側を足す想定です。
