@@ -533,7 +533,7 @@ async function sendRequests(list, button) {
     list.length === 1
       ? `「${list[0].title}」をリクエストします。`
       : `${list.length}曲をまとめてリクエストします。`;
-  const input = window.prompt(`${label}\nお名前（任意・空欄でもOK）`, savedName);
+  const input = window.prompt(`₃₈𝐌𝐈𝐘𝐀の配信へリクエスト送信\n${label}\nお名前（任意・空欄でもOK）`, savedName);
   if (input === null) return; // キャンセル
   const name = input.trim().slice(0, 30);
   localStorage.setItem("spoonRequestName", name);
