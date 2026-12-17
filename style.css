@@ -73,7 +73,7 @@ body {
   line-height: 1.6;
   -webkit-text-size-adjust: 100%;
 }
-body.splash-open { overflow: hidden; }
+body.splash-open, body.modal-open { overflow: hidden; }
 body.has-selection { padding-bottom: 104px; }
 
 /* 背景: 格子 + 緑の煙（背景画像が設定されればその上に重なる） */
@@ -725,6 +725,82 @@ body.has-selection .to-top { bottom: 112px; }
   pointer-events: none;
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- リクエスト送信モーダル ---------- */
+.request-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-4);
+  background: rgba(2, 6, 4, 0.78);
+}
+.request-modal[hidden] { display: none; }
+.request-panel {
+  width: min(420px, 100%);
+  max-height: calc(100dvh - var(--sp-8));
+  overflow-y: auto;
+  padding: var(--sp-6);
+  background: var(--surface-97);
+  border: 1px solid var(--green-dim);
+  clip-path: var(--cut-lg);
+  filter: drop-shadow(0 0 18px var(--green-35));
+}
+.request-title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-md);
+  line-height: 1.4;
+  color: var(--text);
+}
+.request-title svg {
+  width: 20px; height: 20px;
+  flex: none;
+  color: var(--green);
+  filter: drop-shadow(0 0 6px var(--glow-soft));
+}
+.request-desc {
+  margin: var(--sp-3) 0 0;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  overflow-wrap: anywhere;
+}
+.request-label {
+  display: block;
+  margin-top: var(--sp-5);
+  font-family: var(--mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.06em;
+  color: var(--green);
+}
+.request-name {
+  width: 100%;
+  margin-top: var(--sp-2);
+  padding: 13px 16px;
+  background: var(--surface-90);
+  border: 1px solid var(--green-dim);
+  border-radius: 0;
+  clip-path: var(--cut);
+  color: var(--text);
+  font-size: 1rem;
+  font-family: var(--sans);
+  outline: none;
+}
+.request-name::placeholder { color: var(--muted); }
+.request-name:focus {
+  border-color: var(--green);
+  filter: drop-shadow(0 0 10px var(--green-35));
+}
+.request-actions {
+  display: flex;
+  gap: var(--sp-3);
+  margin-top: var(--sp-6);
+}
+.request-actions .selection-btn { flex: 1; }
 
 /* ---------- スマホ ---------- */
 @media (max-width: 560px) {

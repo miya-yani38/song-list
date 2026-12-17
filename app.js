@@ -514,6 +514,46 @@ async function copySelection() {
 
 /* ---------- Spoon リクエスト送信 ---------- */
 
+// 名前入力モーダル（ブラウザ標準promptの代わり。キャンセル時はnull）
+let requestModalResolve = null;
+function askRequestName(label, savedName) {
+  const modal = $("request-modal");
+  if (!modal || requestModalResolve) return Promise.resolve(null);
+  $("request-desc").textContent = label;
+  const input = $("request-name");
+  input.value = savedName;
+  modal.hidden = false;
+  document.body.classList.add("modal-open");
+  input.focus();
+  input.select();
+  return new Promise((resolve) => {
+    requestModalResolve = resolve;
+  });
+}
+function closeRequestModal(value) {
+  if (!requestModalResolve) return;
+  const resolve = requestModalResolve;
+  requestModalResolve = null;
+  $("request-modal").hidden = true;
+  document.body.classList.remove("modal-open");
+  resolve(value);
+}
+function setupRequestModal() {
+  const modal = $("request-modal");
+  if (!modal) return;
+  $("request-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    closeRequestModal($("request-name").value);
+  });
+  $("request-cancel").addEventListener("click", () => closeRequestModal(null));
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeRequestModal(null);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && requestModalResolve) closeRequestModal(null);
+  });
+}
+
 async function sendRequest(song, button) {
   return sendRequests(song ? [song] : [], button);
 }
@@ -533,7 +573,7 @@ async function sendRequests(list, button) {
     list.length === 1
       ? `「${list[0].title}」をリクエストします。`
       : `${list.length}曲をまとめてリクエストします。`;
-  const input = window.prompt(`₃₈𝐌𝐈𝐘𝐀の配信へリクエスト送信\n${label}\nお名前（任意・空欄でもOK）`, savedName);
+  const input = await askRequestName(label, savedName);
   if (input === null) return; // キャンセル
   const name = input.trim().slice(0, 30);
   localStorage.setItem("spoonRequestName", name);
@@ -608,6 +648,7 @@ function pickRandom() {
 /* ---------- 初期化 ---------- */
 
 function setupControls() {
+  setupRequestModal();
   $("search").addEventListener("input", render);
   $("search-clear").addEventListener("click", () => {
     $("search").value = "";
